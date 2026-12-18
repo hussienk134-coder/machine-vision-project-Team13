@@ -1,0 +1,35 @@
+# ============================================================
+# CSE480 Machine Vision Project (Milestone 1 & Milestone 2)
+# ============================================================
+# IMPORTANT: Install PyTorch & Torchvision FIRST based on your hardware:
+#   - NVIDIA GPU (CUDA): pip install torch torchvision --index-url https://download.pytorch.org/whl/cu126
+#   - CPU only:          pip install torch torchvision
+# Then run:
+#   pip install -r requirements.txt
+# ============================================================
+
+# Core Scientific & Image Processing (M1 & M2)
+numpy==2.5.5
+scipy==1.18.1
+pillow==13.0.0
+opencv-python==5.1.0.95
+pandas==3.1.2
+scikit-learn==1.10.0
+tqdm==4.70.2
+
+# Plotting & Figures (M1 & M2)
+matplotlib==3.11.2
+
+# Milestone 1: Pretrained Backbone & mRMR Feature Selection
+timm==1.0.32
+mrmr_selection==0.2.8
+
+# Milestone 2: Semantic & Instance Segmentation + Evaluation
+segmentation-models-pytorch==0.6.0
+torchmetrics==1.9.0
+pycocotools==2.0.11
+
+# Testing & Demonstration Notebook (Submission)
+pytest==9.2.0
+ipykernel
+jupyter
