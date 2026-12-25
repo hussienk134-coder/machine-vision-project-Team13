@@ -1,0 +1,54 @@
+{
+  "seed": 42,
+  "preprocessing_config": {
+    "name": "size_64",
+    "size": 64,
+    "filter_type": "none",
+    "filter_kernel_size": 3,
+    "gaussian_sigma": 1.0,
+    "contrast_method": "none",
+    "norm_method": "none",
+    "preserve_color": true
+  },
+  "splits": {
+    "train": {
+      "path": "handcrafted_train.npy",
+      "labels_path": "y_train.npy",
+      "shape": [
+        2944,
+        1799
+      ],
+      "dtype": "float32",
+      "memory_mb": 20.2,
+      "preprocess_ms_per_img": 2.1894130000146106,
+      "extract_ms_per_img": 7.989578999695368,
+      "total_ms_per_img": 10.178991999709979
+    },
+    "val": {
+      "path": "handcrafted_val.npy",
+      "labels_path": "y_val.npy",
+      "shape": [
+        736,
+        1799
+      ],
+      "dtype": "float32",
+      "memory_mb": 5.05,
+      "preprocess_ms_per_img": 1.8613889999687672,
+      "extract_ms_per_img": 7.296000000205822,
+      "total_ms_per_img": 9.15738900017459
+    },
+    "test": {
+      "path": "handcrafted_test.npy",
+      "labels_path": "y_test.npy",
+      "shape": [
+        3669,
+        1799
+      ],
+      "dtype": "float32",
+      "memory_mb": 25.18,
+      "preprocess_ms_per_img": 2.0728720002807677,
+      "extract_ms_per_img": 6.780998999602161,
+      "total_ms_per_img": 8.853870999882929
+    }
+  }
+}
