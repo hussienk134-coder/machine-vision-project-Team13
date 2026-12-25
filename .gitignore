@@ -224,3 +224,12 @@ __marimo__/
 
 # Ignore raw dataset images
 data/raw/
+
+# Ignore heavy cached feature matrices (keep JSON metadata & .gitkeep)
+features/*.npy
+features/**/*.npy
+
+# Ignore local model checkpoints if saved in project root or checkpoints/
+*.pt
+*.pth
+*.ckpt

@@ -1,0 +1,737 @@
+image_id,image_path,mask_path,label,breed,binary_label,species
+Abyssinian_10,oxford-iiit-pet/images/Abyssinian_10.jpg,oxford-iiit-pet/annotations/trimaps/Abyssinian_10.png,0,Abyssinian,0,Cat
+Abyssinian_100,oxford-iiit-pet/images/Abyssinian_100.jpg,oxford-iiit-pet/annotations/trimaps/Abyssinian_100.png,0,Abyssinian,0,Cat
+Abyssinian_111,oxford-iiit-pet/images/Abyssinian_111.jpg,oxford-iiit-pet/annotations/trimaps/Abyssinian_111.png,0,Abyssinian,0,Cat
+Abyssinian_117,oxford-iiit-pet/images/Abyssinian_117.jpg,oxford-iiit-pet/annotations/trimaps/Abyssinian_117.png,0,Abyssinian,0,Cat
+Abyssinian_118,oxford-iiit-pet/images/Abyssinian_118.jpg,oxford-iiit-pet/annotations/trimaps/Abyssinian_118.png,0,Abyssinian,0,Cat
+Abyssinian_12,oxford-iiit-pet/images/Abyssinian_12.jpg,oxford-iiit-pet/annotations/trimaps/Abyssinian_12.png,0,Abyssinian,0,Cat
+Abyssinian_125,oxford-iiit-pet/images/Abyssinian_125.jpg,oxford-iiit-pet/annotations/trimaps/Abyssinian_125.png,0,Abyssinian,0,Cat
+Abyssinian_132,oxford-iiit-pet/images/Abyssinian_132.jpg,oxford-iiit-pet/annotations/trimaps/Abyssinian_132.png,0,Abyssinian,0,Cat
+Abyssinian_146,oxford-iiit-pet/images/Abyssinian_146.jpg,oxford-iiit-pet/annotations/trimaps/Abyssinian_146.png,0,Abyssinian,0,Cat
+Abyssinian_153,oxford-iiit-pet/images/Abyssinian_153.jpg,oxford-iiit-pet/annotations/trimaps/Abyssinian_153.png,0,Abyssinian,0,Cat
+Abyssinian_154,oxford-iiit-pet/images/Abyssinian_154.jpg,oxford-iiit-pet/annotations/trimaps/Abyssinian_154.png,0,Abyssinian,0,Cat
+Abyssinian_157,oxford-iiit-pet/images/Abyssinian_157.jpg,oxford-iiit-pet/annotations/trimaps/Abyssinian_157.png,0,Abyssinian,0,Cat
+Abyssinian_166,oxford-iiit-pet/images/Abyssinian_166.jpg,oxford-iiit-pet/annotations/trimaps/Abyssinian_166.png,0,Abyssinian,0,Cat
+Abyssinian_169,oxford-iiit-pet/images/Abyssinian_169.jpg,oxford-iiit-pet/annotations/trimaps/Abyssinian_169.png,0,Abyssinian,0,Cat
+Abyssinian_177,oxford-iiit-pet/images/Abyssinian_177.jpg,oxford-iiit-pet/annotations/trimaps/Abyssinian_177.png,0,Abyssinian,0,Cat
+Abyssinian_18,oxford-iiit-pet/images/Abyssinian_18.jpg,oxford-iiit-pet/annotations/trimaps/Abyssinian_18.png,0,Abyssinian,0,Cat
+Abyssinian_180,oxford-iiit-pet/images/Abyssinian_180.jpg,oxford-iiit-pet/annotations/trimaps/Abyssinian_180.png,0,Abyssinian,0,Cat
+Abyssinian_181,oxford-iiit-pet/images/Abyssinian_181.jpg,oxford-iiit-pet/annotations/trimaps/Abyssinian_181.png,0,Abyssinian,0,Cat
+Abyssinian_19,oxford-iiit-pet/images/Abyssinian_19.jpg,oxford-iiit-pet/annotations/trimaps/Abyssinian_19.png,0,Abyssinian,0,Cat
+Abyssinian_197,oxford-iiit-pet/images/Abyssinian_197.jpg,oxford-iiit-pet/annotations/trimaps/Abyssinian_197.png,0,Abyssinian,0,Cat
+american_bulldog_103,oxford-iiit-pet/images/american_bulldog_103.jpg,oxford-iiit-pet/annotations/trimaps/american_bulldog_103.png,1,American Bulldog,1,Dog
+american_bulldog_105,oxford-iiit-pet/images/american_bulldog_105.jpg,oxford-iiit-pet/annotations/trimaps/american_bulldog_105.png,1,American Bulldog,1,Dog
+american_bulldog_106,oxford-iiit-pet/images/american_bulldog_106.jpg,oxford-iiit-pet/annotations/trimaps/american_bulldog_106.png,1,American Bulldog,1,Dog
+american_bulldog_11,oxford-iiit-pet/images/american_bulldog_11.jpg,oxford-iiit-pet/annotations/trimaps/american_bulldog_11.png,1,American Bulldog,1,Dog
+american_bulldog_12,oxford-iiit-pet/images/american_bulldog_12.jpg,oxford-iiit-pet/annotations/trimaps/american_bulldog_12.png,1,American Bulldog,1,Dog
+american_bulldog_124,oxford-iiit-pet/images/american_bulldog_124.jpg,oxford-iiit-pet/annotations/trimaps/american_bulldog_124.png,1,American Bulldog,1,Dog
+american_bulldog_129,oxford-iiit-pet/images/american_bulldog_129.jpg,oxford-iiit-pet/annotations/trimaps/american_bulldog_129.png,1,American Bulldog,1,Dog
+american_bulldog_13,oxford-iiit-pet/images/american_bulldog_13.jpg,oxford-iiit-pet/annotations/trimaps/american_bulldog_13.png,1,American Bulldog,1,Dog
+american_bulldog_130,oxford-iiit-pet/images/american_bulldog_130.jpg,oxford-iiit-pet/annotations/trimaps/american_bulldog_130.png,1,American Bulldog,1,Dog
+american_bulldog_132,oxford-iiit-pet/images/american_bulldog_132.jpg,oxford-iiit-pet/annotations/trimaps/american_bulldog_132.png,1,American Bulldog,1,Dog
+american_bulldog_136,oxford-iiit-pet/images/american_bulldog_136.jpg,oxford-iiit-pet/annotations/trimaps/american_bulldog_136.png,1,American Bulldog,1,Dog
+american_bulldog_139,oxford-iiit-pet/images/american_bulldog_139.jpg,oxford-iiit-pet/annotations/trimaps/american_bulldog_139.png,1,American Bulldog,1,Dog
+american_bulldog_142,oxford-iiit-pet/images/american_bulldog_142.jpg,oxford-iiit-pet/annotations/trimaps/american_bulldog_142.png,1,American Bulldog,1,Dog
+american_bulldog_161,oxford-iiit-pet/images/american_bulldog_161.jpg,oxford-iiit-pet/annotations/trimaps/american_bulldog_161.png,1,American Bulldog,1,Dog
+american_bulldog_175,oxford-iiit-pet/images/american_bulldog_175.jpg,oxford-iiit-pet/annotations/trimaps/american_bulldog_175.png,1,American Bulldog,1,Dog
+american_bulldog_176,oxford-iiit-pet/images/american_bulldog_176.jpg,oxford-iiit-pet/annotations/trimaps/american_bulldog_176.png,1,American Bulldog,1,Dog
+american_bulldog_183,oxford-iiit-pet/images/american_bulldog_183.jpg,oxford-iiit-pet/annotations/trimaps/american_bulldog_183.png,1,American Bulldog,1,Dog
+american_bulldog_198,oxford-iiit-pet/images/american_bulldog_198.jpg,oxford-iiit-pet/annotations/trimaps/american_bulldog_198.png,1,American Bulldog,1,Dog
+american_bulldog_199,oxford-iiit-pet/images/american_bulldog_199.jpg,oxford-iiit-pet/annotations/trimaps/american_bulldog_199.png,1,American Bulldog,1,Dog
+american_bulldog_200,oxford-iiit-pet/images/american_bulldog_200.jpg,oxford-iiit-pet/annotations/trimaps/american_bulldog_200.png,1,American Bulldog,1,Dog
+american_pit_bull_terrier_10,oxford-iiit-pet/images/american_pit_bull_terrier_10.jpg,oxford-iiit-pet/annotations/trimaps/american_pit_bull_terrier_10.png,2,American Pit Bull Terrier,1,Dog
+american_pit_bull_terrier_100,oxford-iiit-pet/images/american_pit_bull_terrier_100.jpg,oxford-iiit-pet/annotations/trimaps/american_pit_bull_terrier_100.png,2,American Pit Bull Terrier,1,Dog
+american_pit_bull_terrier_114,oxford-iiit-pet/images/american_pit_bull_terrier_114.jpg,oxford-iiit-pet/annotations/trimaps/american_pit_bull_terrier_114.png,2,American Pit Bull Terrier,1,Dog
+american_pit_bull_terrier_116,oxford-iiit-pet/images/american_pit_bull_terrier_116.jpg,oxford-iiit-pet/annotations/trimaps/american_pit_bull_terrier_116.png,2,American Pit Bull Terrier,1,Dog
+american_pit_bull_terrier_120,oxford-iiit-pet/images/american_pit_bull_terrier_120.jpg,oxford-iiit-pet/annotations/trimaps/american_pit_bull_terrier_120.png,2,American Pit Bull Terrier,1,Dog
+american_pit_bull_terrier_128,oxford-iiit-pet/images/american_pit_bull_terrier_128.jpg,oxford-iiit-pet/annotations/trimaps/american_pit_bull_terrier_128.png,2,American Pit Bull Terrier,1,Dog
+american_pit_bull_terrier_133,oxford-iiit-pet/images/american_pit_bull_terrier_133.jpg,oxford-iiit-pet/annotations/trimaps/american_pit_bull_terrier_133.png,2,American Pit Bull Terrier,1,Dog
+american_pit_bull_terrier_139,oxford-iiit-pet/images/american_pit_bull_terrier_139.jpg,oxford-iiit-pet/annotations/trimaps/american_pit_bull_terrier_139.png,2,American Pit Bull Terrier,1,Dog
+american_pit_bull_terrier_147,oxford-iiit-pet/images/american_pit_bull_terrier_147.jpg,oxford-iiit-pet/annotations/trimaps/american_pit_bull_terrier_147.png,2,American Pit Bull Terrier,1,Dog
+american_pit_bull_terrier_149,oxford-iiit-pet/images/american_pit_bull_terrier_149.jpg,oxford-iiit-pet/annotations/trimaps/american_pit_bull_terrier_149.png,2,American Pit Bull Terrier,1,Dog
+american_pit_bull_terrier_15,oxford-iiit-pet/images/american_pit_bull_terrier_15.jpg,oxford-iiit-pet/annotations/trimaps/american_pit_bull_terrier_15.png,2,American Pit Bull Terrier,1,Dog
+american_pit_bull_terrier_160,oxford-iiit-pet/images/american_pit_bull_terrier_160.jpg,oxford-iiit-pet/annotations/trimaps/american_pit_bull_terrier_160.png,2,American Pit Bull Terrier,1,Dog
+american_pit_bull_terrier_161,oxford-iiit-pet/images/american_pit_bull_terrier_161.jpg,oxford-iiit-pet/annotations/trimaps/american_pit_bull_terrier_161.png,2,American Pit Bull Terrier,1,Dog
+american_pit_bull_terrier_162,oxford-iiit-pet/images/american_pit_bull_terrier_162.jpg,oxford-iiit-pet/annotations/trimaps/american_pit_bull_terrier_162.png,2,American Pit Bull Terrier,1,Dog
+american_pit_bull_terrier_167,oxford-iiit-pet/images/american_pit_bull_terrier_167.jpg,oxford-iiit-pet/annotations/trimaps/american_pit_bull_terrier_167.png,2,American Pit Bull Terrier,1,Dog
+american_pit_bull_terrier_180,oxford-iiit-pet/images/american_pit_bull_terrier_180.jpg,oxford-iiit-pet/annotations/trimaps/american_pit_bull_terrier_180.png,2,American Pit Bull Terrier,1,Dog
+american_pit_bull_terrier_181,oxford-iiit-pet/images/american_pit_bull_terrier_181.jpg,oxford-iiit-pet/annotations/trimaps/american_pit_bull_terrier_181.png,2,American Pit Bull Terrier,1,Dog
+american_pit_bull_terrier_182,oxford-iiit-pet/images/american_pit_bull_terrier_182.jpg,oxford-iiit-pet/annotations/trimaps/american_pit_bull_terrier_182.png,2,American Pit Bull Terrier,1,Dog
+american_pit_bull_terrier_186,oxford-iiit-pet/images/american_pit_bull_terrier_186.jpg,oxford-iiit-pet/annotations/trimaps/american_pit_bull_terrier_186.png,2,American Pit Bull Terrier,1,Dog
+american_pit_bull_terrier_187,oxford-iiit-pet/images/american_pit_bull_terrier_187.jpg,oxford-iiit-pet/annotations/trimaps/american_pit_bull_terrier_187.png,2,American Pit Bull Terrier,1,Dog
+basset_hound_102,oxford-iiit-pet/images/basset_hound_102.jpg,oxford-iiit-pet/annotations/trimaps/basset_hound_102.png,3,Basset Hound,1,Dog
+basset_hound_106,oxford-iiit-pet/images/basset_hound_106.jpg,oxford-iiit-pet/annotations/trimaps/basset_hound_106.png,3,Basset Hound,1,Dog
+basset_hound_116,oxford-iiit-pet/images/basset_hound_116.jpg,oxford-iiit-pet/annotations/trimaps/basset_hound_116.png,3,Basset Hound,1,Dog
+basset_hound_118,oxford-iiit-pet/images/basset_hound_118.jpg,oxford-iiit-pet/annotations/trimaps/basset_hound_118.png,3,Basset Hound,1,Dog
+basset_hound_119,oxford-iiit-pet/images/basset_hound_119.jpg,oxford-iiit-pet/annotations/trimaps/basset_hound_119.png,3,Basset Hound,1,Dog
+basset_hound_123,oxford-iiit-pet/images/basset_hound_123.jpg,oxford-iiit-pet/annotations/trimaps/basset_hound_123.png,3,Basset Hound,1,Dog
+basset_hound_124,oxford-iiit-pet/images/basset_hound_124.jpg,oxford-iiit-pet/annotations/trimaps/basset_hound_124.png,3,Basset Hound,1,Dog
+basset_hound_126,oxford-iiit-pet/images/basset_hound_126.jpg,oxford-iiit-pet/annotations/trimaps/basset_hound_126.png,3,Basset Hound,1,Dog
+basset_hound_133,oxford-iiit-pet/images/basset_hound_133.jpg,oxford-iiit-pet/annotations/trimaps/basset_hound_133.png,3,Basset Hound,1,Dog
+basset_hound_142,oxford-iiit-pet/images/basset_hound_142.jpg,oxford-iiit-pet/annotations/trimaps/basset_hound_142.png,3,Basset Hound,1,Dog
+basset_hound_145,oxford-iiit-pet/images/basset_hound_145.jpg,oxford-iiit-pet/annotations/trimaps/basset_hound_145.png,3,Basset Hound,1,Dog
+basset_hound_148,oxford-iiit-pet/images/basset_hound_148.jpg,oxford-iiit-pet/annotations/trimaps/basset_hound_148.png,3,Basset Hound,1,Dog
+basset_hound_152,oxford-iiit-pet/images/basset_hound_152.jpg,oxford-iiit-pet/annotations/trimaps/basset_hound_152.png,3,Basset Hound,1,Dog
+basset_hound_154,oxford-iiit-pet/images/basset_hound_154.jpg,oxford-iiit-pet/annotations/trimaps/basset_hound_154.png,3,Basset Hound,1,Dog
+basset_hound_157,oxford-iiit-pet/images/basset_hound_157.jpg,oxford-iiit-pet/annotations/trimaps/basset_hound_157.png,3,Basset Hound,1,Dog
+basset_hound_161,oxford-iiit-pet/images/basset_hound_161.jpg,oxford-iiit-pet/annotations/trimaps/basset_hound_161.png,3,Basset Hound,1,Dog
+basset_hound_168,oxford-iiit-pet/images/basset_hound_168.jpg,oxford-iiit-pet/annotations/trimaps/basset_hound_168.png,3,Basset Hound,1,Dog
+basset_hound_177,oxford-iiit-pet/images/basset_hound_177.jpg,oxford-iiit-pet/annotations/trimaps/basset_hound_177.png,3,Basset Hound,1,Dog
+basset_hound_181,oxford-iiit-pet/images/basset_hound_181.jpg,oxford-iiit-pet/annotations/trimaps/basset_hound_181.png,3,Basset Hound,1,Dog
+basset_hound_186,oxford-iiit-pet/images/basset_hound_186.jpg,oxford-iiit-pet/annotations/trimaps/basset_hound_186.png,3,Basset Hound,1,Dog
+beagle_103,oxford-iiit-pet/images/beagle_103.jpg,oxford-iiit-pet/annotations/trimaps/beagle_103.png,4,Beagle,1,Dog
+beagle_104,oxford-iiit-pet/images/beagle_104.jpg,oxford-iiit-pet/annotations/trimaps/beagle_104.png,4,Beagle,1,Dog
+beagle_107,oxford-iiit-pet/images/beagle_107.jpg,oxford-iiit-pet/annotations/trimaps/beagle_107.png,4,Beagle,1,Dog
+beagle_112,oxford-iiit-pet/images/beagle_112.jpg,oxford-iiit-pet/annotations/trimaps/beagle_112.png,4,Beagle,1,Dog
+beagle_115,oxford-iiit-pet/images/beagle_115.jpg,oxford-iiit-pet/annotations/trimaps/beagle_115.png,4,Beagle,1,Dog
+beagle_116,oxford-iiit-pet/images/beagle_116.jpg,oxford-iiit-pet/annotations/trimaps/beagle_116.png,4,Beagle,1,Dog
+beagle_118,oxford-iiit-pet/images/beagle_118.jpg,oxford-iiit-pet/annotations/trimaps/beagle_118.png,4,Beagle,1,Dog
+beagle_128,oxford-iiit-pet/images/beagle_128.jpg,oxford-iiit-pet/annotations/trimaps/beagle_128.png,4,Beagle,1,Dog
+beagle_138,oxford-iiit-pet/images/beagle_138.jpg,oxford-iiit-pet/annotations/trimaps/beagle_138.png,4,Beagle,1,Dog
+beagle_144,oxford-iiit-pet/images/beagle_144.jpg,oxford-iiit-pet/annotations/trimaps/beagle_144.png,4,Beagle,1,Dog
+beagle_149,oxford-iiit-pet/images/beagle_149.jpg,oxford-iiit-pet/annotations/trimaps/beagle_149.png,4,Beagle,1,Dog
+beagle_15,oxford-iiit-pet/images/beagle_15.jpg,oxford-iiit-pet/annotations/trimaps/beagle_15.png,4,Beagle,1,Dog
+beagle_151,oxford-iiit-pet/images/beagle_151.jpg,oxford-iiit-pet/annotations/trimaps/beagle_151.png,4,Beagle,1,Dog
+beagle_154,oxford-iiit-pet/images/beagle_154.jpg,oxford-iiit-pet/annotations/trimaps/beagle_154.png,4,Beagle,1,Dog
+beagle_156,oxford-iiit-pet/images/beagle_156.jpg,oxford-iiit-pet/annotations/trimaps/beagle_156.png,4,Beagle,1,Dog
+beagle_16,oxford-iiit-pet/images/beagle_16.jpg,oxford-iiit-pet/annotations/trimaps/beagle_16.png,4,Beagle,1,Dog
+beagle_164,oxford-iiit-pet/images/beagle_164.jpg,oxford-iiit-pet/annotations/trimaps/beagle_164.png,4,Beagle,1,Dog
+beagle_180,oxford-iiit-pet/images/beagle_180.jpg,oxford-iiit-pet/annotations/trimaps/beagle_180.png,4,Beagle,1,Dog
+beagle_186,oxford-iiit-pet/images/beagle_186.jpg,oxford-iiit-pet/annotations/trimaps/beagle_186.png,4,Beagle,1,Dog
+beagle_188,oxford-iiit-pet/images/beagle_188.jpg,oxford-iiit-pet/annotations/trimaps/beagle_188.png,4,Beagle,1,Dog
+Bengal_100,oxford-iiit-pet/images/Bengal_100.jpg,oxford-iiit-pet/annotations/trimaps/Bengal_100.png,5,Bengal,0,Cat
+Bengal_105,oxford-iiit-pet/images/Bengal_105.jpg,oxford-iiit-pet/annotations/trimaps/Bengal_105.png,5,Bengal,0,Cat
+Bengal_106,oxford-iiit-pet/images/Bengal_106.jpg,oxford-iiit-pet/annotations/trimaps/Bengal_106.png,5,Bengal,0,Cat
+Bengal_11,oxford-iiit-pet/images/Bengal_11.jpg,oxford-iiit-pet/annotations/trimaps/Bengal_11.png,5,Bengal,0,Cat
+Bengal_118,oxford-iiit-pet/images/Bengal_118.jpg,oxford-iiit-pet/annotations/trimaps/Bengal_118.png,5,Bengal,0,Cat
+Bengal_122,oxford-iiit-pet/images/Bengal_122.jpg,oxford-iiit-pet/annotations/trimaps/Bengal_122.png,5,Bengal,0,Cat
+Bengal_125,oxford-iiit-pet/images/Bengal_125.jpg,oxford-iiit-pet/annotations/trimaps/Bengal_125.png,5,Bengal,0,Cat
+Bengal_13,oxford-iiit-pet/images/Bengal_13.jpg,oxford-iiit-pet/annotations/trimaps/Bengal_13.png,5,Bengal,0,Cat
+Bengal_130,oxford-iiit-pet/images/Bengal_130.jpg,oxford-iiit-pet/annotations/trimaps/Bengal_130.png,5,Bengal,0,Cat
+Bengal_131,oxford-iiit-pet/images/Bengal_131.jpg,oxford-iiit-pet/annotations/trimaps/Bengal_131.png,5,Bengal,0,Cat
+Bengal_140,oxford-iiit-pet/images/Bengal_140.jpg,oxford-iiit-pet/annotations/trimaps/Bengal_140.png,5,Bengal,0,Cat
+Bengal_151,oxford-iiit-pet/images/Bengal_151.jpg,oxford-iiit-pet/annotations/trimaps/Bengal_151.png,5,Bengal,0,Cat
+Bengal_160,oxford-iiit-pet/images/Bengal_160.jpg,oxford-iiit-pet/annotations/trimaps/Bengal_160.png,5,Bengal,0,Cat
+Bengal_166,oxford-iiit-pet/images/Bengal_166.jpg,oxford-iiit-pet/annotations/trimaps/Bengal_166.png,5,Bengal,0,Cat
+Bengal_167,oxford-iiit-pet/images/Bengal_167.jpg,oxford-iiit-pet/annotations/trimaps/Bengal_167.png,5,Bengal,0,Cat
+Bengal_172,oxford-iiit-pet/images/Bengal_172.jpg,oxford-iiit-pet/annotations/trimaps/Bengal_172.png,5,Bengal,0,Cat
+Bengal_174,oxford-iiit-pet/images/Bengal_174.jpg,oxford-iiit-pet/annotations/trimaps/Bengal_174.png,5,Bengal,0,Cat
+Bengal_178,oxford-iiit-pet/images/Bengal_178.jpg,oxford-iiit-pet/annotations/trimaps/Bengal_178.png,5,Bengal,0,Cat
+Bengal_180,oxford-iiit-pet/images/Bengal_180.jpg,oxford-iiit-pet/annotations/trimaps/Bengal_180.png,5,Bengal,0,Cat
+Bengal_186,oxford-iiit-pet/images/Bengal_186.jpg,oxford-iiit-pet/annotations/trimaps/Bengal_186.png,5,Bengal,0,Cat
+Birman_102,oxford-iiit-pet/images/Birman_102.jpg,oxford-iiit-pet/annotations/trimaps/Birman_102.png,6,Birman,0,Cat
+Birman_110,oxford-iiit-pet/images/Birman_110.jpg,oxford-iiit-pet/annotations/trimaps/Birman_110.png,6,Birman,0,Cat
+Birman_114,oxford-iiit-pet/images/Birman_114.jpg,oxford-iiit-pet/annotations/trimaps/Birman_114.png,6,Birman,0,Cat
+Birman_116,oxford-iiit-pet/images/Birman_116.jpg,oxford-iiit-pet/annotations/trimaps/Birman_116.png,6,Birman,0,Cat
+Birman_127,oxford-iiit-pet/images/Birman_127.jpg,oxford-iiit-pet/annotations/trimaps/Birman_127.png,6,Birman,0,Cat
+Birman_131,oxford-iiit-pet/images/Birman_131.jpg,oxford-iiit-pet/annotations/trimaps/Birman_131.png,6,Birman,0,Cat
+Birman_134,oxford-iiit-pet/images/Birman_134.jpg,oxford-iiit-pet/annotations/trimaps/Birman_134.png,6,Birman,0,Cat
+Birman_14,oxford-iiit-pet/images/Birman_14.jpg,oxford-iiit-pet/annotations/trimaps/Birman_14.png,6,Birman,0,Cat
+Birman_148,oxford-iiit-pet/images/Birman_148.jpg,oxford-iiit-pet/annotations/trimaps/Birman_148.png,6,Birman,0,Cat
+Birman_151,oxford-iiit-pet/images/Birman_151.jpg,oxford-iiit-pet/annotations/trimaps/Birman_151.png,6,Birman,0,Cat
+Birman_154,oxford-iiit-pet/images/Birman_154.jpg,oxford-iiit-pet/annotations/trimaps/Birman_154.png,6,Birman,0,Cat
+Birman_16,oxford-iiit-pet/images/Birman_16.jpg,oxford-iiit-pet/annotations/trimaps/Birman_16.png,6,Birman,0,Cat
+Birman_162,oxford-iiit-pet/images/Birman_162.jpg,oxford-iiit-pet/annotations/trimaps/Birman_162.png,6,Birman,0,Cat
+Birman_163,oxford-iiit-pet/images/Birman_163.jpg,oxford-iiit-pet/annotations/trimaps/Birman_163.png,6,Birman,0,Cat
+Birman_166,oxford-iiit-pet/images/Birman_166.jpg,oxford-iiit-pet/annotations/trimaps/Birman_166.png,6,Birman,0,Cat
+Birman_177,oxford-iiit-pet/images/Birman_177.jpg,oxford-iiit-pet/annotations/trimaps/Birman_177.png,6,Birman,0,Cat
+Birman_179,oxford-iiit-pet/images/Birman_179.jpg,oxford-iiit-pet/annotations/trimaps/Birman_179.png,6,Birman,0,Cat
+Birman_18,oxford-iiit-pet/images/Birman_18.jpg,oxford-iiit-pet/annotations/trimaps/Birman_18.png,6,Birman,0,Cat
+Birman_181,oxford-iiit-pet/images/Birman_181.jpg,oxford-iiit-pet/annotations/trimaps/Birman_181.png,6,Birman,0,Cat
+Birman_186,oxford-iiit-pet/images/Birman_186.jpg,oxford-iiit-pet/annotations/trimaps/Birman_186.png,6,Birman,0,Cat
+Bombay_1,oxford-iiit-pet/images/Bombay_1.jpg,oxford-iiit-pet/annotations/trimaps/Bombay_1.png,7,Bombay,0,Cat
+Bombay_102,oxford-iiit-pet/images/Bombay_102.jpg,oxford-iiit-pet/annotations/trimaps/Bombay_102.png,7,Bombay,0,Cat
+Bombay_103,oxford-iiit-pet/images/Bombay_103.jpg,oxford-iiit-pet/annotations/trimaps/Bombay_103.png,7,Bombay,0,Cat
+Bombay_108,oxford-iiit-pet/images/Bombay_108.jpg,oxford-iiit-pet/annotations/trimaps/Bombay_108.png,7,Bombay,0,Cat
+Bombay_115,oxford-iiit-pet/images/Bombay_115.jpg,oxford-iiit-pet/annotations/trimaps/Bombay_115.png,7,Bombay,0,Cat
+Bombay_118,oxford-iiit-pet/images/Bombay_118.jpg,oxford-iiit-pet/annotations/trimaps/Bombay_118.png,7,Bombay,0,Cat
+Bombay_122,oxford-iiit-pet/images/Bombay_122.jpg,oxford-iiit-pet/annotations/trimaps/Bombay_122.png,7,Bombay,0,Cat
+Bombay_123,oxford-iiit-pet/images/Bombay_123.jpg,oxford-iiit-pet/annotations/trimaps/Bombay_123.png,7,Bombay,0,Cat
+Bombay_13,oxford-iiit-pet/images/Bombay_13.jpg,oxford-iiit-pet/annotations/trimaps/Bombay_13.png,7,Bombay,0,Cat
+Bombay_145,oxford-iiit-pet/images/Bombay_145.jpg,oxford-iiit-pet/annotations/trimaps/Bombay_145.png,7,Bombay,0,Cat
+Bombay_152,oxford-iiit-pet/images/Bombay_152.jpg,oxford-iiit-pet/annotations/trimaps/Bombay_152.png,7,Bombay,0,Cat
+Bombay_156,oxford-iiit-pet/images/Bombay_156.jpg,oxford-iiit-pet/annotations/trimaps/Bombay_156.png,7,Bombay,0,Cat
+Bombay_16,oxford-iiit-pet/images/Bombay_16.jpg,oxford-iiit-pet/annotations/trimaps/Bombay_16.png,7,Bombay,0,Cat
+Bombay_161,oxford-iiit-pet/images/Bombay_161.jpg,oxford-iiit-pet/annotations/trimaps/Bombay_161.png,7,Bombay,0,Cat
+Bombay_174,oxford-iiit-pet/images/Bombay_174.jpg,oxford-iiit-pet/annotations/trimaps/Bombay_174.png,7,Bombay,0,Cat
+Bombay_181,oxford-iiit-pet/images/Bombay_181.jpg,oxford-iiit-pet/annotations/trimaps/Bombay_181.png,7,Bombay,0,Cat
+Bombay_182,oxford-iiit-pet/images/Bombay_182.jpg,oxford-iiit-pet/annotations/trimaps/Bombay_182.png,7,Bombay,0,Cat
+Bombay_19,oxford-iiit-pet/images/Bombay_19.jpg,oxford-iiit-pet/annotations/trimaps/Bombay_19.png,7,Bombay,0,Cat
+Bombay_194,oxford-iiit-pet/images/Bombay_194.jpg,oxford-iiit-pet/annotations/trimaps/Bombay_194.png,7,Bombay,0,Cat
+boxer_102,oxford-iiit-pet/images/boxer_102.jpg,oxford-iiit-pet/annotations/trimaps/boxer_102.png,8,Boxer,1,Dog
+boxer_106,oxford-iiit-pet/images/boxer_106.jpg,oxford-iiit-pet/annotations/trimaps/boxer_106.png,8,Boxer,1,Dog
+boxer_113,oxford-iiit-pet/images/boxer_113.jpg,oxford-iiit-pet/annotations/trimaps/boxer_113.png,8,Boxer,1,Dog
+boxer_12,oxford-iiit-pet/images/boxer_12.jpg,oxford-iiit-pet/annotations/trimaps/boxer_12.png,8,Boxer,1,Dog
+boxer_121,oxford-iiit-pet/images/boxer_121.jpg,oxford-iiit-pet/annotations/trimaps/boxer_121.png,8,Boxer,1,Dog
+boxer_123,oxford-iiit-pet/images/boxer_123.jpg,oxford-iiit-pet/annotations/trimaps/boxer_123.png,8,Boxer,1,Dog
+boxer_128,oxford-iiit-pet/images/boxer_128.jpg,oxford-iiit-pet/annotations/trimaps/boxer_128.png,8,Boxer,1,Dog
+boxer_138,oxford-iiit-pet/images/boxer_138.jpg,oxford-iiit-pet/annotations/trimaps/boxer_138.png,8,Boxer,1,Dog
+boxer_144,oxford-iiit-pet/images/boxer_144.jpg,oxford-iiit-pet/annotations/trimaps/boxer_144.png,8,Boxer,1,Dog
+boxer_145,oxford-iiit-pet/images/boxer_145.jpg,oxford-iiit-pet/annotations/trimaps/boxer_145.png,8,Boxer,1,Dog
+boxer_149,oxford-iiit-pet/images/boxer_149.jpg,oxford-iiit-pet/annotations/trimaps/boxer_149.png,8,Boxer,1,Dog
+boxer_15,oxford-iiit-pet/images/boxer_15.jpg,oxford-iiit-pet/annotations/trimaps/boxer_15.png,8,Boxer,1,Dog
+boxer_154,oxford-iiit-pet/images/boxer_154.jpg,oxford-iiit-pet/annotations/trimaps/boxer_154.png,8,Boxer,1,Dog
+boxer_16,oxford-iiit-pet/images/boxer_16.jpg,oxford-iiit-pet/annotations/trimaps/boxer_16.png,8,Boxer,1,Dog
+boxer_167,oxford-iiit-pet/images/boxer_167.jpg,oxford-iiit-pet/annotations/trimaps/boxer_167.png,8,Boxer,1,Dog
+boxer_171,oxford-iiit-pet/images/boxer_171.jpg,oxford-iiit-pet/annotations/trimaps/boxer_171.png,8,Boxer,1,Dog
+boxer_178,oxford-iiit-pet/images/boxer_178.jpg,oxford-iiit-pet/annotations/trimaps/boxer_178.png,8,Boxer,1,Dog
+boxer_181,oxford-iiit-pet/images/boxer_181.jpg,oxford-iiit-pet/annotations/trimaps/boxer_181.png,8,Boxer,1,Dog
+boxer_185,oxford-iiit-pet/images/boxer_185.jpg,oxford-iiit-pet/annotations/trimaps/boxer_185.png,8,Boxer,1,Dog
+boxer_189,oxford-iiit-pet/images/boxer_189.jpg,oxford-iiit-pet/annotations/trimaps/boxer_189.png,8,Boxer,1,Dog
+British_Shorthair_102,oxford-iiit-pet/images/British_Shorthair_102.jpg,oxford-iiit-pet/annotations/trimaps/British_Shorthair_102.png,9,British Shorthair,0,Cat
+British_Shorthair_104,oxford-iiit-pet/images/British_Shorthair_104.jpg,oxford-iiit-pet/annotations/trimaps/British_Shorthair_104.png,9,British Shorthair,0,Cat
+British_Shorthair_119,oxford-iiit-pet/images/British_Shorthair_119.jpg,oxford-iiit-pet/annotations/trimaps/British_Shorthair_119.png,9,British Shorthair,0,Cat
+British_Shorthair_120,oxford-iiit-pet/images/British_Shorthair_120.jpg,oxford-iiit-pet/annotations/trimaps/British_Shorthair_120.png,9,British Shorthair,0,Cat
+British_Shorthair_122,oxford-iiit-pet/images/British_Shorthair_122.jpg,oxford-iiit-pet/annotations/trimaps/British_Shorthair_122.png,9,British Shorthair,0,Cat
+British_Shorthair_124,oxford-iiit-pet/images/British_Shorthair_124.jpg,oxford-iiit-pet/annotations/trimaps/British_Shorthair_124.png,9,British Shorthair,0,Cat
+British_Shorthair_133,oxford-iiit-pet/images/British_Shorthair_133.jpg,oxford-iiit-pet/annotations/trimaps/British_Shorthair_133.png,9,British Shorthair,0,Cat
+British_Shorthair_158,oxford-iiit-pet/images/British_Shorthair_158.jpg,oxford-iiit-pet/annotations/trimaps/British_Shorthair_158.png,9,British Shorthair,0,Cat
+British_Shorthair_159,oxford-iiit-pet/images/British_Shorthair_159.jpg,oxford-iiit-pet/annotations/trimaps/British_Shorthair_159.png,9,British Shorthair,0,Cat
+British_Shorthair_160,oxford-iiit-pet/images/British_Shorthair_160.jpg,oxford-iiit-pet/annotations/trimaps/British_Shorthair_160.png,9,British Shorthair,0,Cat
+British_Shorthair_161,oxford-iiit-pet/images/British_Shorthair_161.jpg,oxford-iiit-pet/annotations/trimaps/British_Shorthair_161.png,9,British Shorthair,0,Cat
+British_Shorthair_164,oxford-iiit-pet/images/British_Shorthair_164.jpg,oxford-iiit-pet/annotations/trimaps/British_Shorthair_164.png,9,British Shorthair,0,Cat
+British_Shorthair_167,oxford-iiit-pet/images/British_Shorthair_167.jpg,oxford-iiit-pet/annotations/trimaps/British_Shorthair_167.png,9,British Shorthair,0,Cat
+British_Shorthair_169,oxford-iiit-pet/images/British_Shorthair_169.jpg,oxford-iiit-pet/annotations/trimaps/British_Shorthair_169.png,9,British Shorthair,0,Cat
+British_Shorthair_175,oxford-iiit-pet/images/British_Shorthair_175.jpg,oxford-iiit-pet/annotations/trimaps/British_Shorthair_175.png,9,British Shorthair,0,Cat
+British_Shorthair_18,oxford-iiit-pet/images/British_Shorthair_18.jpg,oxford-iiit-pet/annotations/trimaps/British_Shorthair_18.png,9,British Shorthair,0,Cat
+British_Shorthair_188,oxford-iiit-pet/images/British_Shorthair_188.jpg,oxford-iiit-pet/annotations/trimaps/British_Shorthair_188.png,9,British Shorthair,0,Cat
+British_Shorthair_195,oxford-iiit-pet/images/British_Shorthair_195.jpg,oxford-iiit-pet/annotations/trimaps/British_Shorthair_195.png,9,British Shorthair,0,Cat
+British_Shorthair_200,oxford-iiit-pet/images/British_Shorthair_200.jpg,oxford-iiit-pet/annotations/trimaps/British_Shorthair_200.png,9,British Shorthair,0,Cat
+British_Shorthair_204,oxford-iiit-pet/images/British_Shorthair_204.jpg,oxford-iiit-pet/annotations/trimaps/British_Shorthair_204.png,9,British Shorthair,0,Cat
+chihuahua_102,oxford-iiit-pet/images/chihuahua_102.jpg,oxford-iiit-pet/annotations/trimaps/chihuahua_102.png,10,Chihuahua,1,Dog
+chihuahua_103,oxford-iiit-pet/images/chihuahua_103.jpg,oxford-iiit-pet/annotations/trimaps/chihuahua_103.png,10,Chihuahua,1,Dog
+chihuahua_111,oxford-iiit-pet/images/chihuahua_111.jpg,oxford-iiit-pet/annotations/trimaps/chihuahua_111.png,10,Chihuahua,1,Dog
+chihuahua_115,oxford-iiit-pet/images/chihuahua_115.jpg,oxford-iiit-pet/annotations/trimaps/chihuahua_115.png,10,Chihuahua,1,Dog
+chihuahua_122,oxford-iiit-pet/images/chihuahua_122.jpg,oxford-iiit-pet/annotations/trimaps/chihuahua_122.png,10,Chihuahua,1,Dog
+chihuahua_126,oxford-iiit-pet/images/chihuahua_126.jpg,oxford-iiit-pet/annotations/trimaps/chihuahua_126.png,10,Chihuahua,1,Dog
+chihuahua_128,oxford-iiit-pet/images/chihuahua_128.jpg,oxford-iiit-pet/annotations/trimaps/chihuahua_128.png,10,Chihuahua,1,Dog
+chihuahua_130,oxford-iiit-pet/images/chihuahua_130.jpg,oxford-iiit-pet/annotations/trimaps/chihuahua_130.png,10,Chihuahua,1,Dog
+chihuahua_132,oxford-iiit-pet/images/chihuahua_132.jpg,oxford-iiit-pet/annotations/trimaps/chihuahua_132.png,10,Chihuahua,1,Dog
+chihuahua_134,oxford-iiit-pet/images/chihuahua_134.jpg,oxford-iiit-pet/annotations/trimaps/chihuahua_134.png,10,Chihuahua,1,Dog
+chihuahua_135,oxford-iiit-pet/images/chihuahua_135.jpg,oxford-iiit-pet/annotations/trimaps/chihuahua_135.png,10,Chihuahua,1,Dog
+chihuahua_137,oxford-iiit-pet/images/chihuahua_137.jpg,oxford-iiit-pet/annotations/trimaps/chihuahua_137.png,10,Chihuahua,1,Dog
+chihuahua_145,oxford-iiit-pet/images/chihuahua_145.jpg,oxford-iiit-pet/annotations/trimaps/chihuahua_145.png,10,Chihuahua,1,Dog
+chihuahua_153,oxford-iiit-pet/images/chihuahua_153.jpg,oxford-iiit-pet/annotations/trimaps/chihuahua_153.png,10,Chihuahua,1,Dog
+chihuahua_155,oxford-iiit-pet/images/chihuahua_155.jpg,oxford-iiit-pet/annotations/trimaps/chihuahua_155.png,10,Chihuahua,1,Dog
+chihuahua_164,oxford-iiit-pet/images/chihuahua_164.jpg,oxford-iiit-pet/annotations/trimaps/chihuahua_164.png,10,Chihuahua,1,Dog
+chihuahua_17,oxford-iiit-pet/images/chihuahua_17.jpg,oxford-iiit-pet/annotations/trimaps/chihuahua_17.png,10,Chihuahua,1,Dog
+chihuahua_174,oxford-iiit-pet/images/chihuahua_174.jpg,oxford-iiit-pet/annotations/trimaps/chihuahua_174.png,10,Chihuahua,1,Dog
+chihuahua_176,oxford-iiit-pet/images/chihuahua_176.jpg,oxford-iiit-pet/annotations/trimaps/chihuahua_176.png,10,Chihuahua,1,Dog
+chihuahua_190,oxford-iiit-pet/images/chihuahua_190.jpg,oxford-iiit-pet/annotations/trimaps/chihuahua_190.png,10,Chihuahua,1,Dog
+Egyptian_Mau_10,oxford-iiit-pet/images/Egyptian_Mau_10.jpg,oxford-iiit-pet/annotations/trimaps/Egyptian_Mau_10.png,11,Egyptian Mau,0,Cat
+Egyptian_Mau_103,oxford-iiit-pet/images/Egyptian_Mau_103.jpg,oxford-iiit-pet/annotations/trimaps/Egyptian_Mau_103.png,11,Egyptian Mau,0,Cat
+Egyptian_Mau_107,oxford-iiit-pet/images/Egyptian_Mau_107.jpg,oxford-iiit-pet/annotations/trimaps/Egyptian_Mau_107.png,11,Egyptian Mau,0,Cat
+Egyptian_Mau_109,oxford-iiit-pet/images/Egyptian_Mau_109.jpg,oxford-iiit-pet/annotations/trimaps/Egyptian_Mau_109.png,11,Egyptian Mau,0,Cat
+Egyptian_Mau_118,oxford-iiit-pet/images/Egyptian_Mau_118.jpg,oxford-iiit-pet/annotations/trimaps/Egyptian_Mau_118.png,11,Egyptian Mau,0,Cat
+Egyptian_Mau_12,oxford-iiit-pet/images/Egyptian_Mau_12.jpg,oxford-iiit-pet/annotations/trimaps/Egyptian_Mau_12.png,11,Egyptian Mau,0,Cat
+Egyptian_Mau_125,oxford-iiit-pet/images/Egyptian_Mau_125.jpg,oxford-iiit-pet/annotations/trimaps/Egyptian_Mau_125.png,11,Egyptian Mau,0,Cat
+Egyptian_Mau_127,oxford-iiit-pet/images/Egyptian_Mau_127.jpg,oxford-iiit-pet/annotations/trimaps/Egyptian_Mau_127.png,11,Egyptian Mau,0,Cat
+Egyptian_Mau_132,oxford-iiit-pet/images/Egyptian_Mau_132.jpg,oxford-iiit-pet/annotations/trimaps/Egyptian_Mau_132.png,11,Egyptian Mau,0,Cat
+Egyptian_Mau_133,oxford-iiit-pet/images/Egyptian_Mau_133.jpg,oxford-iiit-pet/annotations/trimaps/Egyptian_Mau_133.png,11,Egyptian Mau,0,Cat
+Egyptian_Mau_138,oxford-iiit-pet/images/Egyptian_Mau_138.jpg,oxford-iiit-pet/annotations/trimaps/Egyptian_Mau_138.png,11,Egyptian Mau,0,Cat
+Egyptian_Mau_14,oxford-iiit-pet/images/Egyptian_Mau_14.jpg,oxford-iiit-pet/annotations/trimaps/Egyptian_Mau_14.png,11,Egyptian Mau,0,Cat
+Egyptian_Mau_144,oxford-iiit-pet/images/Egyptian_Mau_144.jpg,oxford-iiit-pet/annotations/trimaps/Egyptian_Mau_144.png,11,Egyptian Mau,0,Cat
+Egyptian_Mau_15,oxford-iiit-pet/images/Egyptian_Mau_15.jpg,oxford-iiit-pet/annotations/trimaps/Egyptian_Mau_15.png,11,Egyptian Mau,0,Cat
+Egyptian_Mau_152,oxford-iiit-pet/images/Egyptian_Mau_152.jpg,oxford-iiit-pet/annotations/trimaps/Egyptian_Mau_152.png,11,Egyptian Mau,0,Cat
+Egyptian_Mau_155,oxford-iiit-pet/images/Egyptian_Mau_155.jpg,oxford-iiit-pet/annotations/trimaps/Egyptian_Mau_155.png,11,Egyptian Mau,0,Cat
+Egyptian_Mau_170,oxford-iiit-pet/images/Egyptian_Mau_170.jpg,oxford-iiit-pet/annotations/trimaps/Egyptian_Mau_170.png,11,Egyptian Mau,0,Cat
+Egyptian_Mau_174,oxford-iiit-pet/images/Egyptian_Mau_174.jpg,oxford-iiit-pet/annotations/trimaps/Egyptian_Mau_174.png,11,Egyptian Mau,0,Cat
+Egyptian_Mau_180,oxford-iiit-pet/images/Egyptian_Mau_180.jpg,oxford-iiit-pet/annotations/trimaps/Egyptian_Mau_180.png,11,Egyptian Mau,0,Cat
+english_cocker_spaniel_10,oxford-iiit-pet/images/english_cocker_spaniel_10.jpg,oxford-iiit-pet/annotations/trimaps/english_cocker_spaniel_10.png,12,English Cocker Spaniel,1,Dog
+english_cocker_spaniel_101,oxford-iiit-pet/images/english_cocker_spaniel_101.jpg,oxford-iiit-pet/annotations/trimaps/english_cocker_spaniel_101.png,12,English Cocker Spaniel,1,Dog
+english_cocker_spaniel_102,oxford-iiit-pet/images/english_cocker_spaniel_102.jpg,oxford-iiit-pet/annotations/trimaps/english_cocker_spaniel_102.png,12,English Cocker Spaniel,1,Dog
+english_cocker_spaniel_105,oxford-iiit-pet/images/english_cocker_spaniel_105.jpg,oxford-iiit-pet/annotations/trimaps/english_cocker_spaniel_105.png,12,English Cocker Spaniel,1,Dog
+english_cocker_spaniel_106,oxford-iiit-pet/images/english_cocker_spaniel_106.jpg,oxford-iiit-pet/annotations/trimaps/english_cocker_spaniel_106.png,12,English Cocker Spaniel,1,Dog
+english_cocker_spaniel_108,oxford-iiit-pet/images/english_cocker_spaniel_108.jpg,oxford-iiit-pet/annotations/trimaps/english_cocker_spaniel_108.png,12,English Cocker Spaniel,1,Dog
+english_cocker_spaniel_125,oxford-iiit-pet/images/english_cocker_spaniel_125.jpg,oxford-iiit-pet/annotations/trimaps/english_cocker_spaniel_125.png,12,English Cocker Spaniel,1,Dog
+english_cocker_spaniel_128,oxford-iiit-pet/images/english_cocker_spaniel_128.jpg,oxford-iiit-pet/annotations/trimaps/english_cocker_spaniel_128.png,12,English Cocker Spaniel,1,Dog
+english_cocker_spaniel_13,oxford-iiit-pet/images/english_cocker_spaniel_13.jpg,oxford-iiit-pet/annotations/trimaps/english_cocker_spaniel_13.png,12,English Cocker Spaniel,1,Dog
+english_cocker_spaniel_144,oxford-iiit-pet/images/english_cocker_spaniel_144.jpg,oxford-iiit-pet/annotations/trimaps/english_cocker_spaniel_144.png,12,English Cocker Spaniel,1,Dog
+english_cocker_spaniel_145,oxford-iiit-pet/images/english_cocker_spaniel_145.jpg,oxford-iiit-pet/annotations/trimaps/english_cocker_spaniel_145.png,12,English Cocker Spaniel,1,Dog
+english_cocker_spaniel_149,oxford-iiit-pet/images/english_cocker_spaniel_149.jpg,oxford-iiit-pet/annotations/trimaps/english_cocker_spaniel_149.png,12,English Cocker Spaniel,1,Dog
+english_cocker_spaniel_156,oxford-iiit-pet/images/english_cocker_spaniel_156.jpg,oxford-iiit-pet/annotations/trimaps/english_cocker_spaniel_156.png,12,English Cocker Spaniel,1,Dog
+english_cocker_spaniel_158,oxford-iiit-pet/images/english_cocker_spaniel_158.jpg,oxford-iiit-pet/annotations/trimaps/english_cocker_spaniel_158.png,12,English Cocker Spaniel,1,Dog
+english_cocker_spaniel_169,oxford-iiit-pet/images/english_cocker_spaniel_169.jpg,oxford-iiit-pet/annotations/trimaps/english_cocker_spaniel_169.png,12,English Cocker Spaniel,1,Dog
+english_cocker_spaniel_177,oxford-iiit-pet/images/english_cocker_spaniel_177.jpg,oxford-iiit-pet/annotations/trimaps/english_cocker_spaniel_177.png,12,English Cocker Spaniel,1,Dog
+english_cocker_spaniel_182,oxford-iiit-pet/images/english_cocker_spaniel_182.jpg,oxford-iiit-pet/annotations/trimaps/english_cocker_spaniel_182.png,12,English Cocker Spaniel,1,Dog
+english_cocker_spaniel_184,oxford-iiit-pet/images/english_cocker_spaniel_184.jpg,oxford-iiit-pet/annotations/trimaps/english_cocker_spaniel_184.png,12,English Cocker Spaniel,1,Dog
+english_cocker_spaniel_186,oxford-iiit-pet/images/english_cocker_spaniel_186.jpg,oxford-iiit-pet/annotations/trimaps/english_cocker_spaniel_186.png,12,English Cocker Spaniel,1,Dog
+english_setter_104,oxford-iiit-pet/images/english_setter_104.jpg,oxford-iiit-pet/annotations/trimaps/english_setter_104.png,13,English Setter,1,Dog
+english_setter_114,oxford-iiit-pet/images/english_setter_114.jpg,oxford-iiit-pet/annotations/trimaps/english_setter_114.png,13,English Setter,1,Dog
+english_setter_115,oxford-iiit-pet/images/english_setter_115.jpg,oxford-iiit-pet/annotations/trimaps/english_setter_115.png,13,English Setter,1,Dog
+english_setter_121,oxford-iiit-pet/images/english_setter_121.jpg,oxford-iiit-pet/annotations/trimaps/english_setter_121.png,13,English Setter,1,Dog
+english_setter_123,oxford-iiit-pet/images/english_setter_123.jpg,oxford-iiit-pet/annotations/trimaps/english_setter_123.png,13,English Setter,1,Dog
+english_setter_127,oxford-iiit-pet/images/english_setter_127.jpg,oxford-iiit-pet/annotations/trimaps/english_setter_127.png,13,English Setter,1,Dog
+english_setter_13,oxford-iiit-pet/images/english_setter_13.jpg,oxford-iiit-pet/annotations/trimaps/english_setter_13.png,13,English Setter,1,Dog
+english_setter_132,oxford-iiit-pet/images/english_setter_132.jpg,oxford-iiit-pet/annotations/trimaps/english_setter_132.png,13,English Setter,1,Dog
+english_setter_133,oxford-iiit-pet/images/english_setter_133.jpg,oxford-iiit-pet/annotations/trimaps/english_setter_133.png,13,English Setter,1,Dog
+english_setter_136,oxford-iiit-pet/images/english_setter_136.jpg,oxford-iiit-pet/annotations/trimaps/english_setter_136.png,13,English Setter,1,Dog
+english_setter_137,oxford-iiit-pet/images/english_setter_137.jpg,oxford-iiit-pet/annotations/trimaps/english_setter_137.png,13,English Setter,1,Dog
+english_setter_150,oxford-iiit-pet/images/english_setter_150.jpg,oxford-iiit-pet/annotations/trimaps/english_setter_150.png,13,English Setter,1,Dog
+english_setter_162,oxford-iiit-pet/images/english_setter_162.jpg,oxford-iiit-pet/annotations/trimaps/english_setter_162.png,13,English Setter,1,Dog
+english_setter_167,oxford-iiit-pet/images/english_setter_167.jpg,oxford-iiit-pet/annotations/trimaps/english_setter_167.png,13,English Setter,1,Dog
+english_setter_168,oxford-iiit-pet/images/english_setter_168.jpg,oxford-iiit-pet/annotations/trimaps/english_setter_168.png,13,English Setter,1,Dog
+english_setter_176,oxford-iiit-pet/images/english_setter_176.jpg,oxford-iiit-pet/annotations/trimaps/english_setter_176.png,13,English Setter,1,Dog
+english_setter_178,oxford-iiit-pet/images/english_setter_178.jpg,oxford-iiit-pet/annotations/trimaps/english_setter_178.png,13,English Setter,1,Dog
+english_setter_184,oxford-iiit-pet/images/english_setter_184.jpg,oxford-iiit-pet/annotations/trimaps/english_setter_184.png,13,English Setter,1,Dog
+english_setter_188,oxford-iiit-pet/images/english_setter_188.jpg,oxford-iiit-pet/annotations/trimaps/english_setter_188.png,13,English Setter,1,Dog
+english_setter_190,oxford-iiit-pet/images/english_setter_190.jpg,oxford-iiit-pet/annotations/trimaps/english_setter_190.png,13,English Setter,1,Dog
+german_shorthaired_108,oxford-iiit-pet/images/german_shorthaired_108.jpg,oxford-iiit-pet/annotations/trimaps/german_shorthaired_108.png,14,German Shorthaired,1,Dog
+german_shorthaired_11,oxford-iiit-pet/images/german_shorthaired_11.jpg,oxford-iiit-pet/annotations/trimaps/german_shorthaired_11.png,14,German Shorthaired,1,Dog
+german_shorthaired_112,oxford-iiit-pet/images/german_shorthaired_112.jpg,oxford-iiit-pet/annotations/trimaps/german_shorthaired_112.png,14,German Shorthaired,1,Dog
+german_shorthaired_113,oxford-iiit-pet/images/german_shorthaired_113.jpg,oxford-iiit-pet/annotations/trimaps/german_shorthaired_113.png,14,German Shorthaired,1,Dog
+german_shorthaired_118,oxford-iiit-pet/images/german_shorthaired_118.jpg,oxford-iiit-pet/annotations/trimaps/german_shorthaired_118.png,14,German Shorthaired,1,Dog
+german_shorthaired_121,oxford-iiit-pet/images/german_shorthaired_121.jpg,oxford-iiit-pet/annotations/trimaps/german_shorthaired_121.png,14,German Shorthaired,1,Dog
+german_shorthaired_122,oxford-iiit-pet/images/german_shorthaired_122.jpg,oxford-iiit-pet/annotations/trimaps/german_shorthaired_122.png,14,German Shorthaired,1,Dog
+german_shorthaired_128,oxford-iiit-pet/images/german_shorthaired_128.jpg,oxford-iiit-pet/annotations/trimaps/german_shorthaired_128.png,14,German Shorthaired,1,Dog
+german_shorthaired_141,oxford-iiit-pet/images/german_shorthaired_141.jpg,oxford-iiit-pet/annotations/trimaps/german_shorthaired_141.png,14,German Shorthaired,1,Dog
+german_shorthaired_152,oxford-iiit-pet/images/german_shorthaired_152.jpg,oxford-iiit-pet/annotations/trimaps/german_shorthaired_152.png,14,German Shorthaired,1,Dog
+german_shorthaired_162,oxford-iiit-pet/images/german_shorthaired_162.jpg,oxford-iiit-pet/annotations/trimaps/german_shorthaired_162.png,14,German Shorthaired,1,Dog
+german_shorthaired_163,oxford-iiit-pet/images/german_shorthaired_163.jpg,oxford-iiit-pet/annotations/trimaps/german_shorthaired_163.png,14,German Shorthaired,1,Dog
+german_shorthaired_164,oxford-iiit-pet/images/german_shorthaired_164.jpg,oxford-iiit-pet/annotations/trimaps/german_shorthaired_164.png,14,German Shorthaired,1,Dog
+german_shorthaired_171,oxford-iiit-pet/images/german_shorthaired_171.jpg,oxford-iiit-pet/annotations/trimaps/german_shorthaired_171.png,14,German Shorthaired,1,Dog
+german_shorthaired_172,oxford-iiit-pet/images/german_shorthaired_172.jpg,oxford-iiit-pet/annotations/trimaps/german_shorthaired_172.png,14,German Shorthaired,1,Dog
+german_shorthaired_173,oxford-iiit-pet/images/german_shorthaired_173.jpg,oxford-iiit-pet/annotations/trimaps/german_shorthaired_173.png,14,German Shorthaired,1,Dog
+german_shorthaired_178,oxford-iiit-pet/images/german_shorthaired_178.jpg,oxford-iiit-pet/annotations/trimaps/german_shorthaired_178.png,14,German Shorthaired,1,Dog
+german_shorthaired_18,oxford-iiit-pet/images/german_shorthaired_18.jpg,oxford-iiit-pet/annotations/trimaps/german_shorthaired_18.png,14,German Shorthaired,1,Dog
+german_shorthaired_185,oxford-iiit-pet/images/german_shorthaired_185.jpg,oxford-iiit-pet/annotations/trimaps/german_shorthaired_185.png,14,German Shorthaired,1,Dog
+german_shorthaired_187,oxford-iiit-pet/images/german_shorthaired_187.jpg,oxford-iiit-pet/annotations/trimaps/german_shorthaired_187.png,14,German Shorthaired,1,Dog
+great_pyrenees_109,oxford-iiit-pet/images/great_pyrenees_109.jpg,oxford-iiit-pet/annotations/trimaps/great_pyrenees_109.png,15,Great Pyrenees,1,Dog
+great_pyrenees_11,oxford-iiit-pet/images/great_pyrenees_11.jpg,oxford-iiit-pet/annotations/trimaps/great_pyrenees_11.png,15,Great Pyrenees,1,Dog
+great_pyrenees_112,oxford-iiit-pet/images/great_pyrenees_112.jpg,oxford-iiit-pet/annotations/trimaps/great_pyrenees_112.png,15,Great Pyrenees,1,Dog
+great_pyrenees_121,oxford-iiit-pet/images/great_pyrenees_121.jpg,oxford-iiit-pet/annotations/trimaps/great_pyrenees_121.png,15,Great Pyrenees,1,Dog
+great_pyrenees_132,oxford-iiit-pet/images/great_pyrenees_132.jpg,oxford-iiit-pet/annotations/trimaps/great_pyrenees_132.png,15,Great Pyrenees,1,Dog
+great_pyrenees_134,oxford-iiit-pet/images/great_pyrenees_134.jpg,oxford-iiit-pet/annotations/trimaps/great_pyrenees_134.png,15,Great Pyrenees,1,Dog
+great_pyrenees_138,oxford-iiit-pet/images/great_pyrenees_138.jpg,oxford-iiit-pet/annotations/trimaps/great_pyrenees_138.png,15,Great Pyrenees,1,Dog
+great_pyrenees_140,oxford-iiit-pet/images/great_pyrenees_140.jpg,oxford-iiit-pet/annotations/trimaps/great_pyrenees_140.png,15,Great Pyrenees,1,Dog
+great_pyrenees_143,oxford-iiit-pet/images/great_pyrenees_143.jpg,oxford-iiit-pet/annotations/trimaps/great_pyrenees_143.png,15,Great Pyrenees,1,Dog
+great_pyrenees_15,oxford-iiit-pet/images/great_pyrenees_15.jpg,oxford-iiit-pet/annotations/trimaps/great_pyrenees_15.png,15,Great Pyrenees,1,Dog
+great_pyrenees_152,oxford-iiit-pet/images/great_pyrenees_152.jpg,oxford-iiit-pet/annotations/trimaps/great_pyrenees_152.png,15,Great Pyrenees,1,Dog
+great_pyrenees_154,oxford-iiit-pet/images/great_pyrenees_154.jpg,oxford-iiit-pet/annotations/trimaps/great_pyrenees_154.png,15,Great Pyrenees,1,Dog
+great_pyrenees_155,oxford-iiit-pet/images/great_pyrenees_155.jpg,oxford-iiit-pet/annotations/trimaps/great_pyrenees_155.png,15,Great Pyrenees,1,Dog
+great_pyrenees_156,oxford-iiit-pet/images/great_pyrenees_156.jpg,oxford-iiit-pet/annotations/trimaps/great_pyrenees_156.png,15,Great Pyrenees,1,Dog
+great_pyrenees_160,oxford-iiit-pet/images/great_pyrenees_160.jpg,oxford-iiit-pet/annotations/trimaps/great_pyrenees_160.png,15,Great Pyrenees,1,Dog
+great_pyrenees_162,oxford-iiit-pet/images/great_pyrenees_162.jpg,oxford-iiit-pet/annotations/trimaps/great_pyrenees_162.png,15,Great Pyrenees,1,Dog
+great_pyrenees_163,oxford-iiit-pet/images/great_pyrenees_163.jpg,oxford-iiit-pet/annotations/trimaps/great_pyrenees_163.png,15,Great Pyrenees,1,Dog
+great_pyrenees_165,oxford-iiit-pet/images/great_pyrenees_165.jpg,oxford-iiit-pet/annotations/trimaps/great_pyrenees_165.png,15,Great Pyrenees,1,Dog
+great_pyrenees_169,oxford-iiit-pet/images/great_pyrenees_169.jpg,oxford-iiit-pet/annotations/trimaps/great_pyrenees_169.png,15,Great Pyrenees,1,Dog
+great_pyrenees_179,oxford-iiit-pet/images/great_pyrenees_179.jpg,oxford-iiit-pet/annotations/trimaps/great_pyrenees_179.png,15,Great Pyrenees,1,Dog
+havanese_104,oxford-iiit-pet/images/havanese_104.jpg,oxford-iiit-pet/annotations/trimaps/havanese_104.png,16,Havanese,1,Dog
+havanese_110,oxford-iiit-pet/images/havanese_110.jpg,oxford-iiit-pet/annotations/trimaps/havanese_110.png,16,Havanese,1,Dog
+havanese_116,oxford-iiit-pet/images/havanese_116.jpg,oxford-iiit-pet/annotations/trimaps/havanese_116.png,16,Havanese,1,Dog
+havanese_129,oxford-iiit-pet/images/havanese_129.jpg,oxford-iiit-pet/annotations/trimaps/havanese_129.png,16,Havanese,1,Dog
+havanese_135,oxford-iiit-pet/images/havanese_135.jpg,oxford-iiit-pet/annotations/trimaps/havanese_135.png,16,Havanese,1,Dog
+havanese_136,oxford-iiit-pet/images/havanese_136.jpg,oxford-iiit-pet/annotations/trimaps/havanese_136.png,16,Havanese,1,Dog
+havanese_137,oxford-iiit-pet/images/havanese_137.jpg,oxford-iiit-pet/annotations/trimaps/havanese_137.png,16,Havanese,1,Dog
+havanese_14,oxford-iiit-pet/images/havanese_14.jpg,oxford-iiit-pet/annotations/trimaps/havanese_14.png,16,Havanese,1,Dog
+havanese_142,oxford-iiit-pet/images/havanese_142.jpg,oxford-iiit-pet/annotations/trimaps/havanese_142.png,16,Havanese,1,Dog
+havanese_147,oxford-iiit-pet/images/havanese_147.jpg,oxford-iiit-pet/annotations/trimaps/havanese_147.png,16,Havanese,1,Dog
+havanese_152,oxford-iiit-pet/images/havanese_152.jpg,oxford-iiit-pet/annotations/trimaps/havanese_152.png,16,Havanese,1,Dog
+havanese_156,oxford-iiit-pet/images/havanese_156.jpg,oxford-iiit-pet/annotations/trimaps/havanese_156.png,16,Havanese,1,Dog
+havanese_169,oxford-iiit-pet/images/havanese_169.jpg,oxford-iiit-pet/annotations/trimaps/havanese_169.png,16,Havanese,1,Dog
+havanese_171,oxford-iiit-pet/images/havanese_171.jpg,oxford-iiit-pet/annotations/trimaps/havanese_171.png,16,Havanese,1,Dog
+havanese_179,oxford-iiit-pet/images/havanese_179.jpg,oxford-iiit-pet/annotations/trimaps/havanese_179.png,16,Havanese,1,Dog
+havanese_18,oxford-iiit-pet/images/havanese_18.jpg,oxford-iiit-pet/annotations/trimaps/havanese_18.png,16,Havanese,1,Dog
+havanese_181,oxford-iiit-pet/images/havanese_181.jpg,oxford-iiit-pet/annotations/trimaps/havanese_181.png,16,Havanese,1,Dog
+havanese_188,oxford-iiit-pet/images/havanese_188.jpg,oxford-iiit-pet/annotations/trimaps/havanese_188.png,16,Havanese,1,Dog
+havanese_189,oxford-iiit-pet/images/havanese_189.jpg,oxford-iiit-pet/annotations/trimaps/havanese_189.png,16,Havanese,1,Dog
+havanese_190,oxford-iiit-pet/images/havanese_190.jpg,oxford-iiit-pet/annotations/trimaps/havanese_190.png,16,Havanese,1,Dog
+japanese_chin_100,oxford-iiit-pet/images/japanese_chin_100.jpg,oxford-iiit-pet/annotations/trimaps/japanese_chin_100.png,17,Japanese Chin,1,Dog
+japanese_chin_102,oxford-iiit-pet/images/japanese_chin_102.jpg,oxford-iiit-pet/annotations/trimaps/japanese_chin_102.png,17,Japanese Chin,1,Dog
+japanese_chin_110,oxford-iiit-pet/images/japanese_chin_110.jpg,oxford-iiit-pet/annotations/trimaps/japanese_chin_110.png,17,Japanese Chin,1,Dog
+japanese_chin_112,oxford-iiit-pet/images/japanese_chin_112.jpg,oxford-iiit-pet/annotations/trimaps/japanese_chin_112.png,17,Japanese Chin,1,Dog
+japanese_chin_119,oxford-iiit-pet/images/japanese_chin_119.jpg,oxford-iiit-pet/annotations/trimaps/japanese_chin_119.png,17,Japanese Chin,1,Dog
+japanese_chin_123,oxford-iiit-pet/images/japanese_chin_123.jpg,oxford-iiit-pet/annotations/trimaps/japanese_chin_123.png,17,Japanese Chin,1,Dog
+japanese_chin_125,oxford-iiit-pet/images/japanese_chin_125.jpg,oxford-iiit-pet/annotations/trimaps/japanese_chin_125.png,17,Japanese Chin,1,Dog
+japanese_chin_128,oxford-iiit-pet/images/japanese_chin_128.jpg,oxford-iiit-pet/annotations/trimaps/japanese_chin_128.png,17,Japanese Chin,1,Dog
+japanese_chin_134,oxford-iiit-pet/images/japanese_chin_134.jpg,oxford-iiit-pet/annotations/trimaps/japanese_chin_134.png,17,Japanese Chin,1,Dog
+japanese_chin_140,oxford-iiit-pet/images/japanese_chin_140.jpg,oxford-iiit-pet/annotations/trimaps/japanese_chin_140.png,17,Japanese Chin,1,Dog
+japanese_chin_141,oxford-iiit-pet/images/japanese_chin_141.jpg,oxford-iiit-pet/annotations/trimaps/japanese_chin_141.png,17,Japanese Chin,1,Dog
+japanese_chin_167,oxford-iiit-pet/images/japanese_chin_167.jpg,oxford-iiit-pet/annotations/trimaps/japanese_chin_167.png,17,Japanese Chin,1,Dog
+japanese_chin_17,oxford-iiit-pet/images/japanese_chin_17.jpg,oxford-iiit-pet/annotations/trimaps/japanese_chin_17.png,17,Japanese Chin,1,Dog
+japanese_chin_172,oxford-iiit-pet/images/japanese_chin_172.jpg,oxford-iiit-pet/annotations/trimaps/japanese_chin_172.png,17,Japanese Chin,1,Dog
+japanese_chin_175,oxford-iiit-pet/images/japanese_chin_175.jpg,oxford-iiit-pet/annotations/trimaps/japanese_chin_175.png,17,Japanese Chin,1,Dog
+japanese_chin_18,oxford-iiit-pet/images/japanese_chin_18.jpg,oxford-iiit-pet/annotations/trimaps/japanese_chin_18.png,17,Japanese Chin,1,Dog
+japanese_chin_181,oxford-iiit-pet/images/japanese_chin_181.jpg,oxford-iiit-pet/annotations/trimaps/japanese_chin_181.png,17,Japanese Chin,1,Dog
+japanese_chin_187,oxford-iiit-pet/images/japanese_chin_187.jpg,oxford-iiit-pet/annotations/trimaps/japanese_chin_187.png,17,Japanese Chin,1,Dog
+japanese_chin_188,oxford-iiit-pet/images/japanese_chin_188.jpg,oxford-iiit-pet/annotations/trimaps/japanese_chin_188.png,17,Japanese Chin,1,Dog
+japanese_chin_190,oxford-iiit-pet/images/japanese_chin_190.jpg,oxford-iiit-pet/annotations/trimaps/japanese_chin_190.png,17,Japanese Chin,1,Dog
+keeshond_100,oxford-iiit-pet/images/keeshond_100.jpg,oxford-iiit-pet/annotations/trimaps/keeshond_100.png,18,Keeshond,1,Dog
+keeshond_117,oxford-iiit-pet/images/keeshond_117.jpg,oxford-iiit-pet/annotations/trimaps/keeshond_117.png,18,Keeshond,1,Dog
+keeshond_122,oxford-iiit-pet/images/keeshond_122.jpg,oxford-iiit-pet/annotations/trimaps/keeshond_122.png,18,Keeshond,1,Dog
+keeshond_126,oxford-iiit-pet/images/keeshond_126.jpg,oxford-iiit-pet/annotations/trimaps/keeshond_126.png,18,Keeshond,1,Dog
+keeshond_128,oxford-iiit-pet/images/keeshond_128.jpg,oxford-iiit-pet/annotations/trimaps/keeshond_128.png,18,Keeshond,1,Dog
+keeshond_129,oxford-iiit-pet/images/keeshond_129.jpg,oxford-iiit-pet/annotations/trimaps/keeshond_129.png,18,Keeshond,1,Dog
+keeshond_135,oxford-iiit-pet/images/keeshond_135.jpg,oxford-iiit-pet/annotations/trimaps/keeshond_135.png,18,Keeshond,1,Dog
+keeshond_140,oxford-iiit-pet/images/keeshond_140.jpg,oxford-iiit-pet/annotations/trimaps/keeshond_140.png,18,Keeshond,1,Dog
+keeshond_148,oxford-iiit-pet/images/keeshond_148.jpg,oxford-iiit-pet/annotations/trimaps/keeshond_148.png,18,Keeshond,1,Dog
+keeshond_166,oxford-iiit-pet/images/keeshond_166.jpg,oxford-iiit-pet/annotations/trimaps/keeshond_166.png,18,Keeshond,1,Dog
+keeshond_168,oxford-iiit-pet/images/keeshond_168.jpg,oxford-iiit-pet/annotations/trimaps/keeshond_168.png,18,Keeshond,1,Dog
+keeshond_169,oxford-iiit-pet/images/keeshond_169.jpg,oxford-iiit-pet/annotations/trimaps/keeshond_169.png,18,Keeshond,1,Dog
+keeshond_170,oxford-iiit-pet/images/keeshond_170.jpg,oxford-iiit-pet/annotations/trimaps/keeshond_170.png,18,Keeshond,1,Dog
+keeshond_171,oxford-iiit-pet/images/keeshond_171.jpg,oxford-iiit-pet/annotations/trimaps/keeshond_171.png,18,Keeshond,1,Dog
+keeshond_176,oxford-iiit-pet/images/keeshond_176.jpg,oxford-iiit-pet/annotations/trimaps/keeshond_176.png,18,Keeshond,1,Dog
+keeshond_177,oxford-iiit-pet/images/keeshond_177.jpg,oxford-iiit-pet/annotations/trimaps/keeshond_177.png,18,Keeshond,1,Dog
+keeshond_181,oxford-iiit-pet/images/keeshond_181.jpg,oxford-iiit-pet/annotations/trimaps/keeshond_181.png,18,Keeshond,1,Dog
+keeshond_182,oxford-iiit-pet/images/keeshond_182.jpg,oxford-iiit-pet/annotations/trimaps/keeshond_182.png,18,Keeshond,1,Dog
+keeshond_184,oxford-iiit-pet/images/keeshond_184.jpg,oxford-iiit-pet/annotations/trimaps/keeshond_184.png,18,Keeshond,1,Dog
+keeshond_188,oxford-iiit-pet/images/keeshond_188.jpg,oxford-iiit-pet/annotations/trimaps/keeshond_188.png,18,Keeshond,1,Dog
+leonberger_101,oxford-iiit-pet/images/leonberger_101.jpg,oxford-iiit-pet/annotations/trimaps/leonberger_101.png,19,Leonberger,1,Dog
+leonberger_104,oxford-iiit-pet/images/leonberger_104.jpg,oxford-iiit-pet/annotations/trimaps/leonberger_104.png,19,Leonberger,1,Dog
+leonberger_106,oxford-iiit-pet/images/leonberger_106.jpg,oxford-iiit-pet/annotations/trimaps/leonberger_106.png,19,Leonberger,1,Dog
+leonberger_11,oxford-iiit-pet/images/leonberger_11.jpg,oxford-iiit-pet/annotations/trimaps/leonberger_11.png,19,Leonberger,1,Dog
+leonberger_112,oxford-iiit-pet/images/leonberger_112.jpg,oxford-iiit-pet/annotations/trimaps/leonberger_112.png,19,Leonberger,1,Dog
+leonberger_115,oxford-iiit-pet/images/leonberger_115.jpg,oxford-iiit-pet/annotations/trimaps/leonberger_115.png,19,Leonberger,1,Dog
+leonberger_118,oxford-iiit-pet/images/leonberger_118.jpg,oxford-iiit-pet/annotations/trimaps/leonberger_118.png,19,Leonberger,1,Dog
+leonberger_122,oxford-iiit-pet/images/leonberger_122.jpg,oxford-iiit-pet/annotations/trimaps/leonberger_122.png,19,Leonberger,1,Dog
+leonberger_13,oxford-iiit-pet/images/leonberger_13.jpg,oxford-iiit-pet/annotations/trimaps/leonberger_13.png,19,Leonberger,1,Dog
+leonberger_131,oxford-iiit-pet/images/leonberger_131.jpg,oxford-iiit-pet/annotations/trimaps/leonberger_131.png,19,Leonberger,1,Dog
+leonberger_134,oxford-iiit-pet/images/leonberger_134.jpg,oxford-iiit-pet/annotations/trimaps/leonberger_134.png,19,Leonberger,1,Dog
+leonberger_135,oxford-iiit-pet/images/leonberger_135.jpg,oxford-iiit-pet/annotations/trimaps/leonberger_135.png,19,Leonberger,1,Dog
+leonberger_137,oxford-iiit-pet/images/leonberger_137.jpg,oxford-iiit-pet/annotations/trimaps/leonberger_137.png,19,Leonberger,1,Dog
+leonberger_145,oxford-iiit-pet/images/leonberger_145.jpg,oxford-iiit-pet/annotations/trimaps/leonberger_145.png,19,Leonberger,1,Dog
+leonberger_151,oxford-iiit-pet/images/leonberger_151.jpg,oxford-iiit-pet/annotations/trimaps/leonberger_151.png,19,Leonberger,1,Dog
+leonberger_159,oxford-iiit-pet/images/leonberger_159.jpg,oxford-iiit-pet/annotations/trimaps/leonberger_159.png,19,Leonberger,1,Dog
+leonberger_170,oxford-iiit-pet/images/leonberger_170.jpg,oxford-iiit-pet/annotations/trimaps/leonberger_170.png,19,Leonberger,1,Dog
+leonberger_181,oxford-iiit-pet/images/leonberger_181.jpg,oxford-iiit-pet/annotations/trimaps/leonberger_181.png,19,Leonberger,1,Dog
+leonberger_186,oxford-iiit-pet/images/leonberger_186.jpg,oxford-iiit-pet/annotations/trimaps/leonberger_186.png,19,Leonberger,1,Dog
+leonberger_188,oxford-iiit-pet/images/leonberger_188.jpg,oxford-iiit-pet/annotations/trimaps/leonberger_188.png,19,Leonberger,1,Dog
+Maine_Coon_1,oxford-iiit-pet/images/Maine_Coon_1.jpg,oxford-iiit-pet/annotations/trimaps/Maine_Coon_1.png,20,Maine Coon,0,Cat
+Maine_Coon_105,oxford-iiit-pet/images/Maine_Coon_105.jpg,oxford-iiit-pet/annotations/trimaps/Maine_Coon_105.png,20,Maine Coon,0,Cat
+Maine_Coon_126,oxford-iiit-pet/images/Maine_Coon_126.jpg,oxford-iiit-pet/annotations/trimaps/Maine_Coon_126.png,20,Maine Coon,0,Cat
+Maine_Coon_132,oxford-iiit-pet/images/Maine_Coon_132.jpg,oxford-iiit-pet/annotations/trimaps/Maine_Coon_132.png,20,Maine Coon,0,Cat
+Maine_Coon_140,oxford-iiit-pet/images/Maine_Coon_140.jpg,oxford-iiit-pet/annotations/trimaps/Maine_Coon_140.png,20,Maine Coon,0,Cat
+Maine_Coon_141,oxford-iiit-pet/images/Maine_Coon_141.jpg,oxford-iiit-pet/annotations/trimaps/Maine_Coon_141.png,20,Maine Coon,0,Cat
+Maine_Coon_145,oxford-iiit-pet/images/Maine_Coon_145.jpg,oxford-iiit-pet/annotations/trimaps/Maine_Coon_145.png,20,Maine Coon,0,Cat
+Maine_Coon_146,oxford-iiit-pet/images/Maine_Coon_146.jpg,oxford-iiit-pet/annotations/trimaps/Maine_Coon_146.png,20,Maine Coon,0,Cat
+Maine_Coon_147,oxford-iiit-pet/images/Maine_Coon_147.jpg,oxford-iiit-pet/annotations/trimaps/Maine_Coon_147.png,20,Maine Coon,0,Cat
+Maine_Coon_152,oxford-iiit-pet/images/Maine_Coon_152.jpg,oxford-iiit-pet/annotations/trimaps/Maine_Coon_152.png,20,Maine Coon,0,Cat
+Maine_Coon_154,oxford-iiit-pet/images/Maine_Coon_154.jpg,oxford-iiit-pet/annotations/trimaps/Maine_Coon_154.png,20,Maine Coon,0,Cat
+Maine_Coon_159,oxford-iiit-pet/images/Maine_Coon_159.jpg,oxford-iiit-pet/annotations/trimaps/Maine_Coon_159.png,20,Maine Coon,0,Cat
+Maine_Coon_16,oxford-iiit-pet/images/Maine_Coon_16.jpg,oxford-iiit-pet/annotations/trimaps/Maine_Coon_16.png,20,Maine Coon,0,Cat
+Maine_Coon_19,oxford-iiit-pet/images/Maine_Coon_19.jpg,oxford-iiit-pet/annotations/trimaps/Maine_Coon_19.png,20,Maine Coon,0,Cat
+Maine_Coon_193,oxford-iiit-pet/images/Maine_Coon_193.jpg,oxford-iiit-pet/annotations/trimaps/Maine_Coon_193.png,20,Maine Coon,0,Cat
+Maine_Coon_194,oxford-iiit-pet/images/Maine_Coon_194.jpg,oxford-iiit-pet/annotations/trimaps/Maine_Coon_194.png,20,Maine Coon,0,Cat
+Maine_Coon_206,oxford-iiit-pet/images/Maine_Coon_206.jpg,oxford-iiit-pet/annotations/trimaps/Maine_Coon_206.png,20,Maine Coon,0,Cat
+Maine_Coon_207,oxford-iiit-pet/images/Maine_Coon_207.jpg,oxford-iiit-pet/annotations/trimaps/Maine_Coon_207.png,20,Maine Coon,0,Cat
+Maine_Coon_210,oxford-iiit-pet/images/Maine_Coon_210.jpg,oxford-iiit-pet/annotations/trimaps/Maine_Coon_210.png,20,Maine Coon,0,Cat
+Maine_Coon_219,oxford-iiit-pet/images/Maine_Coon_219.jpg,oxford-iiit-pet/annotations/trimaps/Maine_Coon_219.png,20,Maine Coon,0,Cat
+miniature_pinscher_103,oxford-iiit-pet/images/miniature_pinscher_103.jpg,oxford-iiit-pet/annotations/trimaps/miniature_pinscher_103.png,21,Miniature Pinscher,1,Dog
+miniature_pinscher_11,oxford-iiit-pet/images/miniature_pinscher_11.jpg,oxford-iiit-pet/annotations/trimaps/miniature_pinscher_11.png,21,Miniature Pinscher,1,Dog
+miniature_pinscher_112,oxford-iiit-pet/images/miniature_pinscher_112.jpg,oxford-iiit-pet/annotations/trimaps/miniature_pinscher_112.png,21,Miniature Pinscher,1,Dog
+miniature_pinscher_121,oxford-iiit-pet/images/miniature_pinscher_121.jpg,oxford-iiit-pet/annotations/trimaps/miniature_pinscher_121.png,21,Miniature Pinscher,1,Dog
+miniature_pinscher_122,oxford-iiit-pet/images/miniature_pinscher_122.jpg,oxford-iiit-pet/annotations/trimaps/miniature_pinscher_122.png,21,Miniature Pinscher,1,Dog
+miniature_pinscher_124,oxford-iiit-pet/images/miniature_pinscher_124.jpg,oxford-iiit-pet/annotations/trimaps/miniature_pinscher_124.png,21,Miniature Pinscher,1,Dog
+miniature_pinscher_132,oxford-iiit-pet/images/miniature_pinscher_132.jpg,oxford-iiit-pet/annotations/trimaps/miniature_pinscher_132.png,21,Miniature Pinscher,1,Dog
+miniature_pinscher_138,oxford-iiit-pet/images/miniature_pinscher_138.jpg,oxford-iiit-pet/annotations/trimaps/miniature_pinscher_138.png,21,Miniature Pinscher,1,Dog
+miniature_pinscher_139,oxford-iiit-pet/images/miniature_pinscher_139.jpg,oxford-iiit-pet/annotations/trimaps/miniature_pinscher_139.png,21,Miniature Pinscher,1,Dog
+miniature_pinscher_142,oxford-iiit-pet/images/miniature_pinscher_142.jpg,oxford-iiit-pet/annotations/trimaps/miniature_pinscher_142.png,21,Miniature Pinscher,1,Dog
+miniature_pinscher_159,oxford-iiit-pet/images/miniature_pinscher_159.jpg,oxford-iiit-pet/annotations/trimaps/miniature_pinscher_159.png,21,Miniature Pinscher,1,Dog
+miniature_pinscher_162,oxford-iiit-pet/images/miniature_pinscher_162.jpg,oxford-iiit-pet/annotations/trimaps/miniature_pinscher_162.png,21,Miniature Pinscher,1,Dog
+miniature_pinscher_164,oxford-iiit-pet/images/miniature_pinscher_164.jpg,oxford-iiit-pet/annotations/trimaps/miniature_pinscher_164.png,21,Miniature Pinscher,1,Dog
+miniature_pinscher_170,oxford-iiit-pet/images/miniature_pinscher_170.jpg,oxford-iiit-pet/annotations/trimaps/miniature_pinscher_170.png,21,Miniature Pinscher,1,Dog
+miniature_pinscher_176,oxford-iiit-pet/images/miniature_pinscher_176.jpg,oxford-iiit-pet/annotations/trimaps/miniature_pinscher_176.png,21,Miniature Pinscher,1,Dog
+miniature_pinscher_179,oxford-iiit-pet/images/miniature_pinscher_179.jpg,oxford-iiit-pet/annotations/trimaps/miniature_pinscher_179.png,21,Miniature Pinscher,1,Dog
+miniature_pinscher_183,oxford-iiit-pet/images/miniature_pinscher_183.jpg,oxford-iiit-pet/annotations/trimaps/miniature_pinscher_183.png,21,Miniature Pinscher,1,Dog
+miniature_pinscher_185,oxford-iiit-pet/images/miniature_pinscher_185.jpg,oxford-iiit-pet/annotations/trimaps/miniature_pinscher_185.png,21,Miniature Pinscher,1,Dog
+miniature_pinscher_187,oxford-iiit-pet/images/miniature_pinscher_187.jpg,oxford-iiit-pet/annotations/trimaps/miniature_pinscher_187.png,21,Miniature Pinscher,1,Dog
+miniature_pinscher_189,oxford-iiit-pet/images/miniature_pinscher_189.jpg,oxford-iiit-pet/annotations/trimaps/miniature_pinscher_189.png,21,Miniature Pinscher,1,Dog
+newfoundland_109,oxford-iiit-pet/images/newfoundland_109.jpg,oxford-iiit-pet/annotations/trimaps/newfoundland_109.png,22,Newfoundland,1,Dog
+newfoundland_112,oxford-iiit-pet/images/newfoundland_112.jpg,oxford-iiit-pet/annotations/trimaps/newfoundland_112.png,22,Newfoundland,1,Dog
+newfoundland_115,oxford-iiit-pet/images/newfoundland_115.jpg,oxford-iiit-pet/annotations/trimaps/newfoundland_115.png,22,Newfoundland,1,Dog
+newfoundland_116,oxford-iiit-pet/images/newfoundland_116.jpg,oxford-iiit-pet/annotations/trimaps/newfoundland_116.png,22,Newfoundland,1,Dog
+newfoundland_118,oxford-iiit-pet/images/newfoundland_118.jpg,oxford-iiit-pet/annotations/trimaps/newfoundland_118.png,22,Newfoundland,1,Dog
+newfoundland_119,oxford-iiit-pet/images/newfoundland_119.jpg,oxford-iiit-pet/annotations/trimaps/newfoundland_119.png,22,Newfoundland,1,Dog
+newfoundland_128,oxford-iiit-pet/images/newfoundland_128.jpg,oxford-iiit-pet/annotations/trimaps/newfoundland_128.png,22,Newfoundland,1,Dog
+newfoundland_129,oxford-iiit-pet/images/newfoundland_129.jpg,oxford-iiit-pet/annotations/trimaps/newfoundland_129.png,22,Newfoundland,1,Dog
+newfoundland_130,oxford-iiit-pet/images/newfoundland_130.jpg,oxford-iiit-pet/annotations/trimaps/newfoundland_130.png,22,Newfoundland,1,Dog
+newfoundland_131,oxford-iiit-pet/images/newfoundland_131.jpg,oxford-iiit-pet/annotations/trimaps/newfoundland_131.png,22,Newfoundland,1,Dog
+newfoundland_132,oxford-iiit-pet/images/newfoundland_132.jpg,oxford-iiit-pet/annotations/trimaps/newfoundland_132.png,22,Newfoundland,1,Dog
+newfoundland_141,oxford-iiit-pet/images/newfoundland_141.jpg,oxford-iiit-pet/annotations/trimaps/newfoundland_141.png,22,Newfoundland,1,Dog
+newfoundland_142,oxford-iiit-pet/images/newfoundland_142.jpg,oxford-iiit-pet/annotations/trimaps/newfoundland_142.png,22,Newfoundland,1,Dog
+newfoundland_143,oxford-iiit-pet/images/newfoundland_143.jpg,oxford-iiit-pet/annotations/trimaps/newfoundland_143.png,22,Newfoundland,1,Dog
+newfoundland_149,oxford-iiit-pet/images/newfoundland_149.jpg,oxford-iiit-pet/annotations/trimaps/newfoundland_149.png,22,Newfoundland,1,Dog
+newfoundland_165,oxford-iiit-pet/images/newfoundland_165.jpg,oxford-iiit-pet/annotations/trimaps/newfoundland_165.png,22,Newfoundland,1,Dog
+newfoundland_167,oxford-iiit-pet/images/newfoundland_167.jpg,oxford-iiit-pet/annotations/trimaps/newfoundland_167.png,22,Newfoundland,1,Dog
+newfoundland_17,oxford-iiit-pet/images/newfoundland_17.jpg,oxford-iiit-pet/annotations/trimaps/newfoundland_17.png,22,Newfoundland,1,Dog
+newfoundland_176,oxford-iiit-pet/images/newfoundland_176.jpg,oxford-iiit-pet/annotations/trimaps/newfoundland_176.png,22,Newfoundland,1,Dog
+Persian_100,oxford-iiit-pet/images/Persian_100.jpg,oxford-iiit-pet/annotations/trimaps/Persian_100.png,23,Persian,0,Cat
+Persian_102,oxford-iiit-pet/images/Persian_102.jpg,oxford-iiit-pet/annotations/trimaps/Persian_102.png,23,Persian,0,Cat
+Persian_105,oxford-iiit-pet/images/Persian_105.jpg,oxford-iiit-pet/annotations/trimaps/Persian_105.png,23,Persian,0,Cat
+Persian_11,oxford-iiit-pet/images/Persian_11.jpg,oxford-iiit-pet/annotations/trimaps/Persian_11.png,23,Persian,0,Cat
+Persian_115,oxford-iiit-pet/images/Persian_115.jpg,oxford-iiit-pet/annotations/trimaps/Persian_115.png,23,Persian,0,Cat
+Persian_116,oxford-iiit-pet/images/Persian_116.jpg,oxford-iiit-pet/annotations/trimaps/Persian_116.png,23,Persian,0,Cat
+Persian_120,oxford-iiit-pet/images/Persian_120.jpg,oxford-iiit-pet/annotations/trimaps/Persian_120.png,23,Persian,0,Cat
+Persian_121,oxford-iiit-pet/images/Persian_121.jpg,oxford-iiit-pet/annotations/trimaps/Persian_121.png,23,Persian,0,Cat
+Persian_122,oxford-iiit-pet/images/Persian_122.jpg,oxford-iiit-pet/annotations/trimaps/Persian_122.png,23,Persian,0,Cat
+Persian_131,oxford-iiit-pet/images/Persian_131.jpg,oxford-iiit-pet/annotations/trimaps/Persian_131.png,23,Persian,0,Cat
+Persian_16,oxford-iiit-pet/images/Persian_16.jpg,oxford-iiit-pet/annotations/trimaps/Persian_16.png,23,Persian,0,Cat
+Persian_17,oxford-iiit-pet/images/Persian_17.jpg,oxford-iiit-pet/annotations/trimaps/Persian_17.png,23,Persian,0,Cat
+Persian_174,oxford-iiit-pet/images/Persian_174.jpg,oxford-iiit-pet/annotations/trimaps/Persian_174.png,23,Persian,0,Cat
+Persian_189,oxford-iiit-pet/images/Persian_189.jpg,oxford-iiit-pet/annotations/trimaps/Persian_189.png,23,Persian,0,Cat
+Persian_193,oxford-iiit-pet/images/Persian_193.jpg,oxford-iiit-pet/annotations/trimaps/Persian_193.png,23,Persian,0,Cat
+Persian_196,oxford-iiit-pet/images/Persian_196.jpg,oxford-iiit-pet/annotations/trimaps/Persian_196.png,23,Persian,0,Cat
+Persian_200,oxford-iiit-pet/images/Persian_200.jpg,oxford-iiit-pet/annotations/trimaps/Persian_200.png,23,Persian,0,Cat
+Persian_202,oxford-iiit-pet/images/Persian_202.jpg,oxford-iiit-pet/annotations/trimaps/Persian_202.png,23,Persian,0,Cat
+Persian_206,oxford-iiit-pet/images/Persian_206.jpg,oxford-iiit-pet/annotations/trimaps/Persian_206.png,23,Persian,0,Cat
+Persian_217,oxford-iiit-pet/images/Persian_217.jpg,oxford-iiit-pet/annotations/trimaps/Persian_217.png,23,Persian,0,Cat
+pomeranian_100,oxford-iiit-pet/images/pomeranian_100.jpg,oxford-iiit-pet/annotations/trimaps/pomeranian_100.png,24,Pomeranian,1,Dog
+pomeranian_104,oxford-iiit-pet/images/pomeranian_104.jpg,oxford-iiit-pet/annotations/trimaps/pomeranian_104.png,24,Pomeranian,1,Dog
+pomeranian_11,oxford-iiit-pet/images/pomeranian_11.jpg,oxford-iiit-pet/annotations/trimaps/pomeranian_11.png,24,Pomeranian,1,Dog
+pomeranian_110,oxford-iiit-pet/images/pomeranian_110.jpg,oxford-iiit-pet/annotations/trimaps/pomeranian_110.png,24,Pomeranian,1,Dog
+pomeranian_115,oxford-iiit-pet/images/pomeranian_115.jpg,oxford-iiit-pet/annotations/trimaps/pomeranian_115.png,24,Pomeranian,1,Dog
+pomeranian_117,oxford-iiit-pet/images/pomeranian_117.jpg,oxford-iiit-pet/annotations/trimaps/pomeranian_117.png,24,Pomeranian,1,Dog
+pomeranian_121,oxford-iiit-pet/images/pomeranian_121.jpg,oxford-iiit-pet/annotations/trimaps/pomeranian_121.png,24,Pomeranian,1,Dog
+pomeranian_127,oxford-iiit-pet/images/pomeranian_127.jpg,oxford-iiit-pet/annotations/trimaps/pomeranian_127.png,24,Pomeranian,1,Dog
+pomeranian_128,oxford-iiit-pet/images/pomeranian_128.jpg,oxford-iiit-pet/annotations/trimaps/pomeranian_128.png,24,Pomeranian,1,Dog
+pomeranian_138,oxford-iiit-pet/images/pomeranian_138.jpg,oxford-iiit-pet/annotations/trimaps/pomeranian_138.png,24,Pomeranian,1,Dog
+pomeranian_14,oxford-iiit-pet/images/pomeranian_14.jpg,oxford-iiit-pet/annotations/trimaps/pomeranian_14.png,24,Pomeranian,1,Dog
+pomeranian_153,oxford-iiit-pet/images/pomeranian_153.jpg,oxford-iiit-pet/annotations/trimaps/pomeranian_153.png,24,Pomeranian,1,Dog
+pomeranian_156,oxford-iiit-pet/images/pomeranian_156.jpg,oxford-iiit-pet/annotations/trimaps/pomeranian_156.png,24,Pomeranian,1,Dog
+pomeranian_160,oxford-iiit-pet/images/pomeranian_160.jpg,oxford-iiit-pet/annotations/trimaps/pomeranian_160.png,24,Pomeranian,1,Dog
+pomeranian_17,oxford-iiit-pet/images/pomeranian_17.jpg,oxford-iiit-pet/annotations/trimaps/pomeranian_17.png,24,Pomeranian,1,Dog
+pomeranian_170,oxford-iiit-pet/images/pomeranian_170.jpg,oxford-iiit-pet/annotations/trimaps/pomeranian_170.png,24,Pomeranian,1,Dog
+pomeranian_182,oxford-iiit-pet/images/pomeranian_182.jpg,oxford-iiit-pet/annotations/trimaps/pomeranian_182.png,24,Pomeranian,1,Dog
+pomeranian_183,oxford-iiit-pet/images/pomeranian_183.jpg,oxford-iiit-pet/annotations/trimaps/pomeranian_183.png,24,Pomeranian,1,Dog
+pomeranian_185,oxford-iiit-pet/images/pomeranian_185.jpg,oxford-iiit-pet/annotations/trimaps/pomeranian_185.png,24,Pomeranian,1,Dog
+pomeranian_190,oxford-iiit-pet/images/pomeranian_190.jpg,oxford-iiit-pet/annotations/trimaps/pomeranian_190.png,24,Pomeranian,1,Dog
+pug_10,oxford-iiit-pet/images/pug_10.jpg,oxford-iiit-pet/annotations/trimaps/pug_10.png,25,Pug,1,Dog
+pug_100,oxford-iiit-pet/images/pug_100.jpg,oxford-iiit-pet/annotations/trimaps/pug_100.png,25,Pug,1,Dog
+pug_107,oxford-iiit-pet/images/pug_107.jpg,oxford-iiit-pet/annotations/trimaps/pug_107.png,25,Pug,1,Dog
+pug_108,oxford-iiit-pet/images/pug_108.jpg,oxford-iiit-pet/annotations/trimaps/pug_108.png,25,Pug,1,Dog
+pug_110,oxford-iiit-pet/images/pug_110.jpg,oxford-iiit-pet/annotations/trimaps/pug_110.png,25,Pug,1,Dog
+pug_115,oxford-iiit-pet/images/pug_115.jpg,oxford-iiit-pet/annotations/trimaps/pug_115.png,25,Pug,1,Dog
+pug_119,oxford-iiit-pet/images/pug_119.jpg,oxford-iiit-pet/annotations/trimaps/pug_119.png,25,Pug,1,Dog
+pug_126,oxford-iiit-pet/images/pug_126.jpg,oxford-iiit-pet/annotations/trimaps/pug_126.png,25,Pug,1,Dog
+pug_134,oxford-iiit-pet/images/pug_134.jpg,oxford-iiit-pet/annotations/trimaps/pug_134.png,25,Pug,1,Dog
+pug_137,oxford-iiit-pet/images/pug_137.jpg,oxford-iiit-pet/annotations/trimaps/pug_137.png,25,Pug,1,Dog
+pug_138,oxford-iiit-pet/images/pug_138.jpg,oxford-iiit-pet/annotations/trimaps/pug_138.png,25,Pug,1,Dog
+pug_143,oxford-iiit-pet/images/pug_143.jpg,oxford-iiit-pet/annotations/trimaps/pug_143.png,25,Pug,1,Dog
+pug_147,oxford-iiit-pet/images/pug_147.jpg,oxford-iiit-pet/annotations/trimaps/pug_147.png,25,Pug,1,Dog
+pug_153,oxford-iiit-pet/images/pug_153.jpg,oxford-iiit-pet/annotations/trimaps/pug_153.png,25,Pug,1,Dog
+pug_155,oxford-iiit-pet/images/pug_155.jpg,oxford-iiit-pet/annotations/trimaps/pug_155.png,25,Pug,1,Dog
+pug_159,oxford-iiit-pet/images/pug_159.jpg,oxford-iiit-pet/annotations/trimaps/pug_159.png,25,Pug,1,Dog
+pug_185,oxford-iiit-pet/images/pug_185.jpg,oxford-iiit-pet/annotations/trimaps/pug_185.png,25,Pug,1,Dog
+pug_187,oxford-iiit-pet/images/pug_187.jpg,oxford-iiit-pet/annotations/trimaps/pug_187.png,25,Pug,1,Dog
+pug_189,oxford-iiit-pet/images/pug_189.jpg,oxford-iiit-pet/annotations/trimaps/pug_189.png,25,Pug,1,Dog
+pug_191,oxford-iiit-pet/images/pug_191.jpg,oxford-iiit-pet/annotations/trimaps/pug_191.png,25,Pug,1,Dog
+Ragdoll_110,oxford-iiit-pet/images/Ragdoll_110.jpg,oxford-iiit-pet/annotations/trimaps/Ragdoll_110.png,26,Ragdoll,0,Cat
+Ragdoll_111,oxford-iiit-pet/images/Ragdoll_111.jpg,oxford-iiit-pet/annotations/trimaps/Ragdoll_111.png,26,Ragdoll,0,Cat
+Ragdoll_115,oxford-iiit-pet/images/Ragdoll_115.jpg,oxford-iiit-pet/annotations/trimaps/Ragdoll_115.png,26,Ragdoll,0,Cat
+Ragdoll_117,oxford-iiit-pet/images/Ragdoll_117.jpg,oxford-iiit-pet/annotations/trimaps/Ragdoll_117.png,26,Ragdoll,0,Cat
+Ragdoll_118,oxford-iiit-pet/images/Ragdoll_118.jpg,oxford-iiit-pet/annotations/trimaps/Ragdoll_118.png,26,Ragdoll,0,Cat
+Ragdoll_122,oxford-iiit-pet/images/Ragdoll_122.jpg,oxford-iiit-pet/annotations/trimaps/Ragdoll_122.png,26,Ragdoll,0,Cat
+Ragdoll_126,oxford-iiit-pet/images/Ragdoll_126.jpg,oxford-iiit-pet/annotations/trimaps/Ragdoll_126.png,26,Ragdoll,0,Cat
+Ragdoll_130,oxford-iiit-pet/images/Ragdoll_130.jpg,oxford-iiit-pet/annotations/trimaps/Ragdoll_130.png,26,Ragdoll,0,Cat
+Ragdoll_132,oxford-iiit-pet/images/Ragdoll_132.jpg,oxford-iiit-pet/annotations/trimaps/Ragdoll_132.png,26,Ragdoll,0,Cat
+Ragdoll_140,oxford-iiit-pet/images/Ragdoll_140.jpg,oxford-iiit-pet/annotations/trimaps/Ragdoll_140.png,26,Ragdoll,0,Cat
+Ragdoll_145,oxford-iiit-pet/images/Ragdoll_145.jpg,oxford-iiit-pet/annotations/trimaps/Ragdoll_145.png,26,Ragdoll,0,Cat
+Ragdoll_152,oxford-iiit-pet/images/Ragdoll_152.jpg,oxford-iiit-pet/annotations/trimaps/Ragdoll_152.png,26,Ragdoll,0,Cat
+Ragdoll_156,oxford-iiit-pet/images/Ragdoll_156.jpg,oxford-iiit-pet/annotations/trimaps/Ragdoll_156.png,26,Ragdoll,0,Cat
+Ragdoll_160,oxford-iiit-pet/images/Ragdoll_160.jpg,oxford-iiit-pet/annotations/trimaps/Ragdoll_160.png,26,Ragdoll,0,Cat
+Ragdoll_175,oxford-iiit-pet/images/Ragdoll_175.jpg,oxford-iiit-pet/annotations/trimaps/Ragdoll_175.png,26,Ragdoll,0,Cat
+Ragdoll_18,oxford-iiit-pet/images/Ragdoll_18.jpg,oxford-iiit-pet/annotations/trimaps/Ragdoll_18.png,26,Ragdoll,0,Cat
+Ragdoll_185,oxford-iiit-pet/images/Ragdoll_185.jpg,oxford-iiit-pet/annotations/trimaps/Ragdoll_185.png,26,Ragdoll,0,Cat
+Ragdoll_199,oxford-iiit-pet/images/Ragdoll_199.jpg,oxford-iiit-pet/annotations/trimaps/Ragdoll_199.png,26,Ragdoll,0,Cat
+Ragdoll_201,oxford-iiit-pet/images/Ragdoll_201.jpg,oxford-iiit-pet/annotations/trimaps/Ragdoll_201.png,26,Ragdoll,0,Cat
+Ragdoll_202,oxford-iiit-pet/images/Ragdoll_202.jpg,oxford-iiit-pet/annotations/trimaps/Ragdoll_202.png,26,Ragdoll,0,Cat
+Russian_Blue_101,oxford-iiit-pet/images/Russian_Blue_101.jpg,oxford-iiit-pet/annotations/trimaps/Russian_Blue_101.png,27,Russian Blue,0,Cat
+Russian_Blue_108,oxford-iiit-pet/images/Russian_Blue_108.jpg,oxford-iiit-pet/annotations/trimaps/Russian_Blue_108.png,27,Russian Blue,0,Cat
+Russian_Blue_114,oxford-iiit-pet/images/Russian_Blue_114.jpg,oxford-iiit-pet/annotations/trimaps/Russian_Blue_114.png,27,Russian Blue,0,Cat
+Russian_Blue_118,oxford-iiit-pet/images/Russian_Blue_118.jpg,oxford-iiit-pet/annotations/trimaps/Russian_Blue_118.png,27,Russian Blue,0,Cat
+Russian_Blue_119,oxford-iiit-pet/images/Russian_Blue_119.jpg,oxford-iiit-pet/annotations/trimaps/Russian_Blue_119.png,27,Russian Blue,0,Cat
+Russian_Blue_122,oxford-iiit-pet/images/Russian_Blue_122.jpg,oxford-iiit-pet/annotations/trimaps/Russian_Blue_122.png,27,Russian Blue,0,Cat
+Russian_Blue_124,oxford-iiit-pet/images/Russian_Blue_124.jpg,oxford-iiit-pet/annotations/trimaps/Russian_Blue_124.png,27,Russian Blue,0,Cat
+Russian_Blue_136,oxford-iiit-pet/images/Russian_Blue_136.jpg,oxford-iiit-pet/annotations/trimaps/Russian_Blue_136.png,27,Russian Blue,0,Cat
+Russian_Blue_137,oxford-iiit-pet/images/Russian_Blue_137.jpg,oxford-iiit-pet/annotations/trimaps/Russian_Blue_137.png,27,Russian Blue,0,Cat
+Russian_Blue_154,oxford-iiit-pet/images/Russian_Blue_154.jpg,oxford-iiit-pet/annotations/trimaps/Russian_Blue_154.png,27,Russian Blue,0,Cat
+Russian_Blue_156,oxford-iiit-pet/images/Russian_Blue_156.jpg,oxford-iiit-pet/annotations/trimaps/Russian_Blue_156.png,27,Russian Blue,0,Cat
+Russian_Blue_158,oxford-iiit-pet/images/Russian_Blue_158.jpg,oxford-iiit-pet/annotations/trimaps/Russian_Blue_158.png,27,Russian Blue,0,Cat
+Russian_Blue_170,oxford-iiit-pet/images/Russian_Blue_170.jpg,oxford-iiit-pet/annotations/trimaps/Russian_Blue_170.png,27,Russian Blue,0,Cat
+Russian_Blue_174,oxford-iiit-pet/images/Russian_Blue_174.jpg,oxford-iiit-pet/annotations/trimaps/Russian_Blue_174.png,27,Russian Blue,0,Cat
+Russian_Blue_175,oxford-iiit-pet/images/Russian_Blue_175.jpg,oxford-iiit-pet/annotations/trimaps/Russian_Blue_175.png,27,Russian Blue,0,Cat
+Russian_Blue_182,oxford-iiit-pet/images/Russian_Blue_182.jpg,oxford-iiit-pet/annotations/trimaps/Russian_Blue_182.png,27,Russian Blue,0,Cat
+Russian_Blue_184,oxford-iiit-pet/images/Russian_Blue_184.jpg,oxford-iiit-pet/annotations/trimaps/Russian_Blue_184.png,27,Russian Blue,0,Cat
+Russian_Blue_192,oxford-iiit-pet/images/Russian_Blue_192.jpg,oxford-iiit-pet/annotations/trimaps/Russian_Blue_192.png,27,Russian Blue,0,Cat
+Russian_Blue_195,oxford-iiit-pet/images/Russian_Blue_195.jpg,oxford-iiit-pet/annotations/trimaps/Russian_Blue_195.png,27,Russian Blue,0,Cat
+Russian_Blue_200,oxford-iiit-pet/images/Russian_Blue_200.jpg,oxford-iiit-pet/annotations/trimaps/Russian_Blue_200.png,27,Russian Blue,0,Cat
+saint_bernard_10,oxford-iiit-pet/images/saint_bernard_10.jpg,oxford-iiit-pet/annotations/trimaps/saint_bernard_10.png,28,Saint Bernard,1,Dog
+saint_bernard_102,oxford-iiit-pet/images/saint_bernard_102.jpg,oxford-iiit-pet/annotations/trimaps/saint_bernard_102.png,28,Saint Bernard,1,Dog
+saint_bernard_103,oxford-iiit-pet/images/saint_bernard_103.jpg,oxford-iiit-pet/annotations/trimaps/saint_bernard_103.png,28,Saint Bernard,1,Dog
+saint_bernard_118,oxford-iiit-pet/images/saint_bernard_118.jpg,oxford-iiit-pet/annotations/trimaps/saint_bernard_118.png,28,Saint Bernard,1,Dog
+saint_bernard_120,oxford-iiit-pet/images/saint_bernard_120.jpg,oxford-iiit-pet/annotations/trimaps/saint_bernard_120.png,28,Saint Bernard,1,Dog
+saint_bernard_130,oxford-iiit-pet/images/saint_bernard_130.jpg,oxford-iiit-pet/annotations/trimaps/saint_bernard_130.png,28,Saint Bernard,1,Dog
+saint_bernard_132,oxford-iiit-pet/images/saint_bernard_132.jpg,oxford-iiit-pet/annotations/trimaps/saint_bernard_132.png,28,Saint Bernard,1,Dog
+saint_bernard_134,oxford-iiit-pet/images/saint_bernard_134.jpg,oxford-iiit-pet/annotations/trimaps/saint_bernard_134.png,28,Saint Bernard,1,Dog
+saint_bernard_136,oxford-iiit-pet/images/saint_bernard_136.jpg,oxford-iiit-pet/annotations/trimaps/saint_bernard_136.png,28,Saint Bernard,1,Dog
+saint_bernard_140,oxford-iiit-pet/images/saint_bernard_140.jpg,oxford-iiit-pet/annotations/trimaps/saint_bernard_140.png,28,Saint Bernard,1,Dog
+saint_bernard_143,oxford-iiit-pet/images/saint_bernard_143.jpg,oxford-iiit-pet/annotations/trimaps/saint_bernard_143.png,28,Saint Bernard,1,Dog
+saint_bernard_148,oxford-iiit-pet/images/saint_bernard_148.jpg,oxford-iiit-pet/annotations/trimaps/saint_bernard_148.png,28,Saint Bernard,1,Dog
+saint_bernard_150,oxford-iiit-pet/images/saint_bernard_150.jpg,oxford-iiit-pet/annotations/trimaps/saint_bernard_150.png,28,Saint Bernard,1,Dog
+saint_bernard_157,oxford-iiit-pet/images/saint_bernard_157.jpg,oxford-iiit-pet/annotations/trimaps/saint_bernard_157.png,28,Saint Bernard,1,Dog
+saint_bernard_162,oxford-iiit-pet/images/saint_bernard_162.jpg,oxford-iiit-pet/annotations/trimaps/saint_bernard_162.png,28,Saint Bernard,1,Dog
+saint_bernard_166,oxford-iiit-pet/images/saint_bernard_166.jpg,oxford-iiit-pet/annotations/trimaps/saint_bernard_166.png,28,Saint Bernard,1,Dog
+saint_bernard_175,oxford-iiit-pet/images/saint_bernard_175.jpg,oxford-iiit-pet/annotations/trimaps/saint_bernard_175.png,28,Saint Bernard,1,Dog
+saint_bernard_180,oxford-iiit-pet/images/saint_bernard_180.jpg,oxford-iiit-pet/annotations/trimaps/saint_bernard_180.png,28,Saint Bernard,1,Dog
+saint_bernard_182,oxford-iiit-pet/images/saint_bernard_182.jpg,oxford-iiit-pet/annotations/trimaps/saint_bernard_182.png,28,Saint Bernard,1,Dog
+saint_bernard_190,oxford-iiit-pet/images/saint_bernard_190.jpg,oxford-iiit-pet/annotations/trimaps/saint_bernard_190.png,28,Saint Bernard,1,Dog
+samoyed_100,oxford-iiit-pet/images/samoyed_100.jpg,oxford-iiit-pet/annotations/trimaps/samoyed_100.png,29,Samoyed,1,Dog
+samoyed_103,oxford-iiit-pet/images/samoyed_103.jpg,oxford-iiit-pet/annotations/trimaps/samoyed_103.png,29,Samoyed,1,Dog
+samoyed_113,oxford-iiit-pet/images/samoyed_113.jpg,oxford-iiit-pet/annotations/trimaps/samoyed_113.png,29,Samoyed,1,Dog
+samoyed_114,oxford-iiit-pet/images/samoyed_114.jpg,oxford-iiit-pet/annotations/trimaps/samoyed_114.png,29,Samoyed,1,Dog
+samoyed_119,oxford-iiit-pet/images/samoyed_119.jpg,oxford-iiit-pet/annotations/trimaps/samoyed_119.png,29,Samoyed,1,Dog
+samoyed_133,oxford-iiit-pet/images/samoyed_133.jpg,oxford-iiit-pet/annotations/trimaps/samoyed_133.png,29,Samoyed,1,Dog
+samoyed_134,oxford-iiit-pet/images/samoyed_134.jpg,oxford-iiit-pet/annotations/trimaps/samoyed_134.png,29,Samoyed,1,Dog
+samoyed_135,oxford-iiit-pet/images/samoyed_135.jpg,oxford-iiit-pet/annotations/trimaps/samoyed_135.png,29,Samoyed,1,Dog
+samoyed_145,oxford-iiit-pet/images/samoyed_145.jpg,oxford-iiit-pet/annotations/trimaps/samoyed_145.png,29,Samoyed,1,Dog
+samoyed_150,oxford-iiit-pet/images/samoyed_150.jpg,oxford-iiit-pet/annotations/trimaps/samoyed_150.png,29,Samoyed,1,Dog
+samoyed_153,oxford-iiit-pet/images/samoyed_153.jpg,oxford-iiit-pet/annotations/trimaps/samoyed_153.png,29,Samoyed,1,Dog
+samoyed_158,oxford-iiit-pet/images/samoyed_158.jpg,oxford-iiit-pet/annotations/trimaps/samoyed_158.png,29,Samoyed,1,Dog
+samoyed_159,oxford-iiit-pet/images/samoyed_159.jpg,oxford-iiit-pet/annotations/trimaps/samoyed_159.png,29,Samoyed,1,Dog
+samoyed_162,oxford-iiit-pet/images/samoyed_162.jpg,oxford-iiit-pet/annotations/trimaps/samoyed_162.png,29,Samoyed,1,Dog
+samoyed_166,oxford-iiit-pet/images/samoyed_166.jpg,oxford-iiit-pet/annotations/trimaps/samoyed_166.png,29,Samoyed,1,Dog
+samoyed_168,oxford-iiit-pet/images/samoyed_168.jpg,oxford-iiit-pet/annotations/trimaps/samoyed_168.png,29,Samoyed,1,Dog
+samoyed_176,oxford-iiit-pet/images/samoyed_176.jpg,oxford-iiit-pet/annotations/trimaps/samoyed_176.png,29,Samoyed,1,Dog
+samoyed_185,oxford-iiit-pet/images/samoyed_185.jpg,oxford-iiit-pet/annotations/trimaps/samoyed_185.png,29,Samoyed,1,Dog
+samoyed_188,oxford-iiit-pet/images/samoyed_188.jpg,oxford-iiit-pet/annotations/trimaps/samoyed_188.png,29,Samoyed,1,Dog
+samoyed_189,oxford-iiit-pet/images/samoyed_189.jpg,oxford-iiit-pet/annotations/trimaps/samoyed_189.png,29,Samoyed,1,Dog
+scottish_terrier_10,oxford-iiit-pet/images/scottish_terrier_10.jpg,oxford-iiit-pet/annotations/trimaps/scottish_terrier_10.png,30,Scottish Terrier,1,Dog
+scottish_terrier_101,oxford-iiit-pet/images/scottish_terrier_101.jpg,oxford-iiit-pet/annotations/trimaps/scottish_terrier_101.png,30,Scottish Terrier,1,Dog
+scottish_terrier_102,oxford-iiit-pet/images/scottish_terrier_102.jpg,oxford-iiit-pet/annotations/trimaps/scottish_terrier_102.png,30,Scottish Terrier,1,Dog
+scottish_terrier_107,oxford-iiit-pet/images/scottish_terrier_107.jpg,oxford-iiit-pet/annotations/trimaps/scottish_terrier_107.png,30,Scottish Terrier,1,Dog
+scottish_terrier_109,oxford-iiit-pet/images/scottish_terrier_109.jpg,oxford-iiit-pet/annotations/trimaps/scottish_terrier_109.png,30,Scottish Terrier,1,Dog
+scottish_terrier_11,oxford-iiit-pet/images/scottish_terrier_11.jpg,oxford-iiit-pet/annotations/trimaps/scottish_terrier_11.png,30,Scottish Terrier,1,Dog
+scottish_terrier_110,oxford-iiit-pet/images/scottish_terrier_110.jpg,oxford-iiit-pet/annotations/trimaps/scottish_terrier_110.png,30,Scottish Terrier,1,Dog
+scottish_terrier_113,oxford-iiit-pet/images/scottish_terrier_113.jpg,oxford-iiit-pet/annotations/trimaps/scottish_terrier_113.png,30,Scottish Terrier,1,Dog
+scottish_terrier_116,oxford-iiit-pet/images/scottish_terrier_116.jpg,oxford-iiit-pet/annotations/trimaps/scottish_terrier_116.png,30,Scottish Terrier,1,Dog
+scottish_terrier_118,oxford-iiit-pet/images/scottish_terrier_118.jpg,oxford-iiit-pet/annotations/trimaps/scottish_terrier_118.png,30,Scottish Terrier,1,Dog
+scottish_terrier_121,oxford-iiit-pet/images/scottish_terrier_121.jpg,oxford-iiit-pet/annotations/trimaps/scottish_terrier_121.png,30,Scottish Terrier,1,Dog
+scottish_terrier_123,oxford-iiit-pet/images/scottish_terrier_123.jpg,oxford-iiit-pet/annotations/trimaps/scottish_terrier_123.png,30,Scottish Terrier,1,Dog
+scottish_terrier_124,oxford-iiit-pet/images/scottish_terrier_124.jpg,oxford-iiit-pet/annotations/trimaps/scottish_terrier_124.png,30,Scottish Terrier,1,Dog
+scottish_terrier_126,oxford-iiit-pet/images/scottish_terrier_126.jpg,oxford-iiit-pet/annotations/trimaps/scottish_terrier_126.png,30,Scottish Terrier,1,Dog
+scottish_terrier_128,oxford-iiit-pet/images/scottish_terrier_128.jpg,oxford-iiit-pet/annotations/trimaps/scottish_terrier_128.png,30,Scottish Terrier,1,Dog
+scottish_terrier_13,oxford-iiit-pet/images/scottish_terrier_13.jpg,oxford-iiit-pet/annotations/trimaps/scottish_terrier_13.png,30,Scottish Terrier,1,Dog
+scottish_terrier_140,oxford-iiit-pet/images/scottish_terrier_140.jpg,oxford-iiit-pet/annotations/trimaps/scottish_terrier_140.png,30,Scottish Terrier,1,Dog
+scottish_terrier_152,oxford-iiit-pet/images/scottish_terrier_152.jpg,oxford-iiit-pet/annotations/trimaps/scottish_terrier_152.png,30,Scottish Terrier,1,Dog
+scottish_terrier_156,oxford-iiit-pet/images/scottish_terrier_156.jpg,oxford-iiit-pet/annotations/trimaps/scottish_terrier_156.png,30,Scottish Terrier,1,Dog
+scottish_terrier_161,oxford-iiit-pet/images/scottish_terrier_161.jpg,oxford-iiit-pet/annotations/trimaps/scottish_terrier_161.png,30,Scottish Terrier,1,Dog
+shiba_inu_104,oxford-iiit-pet/images/shiba_inu_104.jpg,oxford-iiit-pet/annotations/trimaps/shiba_inu_104.png,31,Shiba Inu,1,Dog
+shiba_inu_111,oxford-iiit-pet/images/shiba_inu_111.jpg,oxford-iiit-pet/annotations/trimaps/shiba_inu_111.png,31,Shiba Inu,1,Dog
+shiba_inu_116,oxford-iiit-pet/images/shiba_inu_116.jpg,oxford-iiit-pet/annotations/trimaps/shiba_inu_116.png,31,Shiba Inu,1,Dog
+shiba_inu_12,oxford-iiit-pet/images/shiba_inu_12.jpg,oxford-iiit-pet/annotations/trimaps/shiba_inu_12.png,31,Shiba Inu,1,Dog
+shiba_inu_121,oxford-iiit-pet/images/shiba_inu_121.jpg,oxford-iiit-pet/annotations/trimaps/shiba_inu_121.png,31,Shiba Inu,1,Dog
+shiba_inu_126,oxford-iiit-pet/images/shiba_inu_126.jpg,oxford-iiit-pet/annotations/trimaps/shiba_inu_126.png,31,Shiba Inu,1,Dog
+shiba_inu_130,oxford-iiit-pet/images/shiba_inu_130.jpg,oxford-iiit-pet/annotations/trimaps/shiba_inu_130.png,31,Shiba Inu,1,Dog
+shiba_inu_133,oxford-iiit-pet/images/shiba_inu_133.jpg,oxford-iiit-pet/annotations/trimaps/shiba_inu_133.png,31,Shiba Inu,1,Dog
+shiba_inu_135,oxford-iiit-pet/images/shiba_inu_135.jpg,oxford-iiit-pet/annotations/trimaps/shiba_inu_135.png,31,Shiba Inu,1,Dog
+shiba_inu_141,oxford-iiit-pet/images/shiba_inu_141.jpg,oxford-iiit-pet/annotations/trimaps/shiba_inu_141.png,31,Shiba Inu,1,Dog
+shiba_inu_156,oxford-iiit-pet/images/shiba_inu_156.jpg,oxford-iiit-pet/annotations/trimaps/shiba_inu_156.png,31,Shiba Inu,1,Dog
+shiba_inu_159,oxford-iiit-pet/images/shiba_inu_159.jpg,oxford-iiit-pet/annotations/trimaps/shiba_inu_159.png,31,Shiba Inu,1,Dog
+shiba_inu_170,oxford-iiit-pet/images/shiba_inu_170.jpg,oxford-iiit-pet/annotations/trimaps/shiba_inu_170.png,31,Shiba Inu,1,Dog
+shiba_inu_176,oxford-iiit-pet/images/shiba_inu_176.jpg,oxford-iiit-pet/annotations/trimaps/shiba_inu_176.png,31,Shiba Inu,1,Dog
+shiba_inu_18,oxford-iiit-pet/images/shiba_inu_18.jpg,oxford-iiit-pet/annotations/trimaps/shiba_inu_18.png,31,Shiba Inu,1,Dog
+shiba_inu_181,oxford-iiit-pet/images/shiba_inu_181.jpg,oxford-iiit-pet/annotations/trimaps/shiba_inu_181.png,31,Shiba Inu,1,Dog
+shiba_inu_19,oxford-iiit-pet/images/shiba_inu_19.jpg,oxford-iiit-pet/annotations/trimaps/shiba_inu_19.png,31,Shiba Inu,1,Dog
+shiba_inu_192,oxford-iiit-pet/images/shiba_inu_192.jpg,oxford-iiit-pet/annotations/trimaps/shiba_inu_192.png,31,Shiba Inu,1,Dog
+shiba_inu_195,oxford-iiit-pet/images/shiba_inu_195.jpg,oxford-iiit-pet/annotations/trimaps/shiba_inu_195.png,31,Shiba Inu,1,Dog
+shiba_inu_198,oxford-iiit-pet/images/shiba_inu_198.jpg,oxford-iiit-pet/annotations/trimaps/shiba_inu_198.png,31,Shiba Inu,1,Dog
+Siamese_100,oxford-iiit-pet/images/Siamese_100.jpg,oxford-iiit-pet/annotations/trimaps/Siamese_100.png,32,Siamese,0,Cat
+Siamese_103,oxford-iiit-pet/images/Siamese_103.jpg,oxford-iiit-pet/annotations/trimaps/Siamese_103.png,32,Siamese,0,Cat
+Siamese_106,oxford-iiit-pet/images/Siamese_106.jpg,oxford-iiit-pet/annotations/trimaps/Siamese_106.png,32,Siamese,0,Cat
+Siamese_127,oxford-iiit-pet/images/Siamese_127.jpg,oxford-iiit-pet/annotations/trimaps/Siamese_127.png,32,Siamese,0,Cat
+Siamese_130,oxford-iiit-pet/images/Siamese_130.jpg,oxford-iiit-pet/annotations/trimaps/Siamese_130.png,32,Siamese,0,Cat
+Siamese_135,oxford-iiit-pet/images/Siamese_135.jpg,oxford-iiit-pet/annotations/trimaps/Siamese_135.png,32,Siamese,0,Cat
+Siamese_140,oxford-iiit-pet/images/Siamese_140.jpg,oxford-iiit-pet/annotations/trimaps/Siamese_140.png,32,Siamese,0,Cat
+Siamese_144,oxford-iiit-pet/images/Siamese_144.jpg,oxford-iiit-pet/annotations/trimaps/Siamese_144.png,32,Siamese,0,Cat
+Siamese_151,oxford-iiit-pet/images/Siamese_151.jpg,oxford-iiit-pet/annotations/trimaps/Siamese_151.png,32,Siamese,0,Cat
+Siamese_157,oxford-iiit-pet/images/Siamese_157.jpg,oxford-iiit-pet/annotations/trimaps/Siamese_157.png,32,Siamese,0,Cat
+Siamese_161,oxford-iiit-pet/images/Siamese_161.jpg,oxford-iiit-pet/annotations/trimaps/Siamese_161.png,32,Siamese,0,Cat
+Siamese_172,oxford-iiit-pet/images/Siamese_172.jpg,oxford-iiit-pet/annotations/trimaps/Siamese_172.png,32,Siamese,0,Cat
+Siamese_173,oxford-iiit-pet/images/Siamese_173.jpg,oxford-iiit-pet/annotations/trimaps/Siamese_173.png,32,Siamese,0,Cat
+Siamese_178,oxford-iiit-pet/images/Siamese_178.jpg,oxford-iiit-pet/annotations/trimaps/Siamese_178.png,32,Siamese,0,Cat
+Siamese_179,oxford-iiit-pet/images/Siamese_179.jpg,oxford-iiit-pet/annotations/trimaps/Siamese_179.png,32,Siamese,0,Cat
+Siamese_182,oxford-iiit-pet/images/Siamese_182.jpg,oxford-iiit-pet/annotations/trimaps/Siamese_182.png,32,Siamese,0,Cat
+Siamese_193,oxford-iiit-pet/images/Siamese_193.jpg,oxford-iiit-pet/annotations/trimaps/Siamese_193.png,32,Siamese,0,Cat
+Siamese_200,oxford-iiit-pet/images/Siamese_200.jpg,oxford-iiit-pet/annotations/trimaps/Siamese_200.png,32,Siamese,0,Cat
+Siamese_206,oxford-iiit-pet/images/Siamese_206.jpg,oxford-iiit-pet/annotations/trimaps/Siamese_206.png,32,Siamese,0,Cat
+Siamese_207,oxford-iiit-pet/images/Siamese_207.jpg,oxford-iiit-pet/annotations/trimaps/Siamese_207.png,32,Siamese,0,Cat
+Sphynx_102,oxford-iiit-pet/images/Sphynx_102.jpg,oxford-iiit-pet/annotations/trimaps/Sphynx_102.png,33,Sphynx,0,Cat
+Sphynx_111,oxford-iiit-pet/images/Sphynx_111.jpg,oxford-iiit-pet/annotations/trimaps/Sphynx_111.png,33,Sphynx,0,Cat
+Sphynx_116,oxford-iiit-pet/images/Sphynx_116.jpg,oxford-iiit-pet/annotations/trimaps/Sphynx_116.png,33,Sphynx,0,Cat
+Sphynx_117,oxford-iiit-pet/images/Sphynx_117.jpg,oxford-iiit-pet/annotations/trimaps/Sphynx_117.png,33,Sphynx,0,Cat
+Sphynx_133,oxford-iiit-pet/images/Sphynx_133.jpg,oxford-iiit-pet/annotations/trimaps/Sphynx_133.png,33,Sphynx,0,Cat
+Sphynx_144,oxford-iiit-pet/images/Sphynx_144.jpg,oxford-iiit-pet/annotations/trimaps/Sphynx_144.png,33,Sphynx,0,Cat
+Sphynx_145,oxford-iiit-pet/images/Sphynx_145.jpg,oxford-iiit-pet/annotations/trimaps/Sphynx_145.png,33,Sphynx,0,Cat
+Sphynx_146,oxford-iiit-pet/images/Sphynx_146.jpg,oxford-iiit-pet/annotations/trimaps/Sphynx_146.png,33,Sphynx,0,Cat
+Sphynx_158,oxford-iiit-pet/images/Sphynx_158.jpg,oxford-iiit-pet/annotations/trimaps/Sphynx_158.png,33,Sphynx,0,Cat
+Sphynx_171,oxford-iiit-pet/images/Sphynx_171.jpg,oxford-iiit-pet/annotations/trimaps/Sphynx_171.png,33,Sphynx,0,Cat
+Sphynx_174,oxford-iiit-pet/images/Sphynx_174.jpg,oxford-iiit-pet/annotations/trimaps/Sphynx_174.png,33,Sphynx,0,Cat
+Sphynx_180,oxford-iiit-pet/images/Sphynx_180.jpg,oxford-iiit-pet/annotations/trimaps/Sphynx_180.png,33,Sphynx,0,Cat
+Sphynx_181,oxford-iiit-pet/images/Sphynx_181.jpg,oxford-iiit-pet/annotations/trimaps/Sphynx_181.png,33,Sphynx,0,Cat
+Sphynx_182,oxford-iiit-pet/images/Sphynx_182.jpg,oxford-iiit-pet/annotations/trimaps/Sphynx_182.png,33,Sphynx,0,Cat
+Sphynx_183,oxford-iiit-pet/images/Sphynx_183.jpg,oxford-iiit-pet/annotations/trimaps/Sphynx_183.png,33,Sphynx,0,Cat
+Sphynx_184,oxford-iiit-pet/images/Sphynx_184.jpg,oxford-iiit-pet/annotations/trimaps/Sphynx_184.png,33,Sphynx,0,Cat
+Sphynx_189,oxford-iiit-pet/images/Sphynx_189.jpg,oxford-iiit-pet/annotations/trimaps/Sphynx_189.png,33,Sphynx,0,Cat
+Sphynx_190,oxford-iiit-pet/images/Sphynx_190.jpg,oxford-iiit-pet/annotations/trimaps/Sphynx_190.png,33,Sphynx,0,Cat
+Sphynx_194,oxford-iiit-pet/images/Sphynx_194.jpg,oxford-iiit-pet/annotations/trimaps/Sphynx_194.png,33,Sphynx,0,Cat
+Sphynx_203,oxford-iiit-pet/images/Sphynx_203.jpg,oxford-iiit-pet/annotations/trimaps/Sphynx_203.png,33,Sphynx,0,Cat
+staffordshire_bull_terrier_101,oxford-iiit-pet/images/staffordshire_bull_terrier_101.jpg,oxford-iiit-pet/annotations/trimaps/staffordshire_bull_terrier_101.png,34,Staffordshire Bull Terrier,1,Dog
+staffordshire_bull_terrier_103,oxford-iiit-pet/images/staffordshire_bull_terrier_103.jpg,oxford-iiit-pet/annotations/trimaps/staffordshire_bull_terrier_103.png,34,Staffordshire Bull Terrier,1,Dog
+staffordshire_bull_terrier_111,oxford-iiit-pet/images/staffordshire_bull_terrier_111.jpg,oxford-iiit-pet/annotations/trimaps/staffordshire_bull_terrier_111.png,34,Staffordshire Bull Terrier,1,Dog
+staffordshire_bull_terrier_121,oxford-iiit-pet/images/staffordshire_bull_terrier_121.jpg,oxford-iiit-pet/annotations/trimaps/staffordshire_bull_terrier_121.png,34,Staffordshire Bull Terrier,1,Dog
+staffordshire_bull_terrier_122,oxford-iiit-pet/images/staffordshire_bull_terrier_122.jpg,oxford-iiit-pet/annotations/trimaps/staffordshire_bull_terrier_122.png,34,Staffordshire Bull Terrier,1,Dog
+staffordshire_bull_terrier_125,oxford-iiit-pet/images/staffordshire_bull_terrier_125.jpg,oxford-iiit-pet/annotations/trimaps/staffordshire_bull_terrier_125.png,34,Staffordshire Bull Terrier,1,Dog
+staffordshire_bull_terrier_139,oxford-iiit-pet/images/staffordshire_bull_terrier_139.jpg,oxford-iiit-pet/annotations/trimaps/staffordshire_bull_terrier_139.png,34,Staffordshire Bull Terrier,1,Dog
+staffordshire_bull_terrier_14,oxford-iiit-pet/images/staffordshire_bull_terrier_14.jpg,oxford-iiit-pet/annotations/trimaps/staffordshire_bull_terrier_14.png,34,Staffordshire Bull Terrier,1,Dog
+staffordshire_bull_terrier_144,oxford-iiit-pet/images/staffordshire_bull_terrier_144.jpg,oxford-iiit-pet/annotations/trimaps/staffordshire_bull_terrier_144.png,34,Staffordshire Bull Terrier,1,Dog
+staffordshire_bull_terrier_145,oxford-iiit-pet/images/staffordshire_bull_terrier_145.jpg,oxford-iiit-pet/annotations/trimaps/staffordshire_bull_terrier_145.png,34,Staffordshire Bull Terrier,1,Dog
+staffordshire_bull_terrier_155,oxford-iiit-pet/images/staffordshire_bull_terrier_155.jpg,oxford-iiit-pet/annotations/trimaps/staffordshire_bull_terrier_155.png,34,Staffordshire Bull Terrier,1,Dog
+staffordshire_bull_terrier_160,oxford-iiit-pet/images/staffordshire_bull_terrier_160.jpg,oxford-iiit-pet/annotations/trimaps/staffordshire_bull_terrier_160.png,34,Staffordshire Bull Terrier,1,Dog
+staffordshire_bull_terrier_165,oxford-iiit-pet/images/staffordshire_bull_terrier_165.jpg,oxford-iiit-pet/annotations/trimaps/staffordshire_bull_terrier_165.png,34,Staffordshire Bull Terrier,1,Dog
+staffordshire_bull_terrier_167,oxford-iiit-pet/images/staffordshire_bull_terrier_167.jpg,oxford-iiit-pet/annotations/trimaps/staffordshire_bull_terrier_167.png,34,Staffordshire Bull Terrier,1,Dog
+staffordshire_bull_terrier_172,oxford-iiit-pet/images/staffordshire_bull_terrier_172.jpg,oxford-iiit-pet/annotations/trimaps/staffordshire_bull_terrier_172.png,34,Staffordshire Bull Terrier,1,Dog
+staffordshire_bull_terrier_186,oxford-iiit-pet/images/staffordshire_bull_terrier_186.jpg,oxford-iiit-pet/annotations/trimaps/staffordshire_bull_terrier_186.png,34,Staffordshire Bull Terrier,1,Dog
+staffordshire_bull_terrier_194,oxford-iiit-pet/images/staffordshire_bull_terrier_194.jpg,oxford-iiit-pet/annotations/trimaps/staffordshire_bull_terrier_194.png,34,Staffordshire Bull Terrier,1,Dog
+staffordshire_bull_terrier_196,oxford-iiit-pet/images/staffordshire_bull_terrier_196.jpg,oxford-iiit-pet/annotations/trimaps/staffordshire_bull_terrier_196.png,34,Staffordshire Bull Terrier,1,Dog
+staffordshire_bull_terrier_198,oxford-iiit-pet/images/staffordshire_bull_terrier_198.jpg,oxford-iiit-pet/annotations/trimaps/staffordshire_bull_terrier_198.png,34,Staffordshire Bull Terrier,1,Dog
+staffordshire_bull_terrier_199,oxford-iiit-pet/images/staffordshire_bull_terrier_199.jpg,oxford-iiit-pet/annotations/trimaps/staffordshire_bull_terrier_199.png,34,Staffordshire Bull Terrier,1,Dog
+wheaten_terrier_112,oxford-iiit-pet/images/wheaten_terrier_112.jpg,oxford-iiit-pet/annotations/trimaps/wheaten_terrier_112.png,35,Wheaten Terrier,1,Dog
+wheaten_terrier_116,oxford-iiit-pet/images/wheaten_terrier_116.jpg,oxford-iiit-pet/annotations/trimaps/wheaten_terrier_116.png,35,Wheaten Terrier,1,Dog
+wheaten_terrier_12,oxford-iiit-pet/images/wheaten_terrier_12.jpg,oxford-iiit-pet/annotations/trimaps/wheaten_terrier_12.png,35,Wheaten Terrier,1,Dog
+wheaten_terrier_122,oxford-iiit-pet/images/wheaten_terrier_122.jpg,oxford-iiit-pet/annotations/trimaps/wheaten_terrier_122.png,35,Wheaten Terrier,1,Dog
+wheaten_terrier_123,oxford-iiit-pet/images/wheaten_terrier_123.jpg,oxford-iiit-pet/annotations/trimaps/wheaten_terrier_123.png,35,Wheaten Terrier,1,Dog
+wheaten_terrier_129,oxford-iiit-pet/images/wheaten_terrier_129.jpg,oxford-iiit-pet/annotations/trimaps/wheaten_terrier_129.png,35,Wheaten Terrier,1,Dog
+wheaten_terrier_142,oxford-iiit-pet/images/wheaten_terrier_142.jpg,oxford-iiit-pet/annotations/trimaps/wheaten_terrier_142.png,35,Wheaten Terrier,1,Dog
+wheaten_terrier_145,oxford-iiit-pet/images/wheaten_terrier_145.jpg,oxford-iiit-pet/annotations/trimaps/wheaten_terrier_145.png,35,Wheaten Terrier,1,Dog
+wheaten_terrier_146,oxford-iiit-pet/images/wheaten_terrier_146.jpg,oxford-iiit-pet/annotations/trimaps/wheaten_terrier_146.png,35,Wheaten Terrier,1,Dog
+wheaten_terrier_147,oxford-iiit-pet/images/wheaten_terrier_147.jpg,oxford-iiit-pet/annotations/trimaps/wheaten_terrier_147.png,35,Wheaten Terrier,1,Dog
+wheaten_terrier_149,oxford-iiit-pet/images/wheaten_terrier_149.jpg,oxford-iiit-pet/annotations/trimaps/wheaten_terrier_149.png,35,Wheaten Terrier,1,Dog
+wheaten_terrier_155,oxford-iiit-pet/images/wheaten_terrier_155.jpg,oxford-iiit-pet/annotations/trimaps/wheaten_terrier_155.png,35,Wheaten Terrier,1,Dog
+wheaten_terrier_157,oxford-iiit-pet/images/wheaten_terrier_157.jpg,oxford-iiit-pet/annotations/trimaps/wheaten_terrier_157.png,35,Wheaten Terrier,1,Dog
+wheaten_terrier_162,oxford-iiit-pet/images/wheaten_terrier_162.jpg,oxford-iiit-pet/annotations/trimaps/wheaten_terrier_162.png,35,Wheaten Terrier,1,Dog
+wheaten_terrier_167,oxford-iiit-pet/images/wheaten_terrier_167.jpg,oxford-iiit-pet/annotations/trimaps/wheaten_terrier_167.png,35,Wheaten Terrier,1,Dog
+wheaten_terrier_17,oxford-iiit-pet/images/wheaten_terrier_17.jpg,oxford-iiit-pet/annotations/trimaps/wheaten_terrier_17.png,35,Wheaten Terrier,1,Dog
+wheaten_terrier_172,oxford-iiit-pet/images/wheaten_terrier_172.jpg,oxford-iiit-pet/annotations/trimaps/wheaten_terrier_172.png,35,Wheaten Terrier,1,Dog
+wheaten_terrier_179,oxford-iiit-pet/images/wheaten_terrier_179.jpg,oxford-iiit-pet/annotations/trimaps/wheaten_terrier_179.png,35,Wheaten Terrier,1,Dog
+wheaten_terrier_183,oxford-iiit-pet/images/wheaten_terrier_183.jpg,oxford-iiit-pet/annotations/trimaps/wheaten_terrier_183.png,35,Wheaten Terrier,1,Dog
+wheaten_terrier_186,oxford-iiit-pet/images/wheaten_terrier_186.jpg,oxford-iiit-pet/annotations/trimaps/wheaten_terrier_186.png,35,Wheaten Terrier,1,Dog
+yorkshire_terrier_106,oxford-iiit-pet/images/yorkshire_terrier_106.jpg,oxford-iiit-pet/annotations/trimaps/yorkshire_terrier_106.png,36,Yorkshire Terrier,1,Dog
+yorkshire_terrier_110,oxford-iiit-pet/images/yorkshire_terrier_110.jpg,oxford-iiit-pet/annotations/trimaps/yorkshire_terrier_110.png,36,Yorkshire Terrier,1,Dog
+yorkshire_terrier_113,oxford-iiit-pet/images/yorkshire_terrier_113.jpg,oxford-iiit-pet/annotations/trimaps/yorkshire_terrier_113.png,36,Yorkshire Terrier,1,Dog
+yorkshire_terrier_114,oxford-iiit-pet/images/yorkshire_terrier_114.jpg,oxford-iiit-pet/annotations/trimaps/yorkshire_terrier_114.png,36,Yorkshire Terrier,1,Dog
+yorkshire_terrier_127,oxford-iiit-pet/images/yorkshire_terrier_127.jpg,oxford-iiit-pet/annotations/trimaps/yorkshire_terrier_127.png,36,Yorkshire Terrier,1,Dog
+yorkshire_terrier_13,oxford-iiit-pet/images/yorkshire_terrier_13.jpg,oxford-iiit-pet/annotations/trimaps/yorkshire_terrier_13.png,36,Yorkshire Terrier,1,Dog
+yorkshire_terrier_134,oxford-iiit-pet/images/yorkshire_terrier_134.jpg,oxford-iiit-pet/annotations/trimaps/yorkshire_terrier_134.png,36,Yorkshire Terrier,1,Dog
+yorkshire_terrier_135,oxford-iiit-pet/images/yorkshire_terrier_135.jpg,oxford-iiit-pet/annotations/trimaps/yorkshire_terrier_135.png,36,Yorkshire Terrier,1,Dog
+yorkshire_terrier_149,oxford-iiit-pet/images/yorkshire_terrier_149.jpg,oxford-iiit-pet/annotations/trimaps/yorkshire_terrier_149.png,36,Yorkshire Terrier,1,Dog
+yorkshire_terrier_15,oxford-iiit-pet/images/yorkshire_terrier_15.jpg,oxford-iiit-pet/annotations/trimaps/yorkshire_terrier_15.png,36,Yorkshire Terrier,1,Dog
+yorkshire_terrier_153,oxford-iiit-pet/images/yorkshire_terrier_153.jpg,oxford-iiit-pet/annotations/trimaps/yorkshire_terrier_153.png,36,Yorkshire Terrier,1,Dog
+yorkshire_terrier_154,oxford-iiit-pet/images/yorkshire_terrier_154.jpg,oxford-iiit-pet/annotations/trimaps/yorkshire_terrier_154.png,36,Yorkshire Terrier,1,Dog
+yorkshire_terrier_159,oxford-iiit-pet/images/yorkshire_terrier_159.jpg,oxford-iiit-pet/annotations/trimaps/yorkshire_terrier_159.png,36,Yorkshire Terrier,1,Dog
+yorkshire_terrier_16,oxford-iiit-pet/images/yorkshire_terrier_16.jpg,oxford-iiit-pet/annotations/trimaps/yorkshire_terrier_16.png,36,Yorkshire Terrier,1,Dog
+yorkshire_terrier_17,oxford-iiit-pet/images/yorkshire_terrier_17.jpg,oxford-iiit-pet/annotations/trimaps/yorkshire_terrier_17.png,36,Yorkshire Terrier,1,Dog
+yorkshire_terrier_174,oxford-iiit-pet/images/yorkshire_terrier_174.jpg,oxford-iiit-pet/annotations/trimaps/yorkshire_terrier_174.png,36,Yorkshire Terrier,1,Dog
+yorkshire_terrier_181,oxford-iiit-pet/images/yorkshire_terrier_181.jpg,oxford-iiit-pet/annotations/trimaps/yorkshire_terrier_181.png,36,Yorkshire Terrier,1,Dog
+yorkshire_terrier_184,oxford-iiit-pet/images/yorkshire_terrier_184.jpg,oxford-iiit-pet/annotations/trimaps/yorkshire_terrier_184.png,36,Yorkshire Terrier,1,Dog
+yorkshire_terrier_187,oxford-iiit-pet/images/yorkshire_terrier_187.jpg,oxford-iiit-pet/annotations/trimaps/yorkshire_terrier_187.png,36,Yorkshire Terrier,1,Dog
+yorkshire_terrier_188,oxford-iiit-pet/images/yorkshire_terrier_188.jpg,oxford-iiit-pet/annotations/trimaps/yorkshire_terrier_188.png,36,Yorkshire Terrier,1,Dog
