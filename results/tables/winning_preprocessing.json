@@ -1,0 +1,18 @@
+{
+  "winning_config": {
+    "name": "size_64",
+    "size": 64,
+    "filter_type": "none",
+    "filter_kernel_size": 3,
+    "gaussian_sigma": 1.0,
+    "contrast_method": "none",
+    "norm_method": "none",
+    "preserve_color": true
+  },
+  "metrics": {
+    "val_accuracy": 0.16032608695652173,
+    "val_macro_f1": 0.14977191467182208,
+    "feature_count": 1799,
+    "total_ms_per_img": 8.739
+  }
+}
