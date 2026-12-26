@@ -23,7 +23,7 @@ from torchvision.transforms import InterpolationMode
 
 from src.config import (
     BACKBONE_IMAGE_SIZE,
-    FEATURES_DIR,
+    M1_FEATURES_DIR,
     IMAGENET_MEAN,
     IMAGENET_STD,
     RAW_DATA_DIR,
@@ -35,7 +35,7 @@ from src.config import (
 from src.splits import load_split
 
 DEFAULT_BACKBONE_MODEL: str = "swin_tiny_patch4_window7_224"
-BACKBONE_METADATA_JSON: Path = FEATURES_DIR / "backbone_metadata.json"
+BACKBONE_METADATA_JSON: Path = M1_FEATURES_DIR / "backbone_metadata.json"
 
 
 # %% [Block 1] Load & Freeze Pretrained Transformer Backbone
@@ -206,7 +206,7 @@ def get_backbone_feature_specs(
 
 def cache_backbone_features(
     model_name: str = DEFAULT_BACKBONE_MODEL,
-    features_dir: Path = FEATURES_DIR,
+    features_dir: Path = M1_FEATURES_DIR,
     splits_dir: Path = SPLITS_DIR,
     raw_dir: Path = RAW_DATA_DIR,
     batch_size: int = 64,
@@ -265,7 +265,7 @@ def cache_backbone_features(
 
 def load_cached_backbone_features(
     split_name: str,
-    features_dir: Path = FEATURES_DIR,
+    features_dir: Path = M1_FEATURES_DIR,
 ) -> np.ndarray:
     """Load cached (N, D) float32 backbone embeddings for train, val, or test."""
     key = split_name.lower()

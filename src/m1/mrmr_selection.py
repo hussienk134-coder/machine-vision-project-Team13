@@ -27,8 +27,8 @@ import numpy as np
 import pandas as pd
 
 from src.config import (
-    FEATURES_DIR,
-    FIGURES_DIR,
+    M1_FEATURES_DIR,
+    M1_FIGURES_DIR,
     KNN_DISTANCES,
     KNN_K_VALUES,
     MRMR_K_VALUES,
@@ -45,8 +45,8 @@ from src.m1.knn import (
     grid_search_knn,
 )
 
-MRMR_SELECTED_JSON: Path = FEATURES_DIR / "mrmr_selected_features.json"
-FIG_MRMR_VAL_PATH: Path = FIGURES_DIR / "fig_1_mrmr_val_accuracy.png"
+MRMR_SELECTED_JSON: Path = M1_FEATURES_DIR / "mrmr_selected_features.json"
+FIG_MRMR_VAL_PATH: Path = M1_FIGURES_DIR / "fig_1_mrmr_val_accuracy.png"
 
 
 # %% [Block 1] mRMR Metadata & TRAIN-Only Selector Fitting
@@ -324,7 +324,7 @@ def save_mrmr_val_figure(
 
 
 def run_and_save_mrmr(
-    features_dir: Path = FEATURES_DIR,
+    features_dir: Path = M1_FEATURES_DIR,
     output_json: Path = MRMR_SELECTED_JSON,
     fig_path: Path = FIG_MRMR_VAL_PATH,
     k_values: Sequence[int] = MRMR_K_VALUES,

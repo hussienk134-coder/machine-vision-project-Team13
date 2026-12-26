@@ -8,7 +8,7 @@ import numpy as np
 from PIL import Image
 import pytest
 
-from src.config import BACKBONE_IMAGE_SIZE, FEATURES_DIR, IMAGENET_MEAN, IMAGENET_STD
+from src.config import BACKBONE_IMAGE_SIZE, M1_FEATURES_DIR, IMAGENET_MEAN, IMAGENET_STD
 from src.m1.backbone import (
     DEFAULT_BACKBONE_MODEL,
     PetBackboneDataset,
@@ -83,11 +83,11 @@ def test_frozen_backbone_zero_trainable_params_and_extraction(tmp_path: Path) ->
 def test_cached_backbone_files_if_present() -> None:
     """Verify cached .npy embedding matrices when already extracted to features/."""
     expected = {"train": 2944, "val": 736, "test": 3669}
-    if not all((FEATURES_DIR / f"backbone_{s}.npy").is_file() for s in expected):
+    if not all((M1_FEATURES_DIR / f"backbone_{s}.npy").is_file() for s in expected):
         pytest.skip("Backbone features not cached on disk yet.")
 
     for split_name, expected_rows in expected.items():
-        mat = load_cached_backbone_features(split_name, features_dir=FEATURES_DIR)
+        mat = load_cached_backbone_features(split_name, features_dir=M1_FEATURES_DIR)
         assert mat.shape == (expected_rows, 768)
         assert mat.dtype == np.float32
         assert np.isfinite(mat).all()

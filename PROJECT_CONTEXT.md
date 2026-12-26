@@ -21,22 +21,33 @@
 ```text
 machine-vision-project-Team13/
 ├── data/
-│   ├── raw/            # Local only (gitignored) — Oxford-IIIT Pet images & annotations
-│   └── splits/         # COMMITTED to Git — fixed TRAIN / VAL / TEST split CSV/JSON files
-├── features/           # Local/gitignored heavy .npy feature matrices + committed metadata JSON
-├── notebooks/          # Demonstration notebook for submission
-├── report/             # Figures, tables, and project report
-├── results/            # Evaluation metrics, JSON/CSV tables, confusion matrices, plots
+│   ├── raw/                # Local only (gitignored) — Oxford-IIIT Pet images & annotations
+│   └── splits/             # COMMITTED to Git — shared fixed TRAIN / VAL / TEST CSV/JSON
+├── features/
+│   ├── m1_features/        # M1 gitignored .npy feature matrices + tracked metadata JSON
+│   └── m2_features/        # M2 placeholder directory
+├── notebooks/
+│   ├── m1_notebooks/       # M1 cell-by-cell demonstration notebooks (01–11)
+│   └── m2_notebooks/       # M2 placeholder directory
+├── report/
+│   ├── m1_report/          # Milestone 1 PDF report
+│   └── m2_report/          # Milestone 2 PDF report
+├── results/
+│   ├── m1_results/         # M1 CSV/JSON tables, confusion matrices & figures
+│   └── m2_results/         # M2 CSV/JSON tables & figures
 ├── src/
-│   ├── config.py       # [NEXT TO BUILD] Central paths, SEED = 42, constants, 37 breed names
-│   ├── splits.py       # [NEXT TO BUILD] Download dataset & generate fixed stratified splits
-│   ├── m1/             # Milestone 1 modules (assigned across 5 team members)
-│   └── m2/             # Milestone 2 modules (fine-tuned classifiers & segmentation)
-├── tests/              # pytest unit tests mirroring src/ modules
+│   ├── config.py           # Central paths, SEED = 42, constants, 37 breed names
+│   ├── splits.py           # Shared dataset download & stratified split generator
+│   ├── m1/                 # Milestone 1 modules
+│   └── m2/                 # Milestone 2 modules
+├── tests/
+│   ├── test_splits.py      # Shared data/splits tests
+│   ├── m1_tests/           # Milestone 1 pytest unit tests
+│   └── m2_tests/           # Milestone 2 pytest unit tests
 ├── .gitignore
 ├── README.md
 ├── requirements.txt
-└── PROJECT_CONTEXT.md  # This file
+└── PROJECT_CONTEXT.md      # This file
 ```
 
 ---

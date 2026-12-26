@@ -25,12 +25,12 @@ import numpy as np
 import pandas as pd
 
 from src.config import (
-    FIGURES_DIR,
+    M1_FIGURES_DIR,
     NUM_CLASSES,
     RAW_DATA_DIR,
     SEED,
     SPLITS_DIR,
-    TABLES_DIR,
+    M1_TABLES_DIR,
     ensure_project_dirs,
     set_seed,
 )
@@ -48,10 +48,10 @@ from src.m1.preprocessing import (
 from src.m1.texture_descriptors import extract_glcm_features, extract_lbp_features
 from src.splits import load_split
 
-TABLE_1_1_CSV: Path = TABLES_DIR / "table_1_1_preprocessing.csv"
-WINNING_PREPROC_JSON: Path = TABLES_DIR / "winning_preprocessing.json"
-FIG_1_1_PATH: Path = FIGURES_DIR / "fig_1_1_preprocessing_examples_histograms.png"
-FIG_1_2_PATH: Path = FIGURES_DIR / "fig_1_2_preprocessing_1nn_accuracy.png"
+TABLE_1_1_CSV: Path = M1_TABLES_DIR / "table_1_1_preprocessing.csv"
+WINNING_PREPROC_JSON: Path = M1_TABLES_DIR / "winning_preprocessing.json"
+FIG_1_1_PATH: Path = M1_FIGURES_DIR / "fig_1_1_preprocessing_examples_histograms.png"
+FIG_1_2_PATH: Path = M1_FIGURES_DIR / "fig_1_2_preprocessing_1nn_accuracy.png"
 
 
 # %% [Block 1] Combined Handcrafted Feature Extractor (All 3 Families)

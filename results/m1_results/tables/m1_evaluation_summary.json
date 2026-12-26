@@ -1,0 +1,244 @@
+{
+  "seed": 42,
+  "hardware": {
+    "cpu": "Intel64 Family 6 Model 165 Stepping 2, GenuineIntel",
+    "gpu": "NVIDIA GeForce GTX 1650"
+  },
+  "best_m1_model": {
+    "feature_set": "backbone",
+    "knn_k": 3,
+    "knn_metric": "cosine",
+    "val_accuracy": 0.91712,
+    "test_accuracy": 0.892069,
+    "test_macro_f1": 0.890105
+  },
+  "distance_comparison_val": {
+    "colour": {
+      "chosen_k": 5,
+      "chosen_metric": "cosine",
+      "best_euclidean_k": 3,
+      "best_euclidean_val_acc": 0.14130434782608695,
+      "best_cosine_k": 5,
+      "best_cosine_val_acc": 0.14945652173913043,
+      "cosine_minus_euclidean_val": 0.008152173913043487,
+      "knn_test_ms_per_img": 0.0621
+    },
+    "lbp": {
+      "chosen_k": 5,
+      "chosen_metric": "cosine",
+      "best_euclidean_k": 5,
+      "best_euclidean_val_acc": 0.10054347826086957,
+      "best_cosine_k": 5,
+      "best_cosine_val_acc": 0.12907608695652173,
+      "cosine_minus_euclidean_val": 0.028532608695652162,
+      "knn_test_ms_per_img": 0.2158
+    },
+    "glcm": {
+      "chosen_k": 9,
+      "chosen_metric": "euclidean",
+      "best_euclidean_k": 9,
+      "best_euclidean_val_acc": 0.08831521739130435,
+      "best_cosine_k": 9,
+      "best_cosine_val_acc": 0.08423913043478261,
+      "cosine_minus_euclidean_val": -0.004076086956521743,
+      "knn_test_ms_per_img": 0.0695
+    },
+    "hog": {
+      "chosen_k": 5,
+      "chosen_metric": "cosine",
+      "best_euclidean_k": 9,
+      "best_euclidean_val_acc": 0.09782608695652174,
+      "best_cosine_k": 5,
+      "best_cosine_val_acc": 0.11684782608695653,
+      "cosine_minus_euclidean_val": 0.019021739130434784,
+      "knn_test_ms_per_img": 0.1023
+    },
+    "pooled_hog": {
+      "chosen_k": 5,
+      "chosen_metric": "cosine",
+      "best_euclidean_k": 9,
+      "best_euclidean_val_acc": 0.09782608695652174,
+      "best_cosine_k": 5,
+      "best_cosine_val_acc": 0.11684782608695653,
+      "cosine_minus_euclidean_val": 0.019021739130434784,
+      "knn_test_ms_per_img": 0.1
+    },
+    "handcrafted": {
+      "chosen_k": 9,
+      "chosen_metric": "cosine",
+      "best_euclidean_k": 15,
+      "best_euclidean_val_acc": 0.15896739130434784,
+      "best_cosine_k": 9,
+      "best_cosine_val_acc": 0.18070652173913043,
+      "cosine_minus_euclidean_val": 0.021739130434782594,
+      "knn_test_ms_per_img": 0.4212
+    },
+    "backbone": {
+      "chosen_k": 3,
+      "chosen_metric": "cosine",
+      "best_euclidean_k": 3,
+      "best_euclidean_val_acc": 0.904891304347826,
+      "best_cosine_k": 3,
+      "best_cosine_val_acc": 0.9171195652173914,
+      "cosine_minus_euclidean_val": 0.0122282608695653,
+      "knn_test_ms_per_img": 0.1912
+    },
+    "bovw": {
+      "chosen_k": 15,
+      "chosen_metric": "cosine",
+      "best_euclidean_k": 15,
+      "best_euclidean_val_acc": 0.08152173913043478,
+      "best_cosine_k": 15,
+      "best_cosine_val_acc": 0.11956521739130435,
+      "cosine_minus_euclidean_val": 0.03804347826086957,
+      "knn_test_ms_per_img": 0.0656
+    },
+    "all": {
+      "chosen_k": 15,
+      "chosen_metric": "cosine",
+      "best_euclidean_k": 5,
+      "best_euclidean_val_acc": 0.7989130434782609,
+      "best_cosine_k": 15,
+      "best_cosine_val_acc": 0.8396739130434783,
+      "cosine_minus_euclidean_val": 0.040760869565217406,
+      "knn_test_ms_per_img": 0.525
+    }
+  },
+  "handcrafted_family_ms_per_img": {
+    "colour": 2.1034,
+    "lbp": 1.4419,
+    "glcm": 1.131,
+    "hog": 0.6224,
+    "pooled_hog": 0.7687
+  },
+  "top_10_confused_breed_pairs": [
+    {
+      "true_breed": "Bengal",
+      "predicted_breed": "Egyptian Mau",
+      "count": 27,
+      "true_support": 100,
+      "error_rate_pct": 27.0
+    },
+    {
+      "true_breed": "Abyssinian",
+      "predicted_breed": "Bengal",
+      "count": 25,
+      "true_support": 98,
+      "error_rate_pct": 25.51
+    },
+    {
+      "true_breed": "Ragdoll",
+      "predicted_breed": "Birman",
+      "count": 23,
+      "true_support": 100,
+      "error_rate_pct": 23.0
+    },
+    {
+      "true_breed": "British Shorthair",
+      "predicted_breed": "Russian Blue",
+      "count": 17,
+      "true_support": 100,
+      "error_rate_pct": 17.0
+    },
+    {
+      "true_breed": "American Pit Bull Terrier",
+      "predicted_breed": "Staffordshire Bull Terrier",
+      "count": 16,
+      "true_support": 100,
+      "error_rate_pct": 16.0
+    },
+    {
+      "true_breed": "Staffordshire Bull Terrier",
+      "predicted_breed": "American Pit Bull Terrier",
+      "count": 14,
+      "true_support": 89,
+      "error_rate_pct": 15.73
+    },
+    {
+      "true_breed": "Russian Blue",
+      "predicted_breed": "British Shorthair",
+      "count": 14,
+      "true_support": 100,
+      "error_rate_pct": 14.0
+    },
+    {
+      "true_breed": "American Pit Bull Terrier",
+      "predicted_breed": "American Bulldog",
+      "count": 12,
+      "true_support": 100,
+      "error_rate_pct": 12.0
+    },
+    {
+      "true_breed": "Russian Blue",
+      "predicted_breed": "Bombay",
+      "count": 12,
+      "true_support": 100,
+      "error_rate_pct": 12.0
+    },
+    {
+      "true_breed": "Staffordshire Bull Terrier",
+      "predicted_breed": "American Bulldog",
+      "count": 11,
+      "true_support": 89,
+      "error_rate_pct": 12.36
+    }
+  ],
+  "best_3_breeds_test": [
+    {
+      "class_idx": 19,
+      "breed": "Leonberger",
+      "support": 100,
+      "correct": 100,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0
+    },
+    {
+      "class_idx": 36,
+      "breed": "Yorkshire Terrier",
+      "support": 100,
+      "correct": 100,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0
+    },
+    {
+      "class_idx": 15,
+      "breed": "Great Pyrenees",
+      "support": 100,
+      "correct": 100,
+      "precision": 0.9901,
+      "recall": 1.0,
+      "f1_score": 0.995
+    }
+  ],
+  "worst_3_breeds_test": [
+    {
+      "class_idx": 5,
+      "breed": "Bengal",
+      "support": 100,
+      "correct": 64,
+      "precision": 0.5872,
+      "recall": 0.64,
+      "f1_score": 0.6124
+    },
+    {
+      "class_idx": 0,
+      "breed": "Abyssinian",
+      "support": 98,
+      "correct": 54,
+      "precision": 0.7826,
+      "recall": 0.551,
+      "f1_score": 0.6467
+    },
+    {
+      "class_idx": 9,
+      "breed": "British Shorthair",
+      "support": 100,
+      "correct": 62,
+      "precision": 0.7381,
+      "recall": 0.62,
+      "f1_score": 0.6739
+    }
+  ]
+}

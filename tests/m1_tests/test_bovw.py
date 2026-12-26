@@ -9,7 +9,7 @@ import numpy as np
 from PIL import Image
 import pytest
 
-from src.config import FEATURES_DIR
+from src.config import M1_FEATURES_DIR
 from src.m1.bovw import (
     BOVW_METADATA_JSON,
     encode_bovw_histogram,
@@ -85,7 +85,7 @@ def test_cached_bovw_files_if_present() -> None:
     """Verify cached BoVW matrices when already generated in features/."""
     expected = {"train": 2944, "val": 736, "test": 3669}
     if not BOVW_METADATA_JSON.is_file() or not all(
-        (FEATURES_DIR / f"bovw_{s}.npy").is_file() for s in expected
+        (M1_FEATURES_DIR / f"bovw_{s}.npy").is_file() for s in expected
     ):
         pytest.skip("BoVW features not cached on disk yet.")
 
@@ -95,7 +95,7 @@ def test_cached_bovw_files_if_present() -> None:
     assert vocab_k in (100, 200, 500)
 
     for split_name, rows in expected.items():
-        mat = load_cached_bovw_features(split_name, features_dir=FEATURES_DIR)
+        mat = load_cached_bovw_features(split_name, features_dir=M1_FEATURES_DIR)
         assert mat.shape == (rows, vocab_k)
         assert mat.dtype == np.float32
         assert np.isfinite(mat).all()
