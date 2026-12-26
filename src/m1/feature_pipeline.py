@@ -24,7 +24,7 @@ import numpy as np
 from src.config import (
     BACKBONE_IMAGE_SIZE,
     FEATURE_DICT_JSON,
-    FEATURES_DIR,
+    M1_FEATURES_DIR,
     RAW_DATA_DIR,
     SEED,
     SPLITS_DIR,
@@ -54,7 +54,7 @@ from src.m1.preprocessing_ablation import (
 from src.m1.texture_descriptors import get_glcm_feature_specs, get_lbp_feature_specs
 from src.splits import load_split
 
-HANDCRAFTED_METADATA_JSON: Path = FEATURES_DIR / "handcrafted_metadata.json"
+HANDCRAFTED_METADATA_JSON: Path = M1_FEATURES_DIR / "handcrafted_metadata.json"
 
 AVAILABLE_FEATURE_SETS: tuple[str, ...] = (
     "colour",
@@ -81,7 +81,7 @@ def _describe_preprocessing(cfg: PreprocessingConfig) -> str:
 
 def cache_handcrafted_features(
     preproc_config: PreprocessingConfig | None = None,
-    features_dir: Path = FEATURES_DIR,
+    features_dir: Path = M1_FEATURES_DIR,
     splits_dir: Path = SPLITS_DIR,
     raw_dir: Path = RAW_DATA_DIR,
     max_workers: int | None = None,
@@ -252,7 +252,7 @@ def build_feature_dictionary(
 # %% [Block 3] Build ALL Concatenated Matrices & Persist Feature Dictionary
 # ---------------------------------------------------------------------------
 def run_feature_pipeline(
-    features_dir: Path = FEATURES_DIR,
+    features_dir: Path = M1_FEATURES_DIR,
     splits_dir: Path = SPLITS_DIR,
     raw_dir: Path = RAW_DATA_DIR,
     preproc_config: PreprocessingConfig | None = None,
@@ -349,7 +349,7 @@ def run_feature_pipeline(
 
 # %% [Block 4] Unified Feature Set Loader & CLI
 # ---------------------------------------------------------------------------
-def load_feature_dictionary(features_dir: Path = FEATURES_DIR) -> dict[str, Any]:
+def load_feature_dictionary(features_dir: Path = M1_FEATURES_DIR) -> dict[str, Any]:
     """Load features/feature_dictionary.json."""
     dict_path = Path(features_dir) / "feature_dictionary.json"
     if not dict_path.is_file():
@@ -363,7 +363,7 @@ def load_feature_dictionary(features_dir: Path = FEATURES_DIR) -> dict[str, Any]
 def load_feature_set(
     feature_set: str,
     split_name: str = "train",
-    features_dir: Path = FEATURES_DIR,
+    features_dir: Path = M1_FEATURES_DIR,
 ) -> tuple[np.ndarray, np.ndarray]:
     """Load (X, y) for any Table 1.2 feature set and split ('train' | 'val' | 'test')."""
     set_key = feature_set.lower()
@@ -390,7 +390,7 @@ def load_feature_set(
 
 def load_all_splits_for_feature_set(
     feature_set: str,
-    features_dir: Path = FEATURES_DIR,
+    features_dir: Path = M1_FEATURES_DIR,
 ) -> tuple[np.ndarray, np.ndarray, np.ndarray, np.ndarray, np.ndarray, np.ndarray]:
     """Load (X_train, y_train, X_val, y_val, X_test, y_test) for a feature set."""
     X_tr, y_tr = load_feature_set(feature_set, "train", features_dir=features_dir)

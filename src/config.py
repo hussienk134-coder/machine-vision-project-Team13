@@ -34,14 +34,29 @@ TEST_SPLIT_CSV: Path = SPLITS_DIR / "test.csv"
 SPLITS_SUMMARY_JSON: Path = SPLITS_DIR / "splits_summary.json"
 
 FEATURES_DIR: Path = PROJECT_ROOT / "features"
-FEATURE_DICT_JSON: Path = FEATURES_DIR / "feature_dictionary.json"
+M1_FEATURES_DIR: Path = FEATURES_DIR / "m1_features"
+M2_FEATURES_DIR: Path = FEATURES_DIR / "m2_features"
+FEATURE_DICT_JSON: Path = M1_FEATURES_DIR / "feature_dictionary.json"
 
 RESULTS_DIR: Path = PROJECT_ROOT / "results"
-TABLES_DIR: Path = RESULTS_DIR / "tables"
-FIGURES_DIR: Path = RESULTS_DIR / "figures"
+M1_RESULTS_DIR: Path = RESULTS_DIR / "m1_results"
+M2_RESULTS_DIR: Path = RESULTS_DIR / "m2_results"
+M1_TABLES_DIR: Path = M1_RESULTS_DIR / "tables"
+M1_FIGURES_DIR: Path = M1_RESULTS_DIR / "figures"
+M2_TABLES_DIR: Path = M2_RESULTS_DIR / "tables"
+M2_FIGURES_DIR: Path = M2_RESULTS_DIR / "figures"
+
+# Milestone 1 backward-compatible directory aliases
+TABLES_DIR: Path = M1_TABLES_DIR
+FIGURES_DIR: Path = M1_FIGURES_DIR
 
 REPORT_DIR: Path = PROJECT_ROOT / "report"
+M1_REPORT_DIR: Path = REPORT_DIR / "m1_report"
+M2_REPORT_DIR: Path = REPORT_DIR / "m2_report"
+
 NOTEBOOKS_DIR: Path = PROJECT_ROOT / "notebooks"
+M1_NOTEBOOKS_DIR: Path = NOTEBOOKS_DIR / "m1_notebooks"
+M2_NOTEBOOKS_DIR: Path = NOTEBOOKS_DIR / "m2_notebooks"
 
 # ---------------------------------------------------------------------------
 # Oxford-IIIT Pet Dataset Metadata (37 Breeds, verified against torchvision)
@@ -116,11 +131,16 @@ def ensure_project_dirs() -> None:
     for directory in (
         RAW_DATA_DIR,
         SPLITS_DIR,
-        FEATURES_DIR,
-        TABLES_DIR,
-        FIGURES_DIR,
-        REPORT_DIR,
-        NOTEBOOKS_DIR,
+        M1_FEATURES_DIR,
+        M2_FEATURES_DIR,
+        M1_TABLES_DIR,
+        M1_FIGURES_DIR,
+        M2_TABLES_DIR,
+        M2_FIGURES_DIR,
+        M1_REPORT_DIR,
+        M2_REPORT_DIR,
+        M1_NOTEBOOKS_DIR,
+        M2_NOTEBOOKS_DIR,
     ):
         directory.mkdir(parents=True, exist_ok=True)
 

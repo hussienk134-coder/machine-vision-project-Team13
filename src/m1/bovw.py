@@ -29,8 +29,8 @@ from src.config import (
     BACKBONE_IMAGE_SIZE,
     BOVW_MAX_DESCRIPTORS_PER_IMAGE,
     BOVW_VOCAB_SIZES,
-    FEATURES_DIR,
-    FIGURES_DIR,
+    M1_FEATURES_DIR,
+    M1_FIGURES_DIR,
     NUM_CLASSES,
     RAW_DATA_DIR,
     SEED,
@@ -41,8 +41,8 @@ from src.config import (
 from src.m1.knn import NearestNeighbourClassifier, compute_accuracy, compute_macro_f1
 from src.splits import load_split
 
-BOVW_METADATA_JSON: Path = FEATURES_DIR / "bovw_metadata.json"
-FIG_BOVW_KEYPOINTS_PATH: Path = FIGURES_DIR / "fig_1_bovw_keypoints.png"
+BOVW_METADATA_JSON: Path = M1_FEATURES_DIR / "bovw_metadata.json"
+FIG_BOVW_KEYPOINTS_PATH: Path = M1_FIGURES_DIR / "fig_1_bovw_keypoints.png"
 
 
 # %% [Block 1] OpenCV SIFT Keypoint Detection & Descriptor Extraction
@@ -333,7 +333,7 @@ def get_bovw_feature_specs(vocab_size: int) -> list[dict[str, str]]:
 
 
 def cache_bovw_features(
-    features_dir: Path = FEATURES_DIR,
+    features_dir: Path = M1_FEATURES_DIR,
     splits_dir: Path = SPLITS_DIR,
     raw_dir: Path = RAW_DATA_DIR,
     vocab_sizes: Sequence[int] = BOVW_VOCAB_SIZES,
@@ -427,7 +427,7 @@ def cache_bovw_features(
 
 def load_cached_bovw_features(
     split_name: str,
-    features_dir: Path = FEATURES_DIR,
+    features_dir: Path = M1_FEATURES_DIR,
 ) -> np.ndarray:
     """Load cached (N, k*) float32 BoVW histograms for train, val, or test."""
     key = split_name.lower()

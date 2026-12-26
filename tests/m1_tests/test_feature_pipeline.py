@@ -9,7 +9,7 @@ import numpy as np
 from PIL import Image
 import pytest
 
-from src.config import FEATURE_DICT_JSON, FEATURES_DIR
+from src.config import FEATURE_DICT_JSON, M1_FEATURES_DIR
 from src.m1.feature_pipeline import (
     AVAILABLE_FEATURE_SETS,
     build_feature_dictionary,
@@ -127,15 +127,15 @@ def test_run_feature_pipeline_end_to_end_on_synthetic_splits(tmp_path: Path) -> 
 
 def test_cached_full_feature_pipeline_if_present() -> None:
     """Verify full dataset cached ALL matrices and feature_dictionary.json when generated."""
-    if not FEATURE_DICT_JSON.is_file() or not (FEATURES_DIR / "all_train.npy").is_file():
+    if not FEATURE_DICT_JSON.is_file() or not (M1_FEATURES_DIR / "all_train.npy").is_file():
         pytest.skip("Full feature pipeline outputs not generated yet.")
 
-    fdict = load_feature_dictionary(FEATURES_DIR)
+    fdict = load_feature_dictionary(M1_FEATURES_DIR)
     assert fdict["total_features"] == 2667
     assert len(fdict["columns"]) == 2667
 
     for split_name, expected_n in (("train", 2944), ("val", 736), ("test", 3669)):
-        X_all, y = load_feature_set("all", split_name, features_dir=FEATURES_DIR)
+        X_all, y = load_feature_set("all", split_name, features_dir=M1_FEATURES_DIR)
         assert X_all.shape == (expected_n, 2667)
         assert y.shape == (expected_n,)
         assert np.isfinite(X_all).all()
