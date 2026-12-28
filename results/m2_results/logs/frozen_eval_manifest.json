@@ -1,0 +1,34 @@
+{
+  "frozen_at_utc": "2026-12-27T19:37:41.076880+00:00",
+  "split_fingerprint": "14f83e72f64099285cbb1706244bbea50899480d3961135b7f389c5f71a7eca7",
+  "initial_classifiers": {
+    "efficientnet_b0": "/kaggle/input/notebooks/yassinhusseinmustafa/team13-m2-01a-efficientnet-b0/cls_efficientnet_b0/checkpoints/classifiers_initial/efficientnet_b0/efficientnet_b0_init_00_lr1e-04/best.pt",
+    "swin_tiny": "/kaggle/input/notebooks/yassinhusseinmustafa/team13-m2-01b-swin-tiny/cls_swin_tiny/checkpoints/classifiers_initial/swin_tiny/swin_tiny_init_00_lr1e-04/best.pt",
+    "convnext_tiny": "/kaggle/input/notebooks/yassinhusseinmustafa/team13-m2-01c-convnext-tiny/cls_convnext_tiny/checkpoints/classifiers_initial/convnext_tiny/convnext_tiny_init_00_lr1e-04/best.pt"
+  },
+  "initial_classifier_trial_ids": {
+    "efficientnet_b0": "efficientnet_b0_init_00_lr1e-04",
+    "swin_tiny": "swin_tiny_init_00_lr1e-04",
+    "convnext_tiny": "convnext_tiny_init_00_lr1e-04"
+  },
+  "tuned_winner": {
+    "model_key": "convnext_tiny",
+    "trial_id": "hpo_convnext_tiny_t04",
+    "checkpoint": "/kaggle/input/datasets/yassinhusseinmustafa/team13-m2-hpo-final/hpo_t00_to_t10/checkpoints/hpo/convnext_tiny/hpo_convnext_tiny_t04/best.pt",
+    "best_val_accuracy": 0.9605978260869565,
+    "best_val_macro_f1": 0.9603554259679575
+  },
+  "semantic_segmentation": {
+    "checkpoint": "/kaggle/input/datasets/yassinhusseinmustafa/team13-m2-unet-final/semantic_unet_r34/checkpoints/semantic/unet_r34_t00_lr1e-04/best.pt",
+    "trial_id": "unet_r34_t00_lr1e-04",
+    "image_size": 256
+  },
+  "instance_segmentation": {
+    "checkpoint": "/kaggle/input/datasets/yassinhusseinmustafa/team13-m2-maskrcnn-final/instance_maskrcnn_r50/checkpoints/instance/maskrcnn_r50_t00_lr5e-05/best.pt",
+    "trial_id": "maskrcnn_r50_t00_lr5e-05",
+    "merge_border": false,
+    "score_threshold": 0.5,
+    "mask_prob_threshold": 0.5,
+    "multi_detection_policy": "union"
+  }
+}

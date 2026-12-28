@@ -1,0 +1,95 @@
+{
+  "seed": 42,
+  "dataset": {
+    "name": "Oxford-IIIT Pet",
+    "num_classes": 37,
+    "classification_image_size": 224,
+    "segmentation_image_size": 256,
+    "trimap_raw_values": {
+      "pet": 1,
+      "background": 2,
+      "border": 3
+    },
+    "semantic_class_names": ["pet", "background", "border"],
+    "instance_class_names": ["background", "pet"],
+    "merge_border": false
+  },
+  "budgets": {
+    "max_initial_classifier_trials": 8,
+    "max_hpo_trials": 30
+  },
+  "classifiers": {
+    "models": ["efficientnet_b0", "swin_tiny", "convnext_tiny"],
+    "shared_protocol": {
+      "image_size": 224,
+      "aug_strength": "standard",
+      "loss": "cross_entropy",
+      "label_smoothing": 0.05,
+      "optimizer": "adamw",
+      "lr": 0.0003,
+      "weight_decay": 0.01,
+      "batch_size": 32,
+      "dropout": 0.2,
+      "freeze_stage": "early",
+      "epochs": 15,
+      "early_stopping_patience": 4,
+      "early_stopping_min_delta": 0.0005,
+      "scheduler": "cosine",
+      "use_amp": true,
+      "grad_clip_norm": 1.0
+    },
+    "initial_lr_grid": [0.0001, 0.0003, 0.001],
+    "hpo_search_space": {
+      "lr": {"type": "log_uniform", "low": 0.00003, "high": 0.0015},
+      "weight_decay": {"type": "log_uniform", "low": 0.0001, "high": 0.05},
+      "batch_size": {"type": "choice", "values": [16, 32, 64]},
+      "dropout": {"type": "uniform", "low": 0.0, "high": 0.5},
+      "label_smoothing": {"type": "choice", "values": [0.0, 0.05, 0.1, 0.15]},
+      "aug_strength": {"type": "choice", "values": ["light", "standard", "strong"]},
+      "freeze_stage": {"type": "choice", "values": ["none", "early", "most"]}
+    },
+    "hpo_epochs": 15,
+    "hpo_patience": 4
+  },
+  "semantic_segmentation": {
+    "architecture": "unet",
+    "encoder_name": "resnet34",
+    "encoder_weights": "imagenet",
+    "num_classes": 3,
+    "image_size": 256,
+    "loss": "pixel_cross_entropy",
+    "optimizer": "adamw",
+    "weight_decay": 0.0001,
+    "batch_size": 16,
+    "epochs": 20,
+    "early_stopping_patience": 5,
+    "candidate_lrs": [0.0001, 0.0003, 0.001],
+    "use_amp": true
+  },
+  "instance_segmentation": {
+    "architecture": "maskrcnn_resnet50_fpn",
+    "weights": "COCO_V1",
+    "num_classes": 2,
+    "merge_border": false,
+    "trainable_backbone_layers": 3,
+    "optimizer": "adamw",
+    "weight_decay": 0.0001,
+    "batch_size": 4,
+    "epochs": 12,
+    "early_stopping_patience": 4,
+    "candidate_lrs": [0.00005, 0.0001, 0.0003],
+    "score_threshold": 0.5,
+    "mask_prob_threshold": 0.5,
+    "multi_detection_policy": "union",
+    "use_amp": false,
+    "grad_clip_norm": 5.0
+  },
+  "local_smoke_defaults": {
+    "train_limit": 24,
+    "val_limit": 12,
+    "epochs": 1,
+    "classifier_batch_size": 4,
+    "semantic_batch_size": 4,
+    "instance_batch_size": 2
+  }
+}

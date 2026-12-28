@@ -1,0 +1,5 @@
+trial_id,split,model,lr,merge_border,epochs_completed,best_epoch,box_ap50,box_ap50_95,mask_ap50,mask_ap50_95,training_time_s,inference_ms_per_image,is_selected
+maskrcnn_r50_t00_lr5e-05,VAL,maskrcnn_resnet50_fpn,5e-05,False,12,11,0.98886,0.821178,0.989168,0.7792019931370321,21209.023,161.7142,True
+maskrcnn_r50_t01_lr1e-04,VAL,maskrcnn_resnet50_fpn,0.0001,False,12,12,0.987328,0.821547,0.989389,0.779196793394959,21092.451,161.7425,False
+maskrcnn_r50_t02_lr3e-04,VAL,maskrcnn_resnet50_fpn,0.0003,False,12,12,0.988086,0.780576,0.988912,0.7467348690133953,38094.274,96.4368,False
+maskrcnn_r50_t00_lr5e-05,TEST,maskrcnn_resnet50_fpn,5e-05,False,12,11,0.988167395088216,0.8272864921660542,0.987515770251057,0.774888700970503,21209.023,220.6226,True

@@ -1,0 +1,2 @@
+num_images,eval_resolution,merge_border,semantic_mean_per_image_pet_iou,instance_mean_per_image_pet_iou,semantic_global_pet_iou,instance_global_pet_iou,instance_missed_detections,instance_missed_rate,status
+3669,256x256,False,0.8772950750815164,0.8793363423170113,0.8924163411232054,0.8865096814933856,1,0.0002725538293813028,COMPLETE
