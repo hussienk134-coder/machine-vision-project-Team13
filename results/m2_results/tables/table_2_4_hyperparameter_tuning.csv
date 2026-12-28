@@ -1,0 +1,11 @@
+trial_id,model_key,lr,weight_decay,batch_size,dropout,label_smoothing,aug_strength,freeze_stage,epochs_completed,best_epoch,val_accuracy,val_macro_f1,training_time_s,inference_ms_per_image,is_chosen,test_accuracy_once,test_macro_f1_once
+hpo_convnext_tiny_t00,convnext_tiny,0.00036601,0.00011682,32,0.1224,0.05,strong,none,6,2,0.8913043478260869,0.8921111267755324,395.873,8.254,False,,
+hpo_convnext_tiny_t01,convnext_tiny,0.00042346,0.02558385,16,0.2952,0.0,light,none,5,1,0.8722826086956522,0.8696651647644696,209.538,8.3818,False,,
+hpo_convnext_tiny_t02,convnext_tiny,7.056e-05,0.00231174,16,0.2806,0.15,light,early,15,13,0.9551630434782609,0.9550828750229422,549.874,8.3543,False,,
+hpo_convnext_tiny_t03,convnext_tiny,0.00030079,0.01529778,16,0.3794,0.05,strong,early,6,2,0.9239130434782609,0.9235185879177326,362.743,8.0309,False,,
+hpo_convnext_tiny_t04,convnext_tiny,0.00011355,0.00026281,32,0.0511,0.15,light,early,15,14,0.9605978260869565,0.9603554259679575,558.463,7.8984,True,0.9416734805124012,0.940798332882159
+hpo_convnext_tiny_t05,convnext_tiny,0.00082602,0.00426028,16,0.3649,0.0,standard,none,15,14,0.8682065217391305,0.8684479501651108,852.558,7.9572,False,,
+hpo_convnext_tiny_t06,convnext_tiny,0.00026003,0.01731962,64,0.4427,0.1,strong,none,15,14,0.9470108695652174,0.9467960028322432,866.841,5.7223,False,,
+hpo_convnext_tiny_t07,convnext_tiny,0.00047225,0.00013295,16,0.3865,0.0,light,none,15,15,0.9089673913043478,0.9094435388728576,617.176,7.751,False,,
+hpo_convnext_tiny_t08,convnext_tiny,0.00013272,0.00167394,32,0.0813,0.1,light,most,12,8,0.9538043478260869,0.9540516393535904,363.656,7.0163,False,,
+hpo_convnext_tiny_t09,convnext_tiny,8.525e-05,0.03372894,64,0.0357,0.05,strong,most,12,8,0.9565217391304348,0.9566579993286464,602.224,5.7168,False,,

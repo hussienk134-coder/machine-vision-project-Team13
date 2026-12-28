@@ -1,0 +1,32 @@
+# ==============================================================================
+# CSE480 Machine Vision — Milestone 2 Local Development Dependencies (Python 3.11)
+# ==============================================================================
+# Install PyTorch & Torchvision FIRST based on your hardware:
+#   - NVIDIA GPU (CUDA 12.6):
+#       pip install torch torchvision --index-url https://download.pytorch.org/whl/cu126
+#   - CPU only (for unit tests & offline artifact verification):
+#       pip install torch torchvision
+# Then install the remaining packages:
+#   pip install -r requirements-m2-local.txt
+# ==============================================================================
+
+numpy>=1.26.4,<2.3
+scipy>=1.13.0
+pillow>=10.3.0
+pandas>=2.2.2
+scikit-learn>=1.5.0
+matplotlib>=3.9.0
+tqdm>=4.66.4
+
+# Pretrained vision backbones & segmentation libraries
+timm>=1.0.9
+segmentation-models-pytorch>=0.4.0
+torchmetrics>=1.4.2
+pycocotools>=2.0.8
+
+# Pure-Python PDF report builder & notebook verification
+reportlab>=4.2.0
+nbformat>=5.10.4
+
+# Testing
+pytest>=8.3.0

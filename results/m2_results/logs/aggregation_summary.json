@@ -1,0 +1,30 @@
+{
+  "split_fingerprint": "14f83e72f64099285cbb1706244bbea50899480d3961135b7f389c5f71a7eca7",
+  "source_output_dirs": [
+    "/kaggle/input/datasets",
+    "/kaggle/input/notebooks"
+  ],
+  "writable_output_dir": "/kaggle/working/m2_final_test",
+  "is_complete": true,
+  "completeness_errors": [],
+  "counts": {
+    "initial_classifier_trials": 9,
+    "hpo_trials_by_model": {
+      "convnext_tiny": 10
+    },
+    "semantic_trials": 3,
+    "instance_trials": 3
+  },
+  "selected_winners": {
+    "initial_classifiers": {
+      "efficientnet_b0": "efficientnet_b0_init_00_lr1e-04",
+      "swin_tiny": "swin_tiny_init_00_lr1e-04",
+      "convnext_tiny": "convnext_tiny_init_00_lr1e-04"
+    },
+    "val_winning_classifier": "convnext_tiny",
+    "hpo_winner": "hpo_convnext_tiny_t04",
+    "semantic": "unet_r34_t00_lr1e-04",
+    "instance": "maskrcnn_r50_t00_lr5e-05"
+  },
+  "frozen_manifest_path": "/kaggle/working/m2_final_test/logs/frozen_eval_manifest.json"
+}

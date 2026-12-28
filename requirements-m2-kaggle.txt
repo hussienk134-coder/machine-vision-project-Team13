@@ -1,0 +1,14 @@
+# ==============================================================================
+# CSE480 Machine Vision — Milestone 2 Minimal Kaggle Extra Dependencies
+# ==============================================================================
+# Kaggle GPU images already ship with compatible PyTorch, torchvision, numpy,
+# pandas, scikit-learn, matplotlib, PIL, and timm.
+# Do NOT reinstall torch or torchvision on Kaggle.
+# Install only missing M2 packages with:
+#   pip install -q --no-deps ...  OR  pip install -q -r requirements-m2-kaggle.txt
+# ==============================================================================
+
+segmentation-models-pytorch>=0.4.0
+torchmetrics>=1.4.2
+pycocotools>=2.0.8
+reportlab>=4.2.0

@@ -1,0 +1,2 @@
+# Preserve recorded Mask R-CNN history despite the root Flask instance/ rule.
+!/instance/
