@@ -44,7 +44,7 @@ Each Milestone 2 pillar continues the corresponding member's Milestone 1 work wi
 | **M2** Semantic Segmentation | `U-Net` + `ResNet-34` (`256×256`, 3 trimap classes) | `81.53%` mIoU | **`81.67%` mIoU** (`89.24%` Pet IoU) |
 | **M2** Instance Segmentation | `Mask R-CNN` (`ResNet-50 FPN`, `merge_border=False`) | `82.12%` Box / `77.92%` Mask AP | **`82.73%` Box / `77.49%` Mask AP** |
 
-For complete Milestone 2 details, see **[`README_M2.md`](README_M2.md)** and the M2 technical report at [`report/m2_report/Milestone2_Report_Team13.pdf`](report/m2_report/Milestone2_Report_Team13.pdf).
+For complete Milestone 1 details, see **[`Milestone1_Report_Team13.pdf`](report/m1_report/Milestone1_Report_Team13.pdf)**. For complete Milestone 2 details, see **[`README_M2.md`](README_M2.md)** and the M2 technical report at [`report/m2_report/Milestone2_Report_Team13.pdf`](report/m2_report/Milestone2_Report_Team13.pdf).
 
 ---
 
@@ -62,7 +62,7 @@ machine-vision-project-Team13/
 │   ├── m1_notebooks/        # M1 walkthrough notebooks (01–11)
 │   └── m2_notebooks/        # M2 training, table reproduction (06), and live demo (07)
 ├── report/
-│   ├── m1_report/           # Milestone 1 report directory
+│   ├── m1_report/           # Milestone1_Report_Team13.pdf
 │   └── m2_report/           # Milestone2_Report_Team13.{pdf,docx}
 ├── results/
 │   ├── m1_results/          # M1 tables (1.1–1.5) & figures
