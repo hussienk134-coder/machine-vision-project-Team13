@@ -1,5 +1,7 @@
 """From-scratch Family A (Colour) descriptors for Milestone 1.
 
+Milestone 1 Owner: Hussein Khaled Hussein (2201055)
+
 Extracts:
     1. Per-channel colour moments (mean, std, skewness, excess kurtosis) for RGB & HSV.
     2. L1-normalised histogram per RGB channel.

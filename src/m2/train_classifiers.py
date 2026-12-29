@@ -1,9 +1,11 @@
 """Handwritten PyTorch training and validation loops for Milestone 2 classifiers.
 
+Milestone 2 Owner: Yasmine Ahmad Fergany (2200797)
+
 Implements the shared comparison protocol for:
-- EfficientNet-B0  (CNN, Role A)
-- Swin-Tiny        (Transformer, Role D)
-- ConvNeXt-Tiny    (Modern CNN, Role C)
+- EfficientNet-B0  (CNN)
+- Swin-Tiny        (Transformer)
+- ConvNeXt-Tiny    (Modern CNN)
 
 All three classifiers use identical data augmentation, CrossEntropyLoss, AdamW,
 cosine learning-rate schedule, epoch budget, and VAL-based early stopping.

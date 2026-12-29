@@ -1,5 +1,7 @@
 """From-scratch Family B (Texture) descriptors for Milestone 1.
 
+Milestone 1 Owner: Yassin Hussein Mustafa (2200843)
+
 Extracts:
     1. Uniform Local Binary Patterns (LBP) histograms — both global and over a spatial grid.
     2. Gray-Level Co-occurrence Matrix (GLCM) statistics (contrast, homogeneity, energy,

@@ -1,5 +1,7 @@
 """From-scratch image preprocessing primitives and pipeline for Milestone 1.
 
+Milestone 1 Owner: Hussein Khaled Hussein (2201055)
+
 All spatial filters, histogram computation, contrast enhancement, intensity
 normalisation, and image resizing are implemented purely with NumPy so every
 step is transparent and free of OpenCV/scikit-image shortcuts.

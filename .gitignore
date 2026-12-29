@@ -233,3 +233,7 @@ features/**/*.npy
 *.pt
 *.pth
 *.ckpt
+checkpoints/
+
+# Ignore local demo runtime outputs
+results/m2_demo_output/

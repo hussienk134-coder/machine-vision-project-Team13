@@ -1,4 +1,6 @@
-"""Handwritten PyTorch training and validation loop for Mask R-CNN instance segmentation (Role E).
+"""Handwritten PyTorch training and validation loop for Mask R-CNN instance segmentation.
+
+Milestone 2 Owner: Yassin Hussein Mustafa (2200843)
 
 Specification:
 - COCO-pretrained torchvision Mask R-CNN ResNet-50 FPN

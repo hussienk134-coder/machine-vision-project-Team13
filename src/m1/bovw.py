@@ -1,5 +1,7 @@
 """Method 3: Bag of Visual Words (BoVW) using OpenCV SIFT and K-Means.
 
+Milestone 1 Owner: Tarek Elsayed Mohamed Elsawy (2200651)
+
 Implements:
     1. SIFT keypoint detection & 128-D descriptor extraction on 224x224 grayscale images.
     2. Visual vocabulary construction via MiniBatchKMeans fitted strictly on subsampled

@@ -1,5 +1,7 @@
 """Reproducible random-search hyperparameter optimization (<= 30 trials) for the VAL-winning classifier.
 
+Milestone 2 Owner: Tarek Elsayed Mohamed Elsawy (2200651)
+
 Official Project Description (p. 4):
 - Select the best of the three classifiers using VAL ONLY (strictly excluding smoke runs).
 - Tune at least 5 genuinely varying hyperparameters (7 tuned: lr, weight_decay,

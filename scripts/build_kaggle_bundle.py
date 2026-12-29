@@ -1,5 +1,7 @@
 """Allowlist-based private Kaggle input bundle builder and self-verifier.
 
+Milestone 2 Owner: Mahmoud Ahmed Elgazzar (2200928)
+
 Creates a lightweight, clean ZIP archive containing ONLY the code, configs,
 minimal Kaggle dependency file, tests, and verified M1 split manifests required
 to run Milestone 2 notebooks on Kaggle using the published v4 repository layout.

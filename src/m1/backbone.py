@@ -1,5 +1,7 @@
 """Method 2: Frozen ImageNet-pretrained Vision Transformer feature extractor.
 
+Milestone 1 Owner: Yasmine Ahmad Fergany (2200797)
+
 Uses timm Swin-Tiny (swin_tiny_patch4_window7_224, pretrained on ImageNet-1K with standard
 ImageNet mean/std normalisation) with its classification head removed (num_classes=0) and
 all weights frozen. Extracts one 768-D vector per image and caches matrices to features/.

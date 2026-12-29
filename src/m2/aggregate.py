@@ -1,5 +1,7 @@
 """Cross-session Kaggle artifact aggregation, path relocation, and pre-TEST completeness checks.
 
+Milestone 2 Owner: Tarek Elsayed Mohamed Elsawy (2200651)
+
 Solves Kaggle's ephemeral working directory model:
 - Each training session (01a/01b/01c classifiers, 02 HPO batches, 03 semantic, 04 instance)
   is attached read-only under ``/kaggle/input/<session-name>/``.

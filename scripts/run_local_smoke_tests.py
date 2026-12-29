@@ -1,5 +1,7 @@
 """Lightweight local real-data GPU smoke runner for 6 GB VRAM laptops (e.g., RTX 4050).
 
+Milestone 2 Owner: Yassin Hussein Mustafa (2200843)
+
 Runs sequentially on small TRAIN and VAL subsets ONLY (never TEST):
 1. Environment, CUDA, and package import checks.
 2. Oxford-IIIT Pet availability check/download outside synced folders.

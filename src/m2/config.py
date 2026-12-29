@@ -1,4 +1,7 @@
-"""Milestone 2 configuration, Kaggle/local path resolution, seeding, and hardware utilities."""
+"""Milestone 2 configuration, Kaggle/local path resolution, seeding, and hardware utilities.
+
+Milestone 2 Owner: Mahmoud Ahmed Elgazzar (2200928)
+"""
 
 from __future__ import annotations
 

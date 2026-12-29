@@ -1,5 +1,7 @@
 """Read-only-safe demonstration table reproduction and metric verification (no retraining).
 
+Milestone 2 Owner: Mahmoud Ahmed Elgazzar (2200928)
+
 Designed for ``notebooks/m2/06_demo_reproduce_table.ipynb``:
 - Strictly separates ``artifacts_input_dir`` (read-only, e.g. ``/kaggle/input/...``) from
   ``writable_output_dir`` (writable, e.g. ``/kaggle/working/m2_demo_output``).

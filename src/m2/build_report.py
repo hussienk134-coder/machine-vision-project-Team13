@@ -1,5 +1,7 @@
 """English Milestone 2 report generator (Markdown source + full-fidelity ReportLab PDF).
 
+Milestone 2 Owners: Tarek Elsayed Mohamed Elsawy (2200651 — Automated Readiness Gate & Builder) & Hussein Khaled Hussein (2201055 — Final Report Assembly)
+
 Strictly follows every requirement on pages 4 and 5 of Project_Description_Fall_26.pdf:
 1. Summary (one-page overview with actual verified numbers and main finding)
 2. Data and Splits

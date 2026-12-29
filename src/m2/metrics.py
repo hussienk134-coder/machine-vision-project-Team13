@@ -1,4 +1,10 @@
-"""Milestone 2 evaluation metrics, COCO AP evaluator, cross-model pet IoU, and timing benchmarks."""
+"""Milestone 2 evaluation metrics, COCO AP evaluator, cross-model pet IoU, and timing benchmarks.
+
+Milestone 2 Component Owners:
+- Classification Metrics & Benchmarks:  Yasmine Ahmad Fergany (2200797)
+- Semantic mIoU Accumulator:            Hussein Khaled Hussein (2201055)
+- Instance COCO RLE & Matched Pet IoU:  Yassin Hussein Mustafa (2200843)
+"""
 
 from __future__ import annotations
 

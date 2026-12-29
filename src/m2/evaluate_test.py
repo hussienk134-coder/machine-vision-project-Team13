@@ -1,5 +1,7 @@
 """Explicit one-time final TEST evaluation with cryptographic cache integrity verification.
 
+Milestone 2 Owners: Yasmine Ahmad Fergany (2200797 — Classifier & Frozen Manifest Eval) & Yassin Hussein Mustafa (2200843 — Segmentation Eval Pair)
+
 Anti-leakage & integrity protocol:
 1. All model selection, early stopping, and HPO decisions MUST be finalized on VAL first
    and written into ``frozen_eval_manifest.json``.

@@ -1,5 +1,7 @@
 """Stage 4 Final Evaluation of Milestone 1 (Tables 1.2–1.5, Confusion Matrices & Figures).
 
+Milestone 1 Owner: Yasmine Ahmad Fergany (2200797)
+
 Strictly enforces the anti-data-leakage protocol:
     - All hyperparameters (preprocessing, BoVW vocab k, mRMR k, K-NN K & metric) were
       selected using VAL only.

@@ -127,20 +127,26 @@ Milestone 1 is a comparative benchmark of feature extraction methods using a Nea
 
 ---
 
-## 5. Milestone 2 Overview (Future — Do Not Implement Yet)
+## 5. Milestone 2 Overview & Module Ownership
 - Uses the **exact same `data/splits/`** (`TRAIN` / `VAL` / `TEST`) created in Milestone 1.
-- Fine-tuned deep classifiers (3 models, early stopping on `VAL`, 30-trial hyperparameter tuning) + Semantic Segmentation (`segmentation-models-pytorch`) + Instance Segmentation (`torchmetrics`, `pycocotools`).
+- Fine-tuned deep classifiers (3 models, early stopping on `VAL`, HPO random search) + Semantic Segmentation (`U-Net ResNet-34`) + Instance Segmentation (`Mask R-CNN R50-FPN`).
+- **Milestone 2 Module Ownership (Balanced with M1 Continuity):**
+  - **Hussein Khaled Hussein (2201055):** `src/m2/train_semantic.py`, `src/m2/reporting.py`, `build_semantic_model`, `SemanticMetricsAccumulator`, `test_semantic_cold_cache.py`, Notebook `03`, M2 Figures & `Milestone2_Report_Team13.{docx,pdf}`.
+  - **Mahmoud Ahmed Elgazzar (2200928):** `src/m2/config.py`, `configs/m2_defaults.json`, `src/m2/data.py`, `src/m2/checkpoints.py`, `src/m2/demo.py`, `src/m2/live_demo.py`, `scripts/build_kaggle_bundle.py`, `scripts/live_demo.py`, `test_m2_data_and_splits.py`, `test_m2_multisession_and_demo.py`, `test_live_demo.py`, Notebooks `00`, `06`, `07`.
+  - **Yassin Hussein Mustafa (2200843):** `src/m2/train_instance.py`, `build_instance_model`, `IncrementalCocoEvaluator`, `combine/compare_pet_iou`, `scripts/train_instance_trial02_local.py`, `scripts/package_instance_trial02_posthoc.py`, `scripts/run_local_smoke_tests.py`, `test_m2_m1_integration_and_maskrcnn_compat.py`, Notebook `04`.
+  - **Yasmine Ahmad Fergany (2200797):** `src/m2/train_classifiers.py`, `src/m2/evaluate_test.py`, `build_classifier`, `compute_classification_metrics`, `benchmark_inference`, `test_m2_models_and_metrics.py`, Notebooks `01`, `05`.
+  - **Tarek Elsayed Mohamed Elsawy (2200651):** `src/m2/hpo.py`, `src/m2/aggregate.py`, `src/m2/build_report.py`, `test_m2_checkpoints_hpo_and_reporting.py`, `test_m2_audit_regressions.py`, Notebook `02`.
 
 ---
 
 ## 6. Git Workflow & Team Division (5 Members)
 - **Branching:** `main` is protected/clean. After `src/config.py` and `src/splits.py` are merged to `main`, every member works on their own feature branch (e.g., `m1-preprocessing`, `m1-hog`, `m1-knn`) and merges via Pull Request.
-- **Planned M1 Module Ownership:**
-  - Member 1: `preprocessing.py`
-  - Member 2: `color_descriptors.py`, `texture_descriptors.py`
-  - Member 3: `hog_descriptors.py`, `feature_pipeline.py`
-  - Member 4: `backbone.py`, `bovw.py`
-  - Member 5: `knn.py`, `mrmr_selection.py`, `evaluate_m1.py`
+- **Milestone 1 Module Ownership (Confirmed):**
+  - **Hussein Khaled Hussein (2201055):** `src/m1/preprocessing.py`, `src/m1/preprocessing_ablation.py`, `src/m1/color_descriptors.py`, `tests/m1_tests/test_preprocessing*.py`, `tests/m1_tests/test_color_descriptors.py` (Table 1.1, Fig 1.1, 1.2, 1.3, 1.8, Notebooks 01, 02, 06, Report Draft).
+  - **Mahmoud Ahmed Elgazzar (2200928):** `src/config.py`, `src/splits.py`, `src/m1/knn.py`, `tests/test_splits.py`, `tests/m1_tests/test_knn.py` (`data/splits/*.csv`, Cosine vs Euclidean K-NN Engine, Notebook 05).
+  - **Yassin Hussein Mustafa (2200843):** `src/m1/texture_descriptors.py`, `src/m1/feature_pipeline.py`, `tests/m1_tests/test_texture_descriptors.py`, `tests/m1_tests/test_feature_pipeline.py` (1,043-D LBP+GLCM, 2,667-D `ALL` Concatenation, `feature_dictionary.json`, Notebooks 03, 09).
+  - **Yasmine Ahmad Fergany (2200797):** `src/m1/backbone.py`, `src/m1/evaluate_m1.py`, `tests/m1_tests/test_backbone.py`, `tests/m1_tests/test_evaluate_m1.py` (768-D Swin-Tiny Features, Tables 1.2/1.3/1.5, Confusion Matrices, Notebooks 07, 11).
+  - **Tarek Elsayed Mohamed Elsawy (2200651):** `src/m1/hog_descriptors.py`, `src/m1/bovw.py`, `src/m1/mrmr_selection.py`, `tests/m1_tests/test_hog_descriptors.py`, `tests/m1_tests/test_bovw.py`, `tests/m1_tests/test_mrmr_selection.py` (324-D HOG, 100-D BoVW, Table 1.4 mRMR, Notebooks 04, 08, 10).
 
 ---
 

@@ -1,5 +1,7 @@
 """From-scratch Family C (Gradients / Shape) descriptors for Milestone 1.
 
+Milestone 1 Owner: Tarek Elsayed Mohamed Elsawy (2200651)
+
 Implements Histogram of Oriented Gradients (HOG) purely with NumPy:
     1. Finite-difference image gradients (Gx, Gy), magnitude, and unsigned orientation [0, 180).
     2. Spatial cell orientation histograms with soft bilinear angle voting.

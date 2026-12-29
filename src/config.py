@@ -1,4 +1,7 @@
-"""Central configuration, paths, constants, and seed utilities for CSE480 Project."""
+"""Central configuration, paths, constants, and seed utilities for CSE480 Project.
+
+Milestone 1 Owner: Mahmoud Ahmed Elgazzar (2200928)
+"""
 
 from __future__ import annotations
 

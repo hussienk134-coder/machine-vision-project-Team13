@@ -1,5 +1,7 @@
 """Isolated local production training script for Mask R-CNN Trial 02 (RTX 4050 Laptop GPU).
 
+Milestone 2 Owner: Yassin Hussein Mustafa (2200843)
+
 Trains ONLY Trial 02 (``maskrcnn_r50_t02_lr3e-04``) while Kaggle trains Trials 00 & 01:
 - Architecture:          Mask R-CNN ResNet-50 FPN (COCO_V1 pretrained)
 - Trial ID:              maskrcnn_r50_t02_lr3e-04 (explicitly locked)

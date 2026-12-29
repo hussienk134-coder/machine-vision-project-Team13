@@ -1,5 +1,7 @@
 """Stage 1 ablation runner: evaluate all preprocessing configs for Table 1.1 on VAL.
 
+Milestone 1 Owner: Hussein Khaled Hussein (2201055)
+
 Implements:
     1. Combined handcrafted feature extractor (Colour + LBP + GLCM + HOG + Pooled HOG).
     2. Single-core honest per-image timing benchmark + multi-worker extraction on TRAIN & VAL.

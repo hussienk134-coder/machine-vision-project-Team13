@@ -1,4 +1,7 @@
-"""Checkpoint management, cross-session Kaggle resumption, and smoke-isolated trial ledgers."""
+"""Checkpoint management, cross-session Kaggle resumption, and smoke-isolated trial ledgers.
+
+Milestone 2 Owner: Mahmoud Ahmed Elgazzar (2200928)
+"""
 
 from __future__ import annotations
 

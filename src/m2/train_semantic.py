@@ -1,4 +1,6 @@
-"""Handwritten PyTorch training and validation loop for U-Net semantic segmentation (Role B).
+"""Handwritten PyTorch training and validation loop for U-Net semantic segmentation.
+
+Milestone 2 Owner: Hussein Khaled Hussein (2201055)
 
 Specification:
 - Architecture: U-Net with pretrained ResNet-34 encoder (segmentation_models_pytorch)

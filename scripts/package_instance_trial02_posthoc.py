@@ -1,5 +1,7 @@
 """Standalone post-training verification & Kaggle packaging utility for Mask R-CNN Trial 02.
 
+Milestone 2 Owner: Yassin Hussein Mustafa (2200843)
+
 Designed to run strictly AFTER local Trial 02 training completes, on CPU only, without
 touching ``scripts/train_instance_trial02_local.py`` or modifying any existing checkpoints,
 logs, or backup ZIPs.

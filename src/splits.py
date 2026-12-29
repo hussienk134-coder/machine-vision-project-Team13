@@ -1,4 +1,7 @@
-"""Dataset loading, stratified TRAIN/VAL/TEST split generation, and split validation."""
+"""Dataset loading, stratified TRAIN/VAL/TEST split generation, and split validation.
+
+Milestone 1 Owner: Mahmoud Ahmed Elgazzar (2200928)
+"""
 
 from __future__ import annotations
 

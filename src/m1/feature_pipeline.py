@@ -1,5 +1,7 @@
 """Stage 2 Feature Pipeline: cache winning Handcrafted features, build ALL, and emit JSON dictionary.
 
+Milestone 1 Owner: Yassin Hussein Mustafa (2200843)
+
 Combines all three Milestone 1 feature methods in exact data/splits/*.csv row order:
     1. Method 1 (Handcrafted, using winning preprocessing config from Table 1.1)
     2. Method 2 (Frozen Swin-Tiny Backbone embeddings)

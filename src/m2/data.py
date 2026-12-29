@@ -1,5 +1,7 @@
 """Milestone 2 dataset loaders, split integrity verification, trimap handling, and transforms.
 
+Milestone 2 Owner: Mahmoud Ahmed Elgazzar (2200928)
+
 Strict M1 compatibility & anti-leakage contract:
 - Reuses exact M1 splits from data/splits/{train,val,test}.csv without regenerating them.
 - Enforces zero-based breed labels (0..36) and zero overlap across splits.

@@ -1,5 +1,7 @@
 """Stage 3 Feature Selection with mRMR (Minimum Redundancy Maximum Relevance).
 
+Milestone 1 Owner: Tarek Elsayed Mohamed Elsawy (2200651)
+
 Uses mrmr_selection==0.2.8 (mrmr.mrmr_classif):
     - Relevance measure: ANOVA F-statistic ('f') between each feature and class label.
     - Redundancy measure: Mean absolute Pearson correlation ('c', denominator='mean')

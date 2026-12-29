@@ -1,5 +1,7 @@
 """From-scratch vectorised 1-NN and K-NN classifiers, scaler, and metrics in NumPy.
 
+Milestone 1 Owner: Mahmoud Ahmed Elgazzar (2200928)
+
 Implements:
     1. StandardScalerNP: Z-score feature standardisation fitted strictly on TRAIN.
     2. Vectorised Euclidean and Cosine distance matrices (no pair-wise Python loops).

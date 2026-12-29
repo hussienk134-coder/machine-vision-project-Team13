@@ -1,5 +1,10 @@
 """Milestone 2 model builders, freezing policies, and architectural introspection.
 
+Milestone 2 Component Owners:
+- Classifiers & Freeze Policies: Yasmine Ahmad Fergany (2200797)
+- Semantic U-Net Builder:       Hussein Khaled Hussein (2201055)
+- Instance Mask R-CNN Builder: Yassin Hussein Mustafa (2200843)
+
 Covers all five Milestone 2 neural architectures:
 1. EfficientNet-B0  (CNN classifier, 224x224 -> 37 breeds)
 2. Swin-Tiny        (Transformer classifier, 224x224 -> 37 breeds)

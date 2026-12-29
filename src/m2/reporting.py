@@ -1,5 +1,7 @@
 """Milestone 2 reporting pipeline: CSV tables (2.1-2.4 + matched pet IoU), plots, diagrams, and M1 integration.
 
+Milestone 2 Owner: Hussein Khaled Hussein (2201055)
+
 Compliance & honesty guarantees:
 - Strictly excludes smoke-test records (``is_smoke_record``) and non-official partial TEST caches.
 - Selects learning curves from the ACTUAL winning VAL checkpoints recorded in ledgers (never alphabetical fallback).
